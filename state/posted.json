@@ -6,10 +6,6 @@
     "23898692172": "2026-11-27T15:10:12.037726-03:00",
     "SHOPEE-22094238842": "2026-11-26T18:08:40.227596-03:00",
     "22094238842": "2026-11-26T18:08:40.227596-03:00",
-    "SHOPEE-23198212585": "2026-11-25T18:09:44.343391-03:00",
-    "23198212585": "2026-11-25T18:09:44.343391-03:00",
-    "SHOPEE-23098440348": "2026-11-25T18:09:44.343391-03:00",
-    "23098440348": "2026-11-25T18:09:44.343391-03:00",
     "SHOPEE-58214853079": "2026-11-26T14:15:01.263822-03:00",
     "58214853079": "2026-11-26T14:15:01.263822-03:00",
     "SHOPEE-58251249633": "2026-11-26T14:15:01.263822-03:00",
@@ -65,14 +61,16 @@
     "SHOPEE-58256926114": "2026-11-28T18:09:28.982798-03:00",
     "58256926114": "2026-11-28T18:09:28.982798-03:00",
     "SHOPEE-52858085838": "2026-11-28T18:09:28.982798-03:00",
-    "52858085838": "2026-11-28T18:09:28.982798-03:00"
+    "52858085838": "2026-11-28T18:09:28.982798-03:00",
+    "SHOPEE-58208444702": "2026-11-28T19:09:25.678046-03:00",
+    "58208444702": "2026-11-28T19:09:25.678046-03:00",
+    "SHOPEE-21997150349": "2026-11-28T19:09:25.678046-03:00",
+    "21997150349": "2026-11-28T19:09:25.678046-03:00"
   },
   "titulos": {
     "ventilador de mesa prime air maxx force 6 pás 60w avte01": "2026-11-26T21:23:12.957083-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-11-27T15:10:12.037726-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-11-26T18:08:40.227596-03:00",
-    "whey ultra protein concentrado pote 900g ftw": "2026-11-25T18:09:44.343391-03:00",
-    "k12 caixa de som sem fio com microfone karaokê mini alto falante bluetooth portá": "2026-11-25T18:09:44.343391-03:00",
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-11-26T14:15:01.263822-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-11-26T14:15:01.263822-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-11-26T15:09:55.173132-03:00",
@@ -100,7 +98,9 @@
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-11-28T16:08:32.423985-03:00",
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-28T17:09:11.660594-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-11-28T18:09:28.982798-03:00",
-    "garrafa térmica cabo madeira para café 1l": "2026-11-28T18:09:28.982798-03:00"
+    "garrafa térmica cabo madeira para café 1l": "2026-11-28T18:09:28.982798-03:00",
+    "principia kit protetor solar ps 01 fps 60 ps 05 fps 70 escolha seu tom": "2026-11-28T19:09:25.678046-03:00",
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-11-28T19:09:25.678046-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -430,6 +430,14 @@
     "SHOPEE-18350470458": {
       "preco": 29.8,
       "ts": "2026-11-28T15:16:36.668262-03:00"
+    },
+    "SHOPEE-58208444702": {
+      "preco": 70.19,
+      "ts": "2026-11-28T19:09:25.678046-03:00"
+    },
+    "SHOPEE-21997150349": {
+      "preco": 11.99,
+      "ts": "2026-11-28T19:09:25.678046-03:00"
     }
   },
   "alertas": {}
