@@ -1,13 +1,9 @@
 {
   "ids": {
-    "SHOPEE-22892686035": "2026-11-25T13:13:48.016936-03:00",
-    "22892686035": "2026-11-25T13:13:48.016936-03:00",
     "SHOPEE-22197514607": "2026-11-26T21:23:12.957083-03:00",
     "22197514607": "2026-11-26T21:23:12.957083-03:00",
     "SHOPEE-23898692172": "2026-11-27T15:10:12.037726-03:00",
     "23898692172": "2026-11-27T15:10:12.037726-03:00",
-    "SHOPEE-22099191110": "2026-11-25T15:08:46.020112-03:00",
-    "22099191110": "2026-11-25T15:08:46.020112-03:00",
     "SHOPEE-58258562285": "2026-11-25T16:08:58.411378-03:00",
     "58258562285": "2026-11-25T16:08:58.411378-03:00",
     "SHOPEE-23497594302": "2026-11-25T16:08:58.411378-03:00",
@@ -57,13 +53,15 @@
     "SHOPEE-58257901118": "2026-11-27T21:24:44.716207-03:00",
     "58257901118": "2026-11-27T21:24:44.716207-03:00",
     "SHOPEE-23198988208": "2026-11-27T21:24:44.716207-03:00",
-    "23198988208": "2026-11-27T21:24:44.716207-03:00"
+    "23198988208": "2026-11-27T21:24:44.716207-03:00",
+    "SHOPEE-20399896346": "2026-11-28T15:16:36.668262-03:00",
+    "20399896346": "2026-11-28T15:16:36.668262-03:00",
+    "SHOPEE-18350470458": "2026-11-28T15:16:36.668262-03:00",
+    "18350470458": "2026-11-28T15:16:36.668262-03:00"
   },
   "titulos": {
-    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-25T13:13:48.016936-03:00",
     "ventilador de mesa prime air maxx force 6 pás 60w avte01": "2026-11-26T21:23:12.957083-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-11-27T15:10:12.037726-03:00",
-    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-11-25T15:08:46.020112-03:00",
     "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-11-25T16:08:58.411378-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-11-25T16:08:58.411378-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-11-26T18:08:40.227596-03:00",
@@ -88,7 +86,9 @@
     "fone de ouvido sem fio com cancelamento de ruído bluetooth pop up": "2026-11-27T20:11:12.184446-03:00",
     "relógio masculino digital wr 100 qualidade entrega rápida": "2026-11-27T20:11:12.184446-03:00",
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-11-27T21:24:44.716207-03:00",
-    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-11-27T21:24:44.716207-03:00"
+    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-11-27T21:24:44.716207-03:00",
+    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-11-28T15:16:36.668262-03:00",
+    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-11-28T15:16:36.668262-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -199,10 +199,6 @@
       "preco": 32.9,
       "ts": "2026-11-17T12:55:47.723204-03:00"
     },
-    "SHOPEE-21997150349": {
-      "preco": 10.99,
-      "ts": "2026-11-14T10:15:22.656031-03:00"
-    },
     "SHOPEE-22098878065": {
       "preco": 19.9,
       "ts": "2026-11-15T16:08:02.194003-03:00"
@@ -296,8 +292,8 @@
       "ts": "2026-11-15T15:07:28.161659-03:00"
     },
     "SHOPEE-20399896346": {
-      "preco": 18.99,
-      "ts": "2026-11-24T12:13:18.868148-03:00"
+      "preco": 19.99,
+      "ts": "2026-11-28T15:16:36.668262-03:00"
     },
     "SHOPEE-23994798337": {
       "preco": 11.99,
@@ -338,18 +334,6 @@
     "SHOPEE-20199206047": {
       "preco": 179.9,
       "ts": "2026-11-19T14:29:56.498930-03:00"
-    },
-    "SHOPEE-23198072057": {
-      "preco": 37.58,
-      "ts": "2026-11-13T22:10:49.626291-03:00"
-    },
-    "SHOPEE-23594439744": {
-      "preco": 35.49,
-      "ts": "2026-11-14T09:12:14.262187-03:00"
-    },
-    "SHOPEE-18799900509": {
-      "preco": 49.8,
-      "ts": "2026-11-14T12:14:25.600095-03:00"
     },
     "SHOPEE-58200879255": {
       "preco": 24.98,
@@ -434,6 +418,10 @@
     "SHOPEE-58257901118": {
       "preco": 34.53,
       "ts": "2026-11-27T21:24:44.716207-03:00"
+    },
+    "SHOPEE-18350470458": {
+      "preco": 29.8,
+      "ts": "2026-11-28T15:16:36.668262-03:00"
     }
   },
   "alertas": {}
