@@ -1,5 +1,16 @@
 [
   {
+    "id": "SHOPEE-22397182247",
+    "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
+    "preco": 18.49,
+    "desconto": 63,
+    "vendas": 12853,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
+    "link": "https://s.shopee.com.br/1CGbYCQOD",
+    "fonte": "shopee",
+    "ts": "2026-11-29T15:18:05.287275-03:00"
+  },
+  {
     "id": "SHOPEE-23198212585",
     "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
     "preco": 69.9,
@@ -315,17 +326,6 @@
     "vendas": 8684,
     "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
     "link": "https://s.shopee.com.br/8AXyKXLoBy",
-    "fonte": "shopee",
-    "ts": "2026-11-26T18:08:40.227596-03:00"
-  },
-  {
-    "id": "SHOPEE-22094238842",
-    "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-    "preco": 19.9,
-    "desconto": 50,
-    "vendas": 6771,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-    "link": "https://s.shopee.com.br/gRxKFQG3l",
     "fonte": "shopee",
     "ts": "2026-11-26T18:08:40.227596-03:00"
   }
