@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23198212585",
+    "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+    "preco": 69.9,
+    "desconto": 36,
+    "vendas": 3697,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+    "link": "https://s.shopee.com.br/3g5YlzXxp3",
+    "fonte": "shopee",
+    "ts": "2026-11-28T21:20:06.400991-03:00"
+  },
+  {
+    "id": "SHOPEE-23497594302",
+    "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
+    "preco": 99.98,
+    "desconto": 86,
+    "vendas": 4252,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
+    "link": "https://s.shopee.com.br/BVgnqBqnr",
+    "fonte": "shopee",
+    "ts": "2026-11-28T21:20:06.400991-03:00"
+  },
+  {
     "id": "SHOPEE-21997150349",
     "titulo": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
     "preco": 11.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/gRxKFQG3l",
     "fonte": "shopee",
     "ts": "2026-11-26T18:08:40.227596-03:00"
-  },
-  {
-    "id": "SHOPEE-58200797547",
-    "titulo": "EZ Silver Essence - Eau de Parfum 100ml",
-    "preco": 44.9,
-    "desconto": 35,
-    "vendas": 6510,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhbzozlyxp8l74",
-    "link": "https://s.shopee.com.br/1gKUW5MS1v",
-    "fonte": "shopee",
-    "ts": "2026-11-26T17:03:02.650837-03:00"
-  },
-  {
-    "id": "SHOPEE-23399193375",
-    "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
-    "preco": 39.9,
-    "desconto": 73,
-    "vendas": 2158,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
-    "link": "https://s.shopee.com.br/7pv7fsblIW",
-    "fonte": "shopee",
-    "ts": "2026-11-26T15:09:55.173132-03:00"
   }
 ]

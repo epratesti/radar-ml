@@ -65,7 +65,11 @@
     "SHOPEE-58208444702": "2026-11-28T19:09:25.678046-03:00",
     "58208444702": "2026-11-28T19:09:25.678046-03:00",
     "SHOPEE-21997150349": "2026-11-28T19:09:25.678046-03:00",
-    "21997150349": "2026-11-28T19:09:25.678046-03:00"
+    "21997150349": "2026-11-28T19:09:25.678046-03:00",
+    "SHOPEE-23497594302": "2026-11-28T21:20:06.400991-03:00",
+    "23497594302": "2026-11-28T21:20:06.400991-03:00",
+    "SHOPEE-23198212585": "2026-11-28T21:20:06.400991-03:00",
+    "23198212585": "2026-11-28T21:20:06.400991-03:00"
   },
   "titulos": {
     "ventilador de mesa prime air maxx force 6 pás 60w avte01": "2026-11-26T21:23:12.957083-03:00",
@@ -100,7 +104,9 @@
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-11-28T18:09:28.982798-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-11-28T18:09:28.982798-03:00",
     "principia kit protetor solar ps 01 fps 60 ps 05 fps 70 escolha seu tom": "2026-11-28T19:09:25.678046-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-11-28T19:09:25.678046-03:00"
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-11-28T19:09:25.678046-03:00",
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-11-28T21:20:06.400991-03:00",
+    "whey ultra protein concentrado pote 900g ftw": "2026-11-28T21:20:06.400991-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -188,8 +194,8 @@
       "ts": "2026-11-18T15:10:24.893072-03:00"
     },
     "SHOPEE-23198212585": {
-      "preco": 69.99,
-      "ts": "2026-11-25T18:09:44.343391-03:00"
+      "preco": 69.9,
+      "ts": "2026-11-28T21:20:06.400991-03:00"
     },
     "SHOPEE-23098440348": {
       "preco": 27.48,
@@ -273,7 +279,7 @@
     },
     "SHOPEE-23497594302": {
       "preco": 99.98,
-      "ts": "2026-11-25T16:08:58.411378-03:00"
+      "ts": "2026-11-28T21:20:06.400991-03:00"
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
