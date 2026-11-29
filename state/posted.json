@@ -69,7 +69,11 @@
     "SHOPEE-21399069053": "2026-11-29T18:09:02.162311-03:00",
     "21399069053": "2026-11-29T18:09:02.162311-03:00",
     "SHOPEE-22199220609": "2026-11-29T18:09:02.162311-03:00",
-    "22199220609": "2026-11-29T18:09:02.162311-03:00"
+    "22199220609": "2026-11-29T18:09:02.162311-03:00",
+    "SHOPEE-22094238842": "2026-11-29T19:10:30.005541-03:00",
+    "22094238842": "2026-11-29T19:10:30.005541-03:00",
+    "SHOPEE-21797728567": "2026-11-29T19:10:30.005541-03:00",
+    "21797728567": "2026-11-29T19:10:30.005541-03:00"
   },
   "titulos": {
     "ventilador de mesa prime air maxx force 6 pás 60w avte01": "2026-11-26T21:23:12.957083-03:00",
@@ -106,7 +110,9 @@
     "principia kit essencial gl 03 ch vc ps 01 fps 60 ou ps 05 fps 70": "2026-11-29T17:08:50.306909-03:00",
     "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-11-29T17:08:50.306909-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-11-29T18:09:02.162311-03:00",
-    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-11-29T18:09:02.162311-03:00"
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-11-29T18:09:02.162311-03:00",
+    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-11-29T19:10:30.005541-03:00",
+    "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-11-29T19:10:30.005541-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -118,8 +124,8 @@
       "ts": "2026-11-27T21:24:44.716207-03:00"
     },
     "SHOPEE-22094238842": {
-      "preco": 19.9,
-      "ts": "2026-11-26T18:08:40.227596-03:00"
+      "preco": 24.9,
+      "ts": "2026-11-29T19:10:30.005541-03:00"
     },
     "SHOPEE-23898692172": {
       "preco": 51.99,
@@ -408,6 +414,10 @@
     "SHOPEE-21198282551": {
       "preco": 10.8,
       "ts": "2026-11-29T17:08:50.306909-03:00"
+    },
+    "SHOPEE-21797728567": {
+      "preco": 40.48,
+      "ts": "2026-11-29T19:10:30.005541-03:00"
     }
   },
   "alertas": {}
