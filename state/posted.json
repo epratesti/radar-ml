@@ -4,8 +4,6 @@
     "22197514607": "2026-11-26T21:23:12.957083-03:00",
     "SHOPEE-23898692172": "2026-11-27T15:10:12.037726-03:00",
     "23898692172": "2026-11-27T15:10:12.037726-03:00",
-    "SHOPEE-58264628974": "2026-11-26T19:10:35.246906-03:00",
-    "58264628974": "2026-11-26T19:10:35.246906-03:00",
     "SHOPEE-23096150316": "2026-11-26T21:23:12.957083-03:00",
     "23096150316": "2026-11-26T21:23:12.957083-03:00",
     "SHOPEE-22494941454": "2026-11-27T14:30:23.614686-03:00",
@@ -73,12 +71,15 @@
     "SHOPEE-22094238842": "2026-11-29T19:10:30.005541-03:00",
     "22094238842": "2026-11-29T19:10:30.005541-03:00",
     "SHOPEE-21797728567": "2026-11-29T19:10:30.005541-03:00",
-    "21797728567": "2026-11-29T19:10:30.005541-03:00"
+    "21797728567": "2026-11-29T19:10:30.005541-03:00",
+    "SHOPEE-20999203046": "2026-11-29T20:09:36.714201-03:00",
+    "20999203046": "2026-11-29T20:09:36.714201-03:00",
+    "SHOPEE-22497773735": "2026-11-29T20:09:36.714201-03:00",
+    "22497773735": "2026-11-29T20:09:36.714201-03:00"
   },
   "titulos": {
     "ventilador de mesa prime air maxx force 6 pás 60w avte01": "2026-11-26T21:23:12.957083-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-11-27T15:10:12.037726-03:00",
-    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-11-26T19:10:35.246906-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-11-26T21:23:12.957083-03:00",
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-11-27T14:30:23.614686-03:00",
     "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-11-27T14:30:23.614686-03:00",
@@ -112,7 +113,9 @@
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-11-29T18:09:02.162311-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-11-29T18:09:02.162311-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-11-29T19:10:30.005541-03:00",
-    "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-11-29T19:10:30.005541-03:00"
+    "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-11-29T19:10:30.005541-03:00",
+    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-11-29T20:09:36.714201-03:00",
+    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-11-29T20:09:36.714201-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -418,6 +421,14 @@
     "SHOPEE-21797728567": {
       "preco": 40.48,
       "ts": "2026-11-29T19:10:30.005541-03:00"
+    },
+    "SHOPEE-20999203046": {
+      "preco": 129.99,
+      "ts": "2026-11-29T20:09:36.714201-03:00"
+    },
+    "SHOPEE-22497773735": {
+      "preco": 109.98,
+      "ts": "2026-11-29T20:09:36.714201-03:00"
     }
   },
   "alertas": {}
