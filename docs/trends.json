@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23899017576",
+    "titulo": "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh",
+    "preco": 28.96,
+    "desconto": 56,
+    "vendas": 8622,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6",
+    "link": "https://s.shopee.com.br/7KyuWqxVgl",
+    "fonte": "shopee",
+    "ts": "2026-11-29T21:26:36.630584-03:00"
+  },
+  {
+    "id": "SHOPEE-21297578652",
+    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+    "preco": 38.0,
+    "desconto": 36,
+    "vendas": 6129,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+    "link": "https://s.shopee.com.br/40iSloldba",
+    "fonte": "shopee",
+    "ts": "2026-11-29T21:26:36.630584-03:00"
+  },
+  {
     "id": "SHOPEE-22497773735",
     "titulo": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
     "preco": 109.98,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/7pv7fsxtjY",
     "fonte": "shopee",
     "ts": "2026-11-27T20:11:12.184446-03:00"
-  },
-  {
-    "id": "SHOPEE-8020679826",
-    "titulo": "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades",
-    "preco": 103.99,
-    "desconto": 40,
-    "vendas": 7739,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc83lzgst4gw71",
-    "link": "https://s.shopee.com.br/9KjxFWrCXo",
-    "fonte": "shopee",
-    "ts": "2026-11-27T17:09:47.671518-03:00"
-  },
-  {
-    "id": "SHOPEE-58203770266",
-    "titulo": "EZ Vip Rose - Eau de Parfum 100ml LANÇAMENTO EXCLUSIVO",
-    "preco": 44.9,
-    "desconto": 35,
-    "vendas": 4315,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjrcbybqujghc2",
-    "link": "https://s.shopee.com.br/7fbjGTJXq6",
-    "fonte": "shopee",
-    "ts": "2026-11-27T17:09:47.671518-03:00"
   }
 ]

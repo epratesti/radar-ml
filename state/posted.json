@@ -1,11 +1,7 @@
 {
   "ids": {
-    "SHOPEE-22197514607": "2026-11-26T21:23:12.957083-03:00",
-    "22197514607": "2026-11-26T21:23:12.957083-03:00",
     "SHOPEE-23898692172": "2026-11-27T15:10:12.037726-03:00",
     "23898692172": "2026-11-27T15:10:12.037726-03:00",
-    "SHOPEE-23096150316": "2026-11-26T21:23:12.957083-03:00",
-    "23096150316": "2026-11-26T21:23:12.957083-03:00",
     "SHOPEE-22494941454": "2026-11-27T14:30:23.614686-03:00",
     "22494941454": "2026-11-27T14:30:23.614686-03:00",
     "SHOPEE-49610876725": "2026-11-27T14:30:23.614686-03:00",
@@ -75,12 +71,14 @@
     "SHOPEE-20999203046": "2026-11-29T20:09:36.714201-03:00",
     "20999203046": "2026-11-29T20:09:36.714201-03:00",
     "SHOPEE-22497773735": "2026-11-29T20:09:36.714201-03:00",
-    "22497773735": "2026-11-29T20:09:36.714201-03:00"
+    "22497773735": "2026-11-29T20:09:36.714201-03:00",
+    "SHOPEE-21297578652": "2026-11-29T21:26:36.630584-03:00",
+    "21297578652": "2026-11-29T21:26:36.630584-03:00",
+    "SHOPEE-23899017576": "2026-11-29T21:26:36.630584-03:00",
+    "23899017576": "2026-11-29T21:26:36.630584-03:00"
   },
   "titulos": {
-    "ventilador de mesa prime air maxx force 6 pás 60w avte01": "2026-11-26T21:23:12.957083-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-11-27T15:10:12.037726-03:00",
-    "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-11-26T21:23:12.957083-03:00",
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-11-27T14:30:23.614686-03:00",
     "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-11-27T14:30:23.614686-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-11-27T15:10:12.037726-03:00",
@@ -115,7 +113,9 @@
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-11-29T19:10:30.005541-03:00",
     "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-11-29T19:10:30.005541-03:00",
     "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-11-29T20:09:36.714201-03:00",
-    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-11-29T20:09:36.714201-03:00"
+    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-11-29T20:09:36.714201-03:00",
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-11-29T21:26:36.630584-03:00",
+    "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-11-29T21:26:36.630584-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -162,10 +162,6 @@
       "preco": 61.52,
       "ts": "2026-11-24T20:19:10.188891-03:00"
     },
-    "SHOPEE-23197685907": {
-      "preco": 18.9,
-      "ts": "2026-11-15T21:13:06.455714-03:00"
-    },
     "SHOPEE-58200797547": {
       "preco": 44.9,
       "ts": "2026-11-26T17:03:02.650837-03:00"
@@ -188,7 +184,7 @@
     },
     "SHOPEE-23899017576": {
       "preco": 28.96,
-      "ts": "2026-11-23T16:10:34.389491-03:00"
+      "ts": "2026-11-29T21:26:36.630584-03:00"
     },
     "SHOPEE-55359781665": {
       "preco": 21.9,
@@ -283,8 +279,8 @@
       "ts": "2026-11-29T16:05:24.292486-03:00"
     },
     "SHOPEE-21297578652": {
-      "preco": 32.0,
-      "ts": "2026-11-22T21:07:06.235824-03:00"
+      "preco": 38.0,
+      "ts": "2026-11-29T21:26:36.630584-03:00"
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
