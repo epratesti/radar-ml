@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23898692172": "2026-11-27T15:10:12.037726-03:00",
-    "23898692172": "2026-11-27T15:10:12.037726-03:00",
-    "SHOPEE-22494941454": "2026-11-27T14:30:23.614686-03:00",
-    "22494941454": "2026-11-27T14:30:23.614686-03:00",
-    "SHOPEE-49610876725": "2026-11-27T14:30:23.614686-03:00",
-    "49610876725": "2026-11-27T14:30:23.614686-03:00",
-    "SHOPEE-23994387054": "2026-11-27T15:10:12.037726-03:00",
-    "23994387054": "2026-11-27T15:10:12.037726-03:00",
     "SHOPEE-23293253949": "2026-11-27T16:09:06.087512-03:00",
     "23293253949": "2026-11-27T16:09:06.087512-03:00",
     "SHOPEE-22093160276": "2026-11-27T16:09:06.087512-03:00",
@@ -79,13 +71,11 @@
     "SHOPEE-58250947403": "2026-11-29T22:11:25.188501-03:00",
     "58250947403": "2026-11-29T22:11:25.188501-03:00",
     "SHOPEE-20197726295": "2026-11-29T22:15:11.338634-03:00",
-    "20197726295": "2026-11-29T22:15:11.338634-03:00"
+    "20197726295": "2026-11-29T22:15:11.338634-03:00",
+    "SHOPEE-23399193375": "2026-11-30T15:25:00.621379-03:00",
+    "23399193375": "2026-11-30T15:25:00.621379-03:00"
   },
   "titulos": {
-    "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-11-27T15:10:12.037726-03:00",
-    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-11-27T14:30:23.614686-03:00",
-    "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-11-27T14:30:23.614686-03:00",
-    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-11-27T15:10:12.037726-03:00",
     "whey protein concentrado 1kg dark lab": "2026-11-27T16:09:06.087512-03:00",
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-11-27T16:09:06.087512-03:00",
     "ez vip rose eau de parfum 100ml lançamento exclusivo": "2026-11-27T17:09:47.671518-03:00",
@@ -121,7 +111,8 @@
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-11-29T21:26:36.630584-03:00",
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-11-29T21:26:36.630584-03:00",
     "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-11-29T22:11:25.188501-03:00",
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-11-29T22:15:11.338634-03:00"
+    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-11-29T22:15:11.338634-03:00",
+    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-11-30T15:25:00.621379-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -244,10 +235,6 @@
       "preco": 34.98,
       "ts": "2026-11-22T13:11:15.015536-03:00"
     },
-    "SHOPEE-20997608223": {
-      "preco": 94.99,
-      "ts": "2026-11-16T11:07:52.659076-03:00"
-    },
     "SHOPEE-49610876725": {
       "preco": 71.9,
       "ts": "2026-11-27T14:30:23.614686-03:00"
@@ -297,8 +284,8 @@
       "ts": "2026-11-29T22:15:11.338634-03:00"
     },
     "SHOPEE-23399193375": {
-      "preco": 39.9,
-      "ts": "2026-11-26T15:09:55.173132-03:00"
+      "preco": 39.8,
+      "ts": "2026-11-30T15:25:00.621379-03:00"
     },
     "SHOPEE-58207663151": {
       "preco": 11.99,
@@ -347,10 +334,6 @@
     "SHOPEE-20197726295": {
       "preco": 15.99,
       "ts": "2026-11-29T22:15:11.338634-03:00"
-    },
-    "SHOPEE-58260430067": {
-      "preco": 28.99,
-      "ts": "2026-11-16T08:10:40.154250-03:00"
     },
     "SHOPEE-40331456554": {
       "preco": 19.29,
