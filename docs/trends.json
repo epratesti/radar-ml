@@ -1,5 +1,16 @@
 [
   {
+    "id": "SHOPEE-58250947403",
+    "titulo": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrapante Premium",
+    "preco": 11.58,
+    "desconto": 71,
+    "vendas": 1623,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz5o43odp1ha5",
+    "link": "https://s.shopee.com.br/8fUGjp3p7R",
+    "fonte": "shopee",
+    "ts": "2026-11-29T22:11:25.188501-03:00"
+  },
+  {
     "id": "SHOPEE-23899017576",
     "titulo": "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh",
     "preco": 28.96,
@@ -315,17 +326,6 @@
     "vendas": 5541,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1zzq6l901gfa2",
     "link": "https://s.shopee.com.br/AKcSeTSFDl",
-    "fonte": "shopee",
-    "ts": "2026-11-27T20:11:12.184446-03:00"
-  },
-  {
-    "id": "SHOPEE-19899586753",
-    "titulo": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
-    "preco": 38.18,
-    "desconto": 81,
-    "vendas": 6663,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
-    "link": "https://s.shopee.com.br/7pv7fsxtjY",
     "fonte": "shopee",
     "ts": "2026-11-27T20:11:12.184446-03:00"
   }
