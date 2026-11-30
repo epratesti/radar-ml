@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-19499549872",
+    "titulo": "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+    "preco": 42.69,
+    "desconto": 55,
+    "vendas": 2263,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wi3azb4nid1e",
+    "link": "https://s.shopee.com.br/5AuT8obJWM",
+    "fonte": "shopee",
+    "ts": "2026-11-30T18:11:54.694560-03:00"
+  },
+  {
+    "id": "SHOPEE-23198212585",
+    "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+    "preco": 57.9,
+    "desconto": 47,
+    "vendas": 3552,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+    "link": "https://s.shopee.com.br/5VXJXQw2kq",
+    "fonte": "shopee",
+    "ts": "2026-11-30T18:11:54.694560-03:00"
+  },
+  {
     "id": "SHOPEE-55359781665",
     "titulo": "Saco lavar Tenis Sapato Máquina Lavar roupas Protege não danifica Lavagem Segura Lavanderia",
     "preco": 21.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/1qdxmrYREE",
     "fonte": "shopee",
     "ts": "2026-11-28T16:08:32.423985-03:00"
-  },
-  {
-    "id": "SHOPEE-22099191110",
-    "titulo": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
-    "preco": 27.99,
-    "desconto": 76,
-    "vendas": 4639,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
-    "link": "https://s.shopee.com.br/3B9LPEGYiS",
-    "fonte": "shopee",
-    "ts": "2026-11-28T15:44:16.468846-03:00"
-  },
-  {
-    "id": "SHOPEE-22392993399",
-    "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
-    "preco": 78.9,
-    "desconto": 51,
-    "vendas": 3006,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
-    "link": "https://s.shopee.com.br/3LSiNNZEV1",
-    "fonte": "shopee",
-    "ts": "2026-11-28T15:44:16.468846-03:00"
   }
 ]
