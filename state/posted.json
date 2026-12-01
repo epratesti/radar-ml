@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-22892686035": "2026-11-29T22:15:11.338634-03:00",
     "22892686035": "2026-11-29T22:15:11.338634-03:00",
-    "SHOPEE-58256926114": "2026-11-28T18:09:28.982798-03:00",
-    "58256926114": "2026-11-28T18:09:28.982798-03:00",
-    "SHOPEE-52858085838": "2026-11-28T18:09:28.982798-03:00",
-    "52858085838": "2026-11-28T18:09:28.982798-03:00",
     "SHOPEE-58208444702": "2026-11-28T19:09:25.678046-03:00",
     "58208444702": "2026-11-28T19:09:25.678046-03:00",
     "SHOPEE-21997150349": "2026-11-28T19:09:25.678046-03:00",
@@ -73,12 +69,14 @@
     "SHOPEE-44213872297": "2026-12-01T14:11:38.262887-03:00",
     "44213872297": "2026-12-01T14:11:38.262887-03:00",
     "SHOPEE-22791523448": "2026-12-01T16:31:04.101767-03:00",
-    "22791523448": "2026-12-01T16:31:04.101767-03:00"
+    "22791523448": "2026-12-01T16:31:04.101767-03:00",
+    "SHOPEE-58256926114": "2026-12-01T18:12:03.707647-03:00",
+    "58256926114": "2026-12-01T18:12:03.707647-03:00",
+    "SHOPEE-58264628974": "2026-12-01T18:12:03.707647-03:00",
+    "58264628974": "2026-12-01T18:12:03.707647-03:00"
   },
   "titulos": {
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-29T22:15:11.338634-03:00",
-    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-11-28T18:09:28.982798-03:00",
-    "garrafa térmica cabo madeira para café 1l": "2026-11-28T18:09:28.982798-03:00",
     "principia kit protetor solar ps 01 fps 60 ps 05 fps 70 escolha seu tom": "2026-11-28T19:09:25.678046-03:00",
     "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-11-28T19:09:25.678046-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-11-28T21:20:06.400991-03:00",
@@ -112,7 +110,9 @@
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-01T07:08:26.869446-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2026-12-01T14:11:38.262887-03:00",
     "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-01T14:11:38.262887-03:00",
-    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-01T16:31:04.101767-03:00"
+    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-01T16:31:04.101767-03:00",
+    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-01T18:12:03.707647-03:00",
+    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-01T18:12:03.707647-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -305,7 +305,7 @@
     },
     "SHOPEE-58256926114": {
       "preco": 31.97,
-      "ts": "2026-11-28T18:09:28.982798-03:00"
+      "ts": "2026-12-01T18:12:03.707647-03:00"
     },
     "SHOPEE-52905774499": {
       "preco": 48.99,
@@ -340,8 +340,8 @@
       "ts": "2026-11-27T20:11:12.184446-03:00"
     },
     "SHOPEE-58264628974": {
-      "preco": 29.5,
-      "ts": "2026-11-26T19:10:35.246906-03:00"
+      "preco": 29.9,
+      "ts": "2026-12-01T18:12:03.707647-03:00"
     },
     "SHOPEE-58214853079": {
       "preco": 18.99,
