@@ -1,17 +1,5 @@
 {
   "ids": {
-    "SHOPEE-20399896346": "2026-11-28T15:16:36.668262-03:00",
-    "20399896346": "2026-11-28T15:16:36.668262-03:00",
-    "SHOPEE-18350470458": "2026-11-28T15:16:36.668262-03:00",
-    "18350470458": "2026-11-28T15:16:36.668262-03:00",
-    "SHOPEE-22392993399": "2026-11-28T15:44:16.468846-03:00",
-    "22392993399": "2026-11-28T15:44:16.468846-03:00",
-    "SHOPEE-22099191110": "2026-11-28T15:44:16.468846-03:00",
-    "22099191110": "2026-11-28T15:44:16.468846-03:00",
-    "SHOPEE-23597035403": "2026-11-28T16:08:32.423985-03:00",
-    "23597035403": "2026-11-28T16:08:32.423985-03:00",
-    "SHOPEE-58207663151": "2026-11-28T16:08:32.423985-03:00",
-    "58207663151": "2026-11-28T16:08:32.423985-03:00",
     "SHOPEE-22892686035": "2026-11-29T22:15:11.338634-03:00",
     "22892686035": "2026-11-29T22:15:11.338634-03:00",
     "SHOPEE-58256926114": "2026-11-28T18:09:28.982798-03:00",
@@ -83,15 +71,11 @@
     "SHOPEE-18598350302": "2026-12-01T14:11:38.262887-03:00",
     "18598350302": "2026-12-01T14:11:38.262887-03:00",
     "SHOPEE-44213872297": "2026-12-01T14:11:38.262887-03:00",
-    "44213872297": "2026-12-01T14:11:38.262887-03:00"
+    "44213872297": "2026-12-01T14:11:38.262887-03:00",
+    "SHOPEE-22791523448": "2026-12-01T16:31:04.101767-03:00",
+    "22791523448": "2026-12-01T16:31:04.101767-03:00"
   },
   "titulos": {
-    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-11-28T15:16:36.668262-03:00",
-    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-11-28T15:16:36.668262-03:00",
-    "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-11-28T15:44:16.468846-03:00",
-    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-11-28T15:44:16.468846-03:00",
-    "1 3 5 pcs cápsula café reutilizável dolce gusto recarregável refrescante efectiv": "2026-11-28T16:08:32.423985-03:00",
-    "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-11-28T16:08:32.423985-03:00",
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-29T22:15:11.338634-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-11-28T18:09:28.982798-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-11-28T18:09:28.982798-03:00",
@@ -127,7 +111,8 @@
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-01T07:08:26.869446-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-01T07:08:26.869446-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2026-12-01T14:11:38.262887-03:00",
-    "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-01T14:11:38.262887-03:00"
+    "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-01T14:11:38.262887-03:00",
+    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-01T16:31:04.101767-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -312,7 +297,7 @@
     },
     "SHOPEE-22791523448": {
       "preco": 20.99,
-      "ts": "2026-11-22T18:18:18.950596-03:00"
+      "ts": "2026-12-01T16:31:04.101767-03:00"
     },
     "SHOPEE-58250947403": {
       "preco": 11.58,
