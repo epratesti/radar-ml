@@ -73,7 +73,11 @@
     "SHOPEE-23994387054": "2026-12-01T19:12:25.099291-03:00",
     "23994387054": "2026-12-01T19:12:25.099291-03:00",
     "SHOPEE-20399896346": "2026-12-01T19:12:25.099291-03:00",
-    "20399896346": "2026-12-01T19:12:25.099291-03:00"
+    "20399896346": "2026-12-01T19:12:25.099291-03:00",
+    "SHOPEE-58214853079": "2026-12-01T21:13:20.853068-03:00",
+    "58214853079": "2026-12-01T21:13:20.853068-03:00",
+    "SHOPEE-18350470458": "2026-12-01T21:13:20.853068-03:00",
+    "18350470458": "2026-12-01T21:13:20.853068-03:00"
   },
   "titulos": {
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-29T22:15:11.338634-03:00",
@@ -112,7 +116,9 @@
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-01T18:12:03.707647-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-01T18:12:03.707647-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-01T19:12:25.099291-03:00",
-    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-01T19:12:25.099291-03:00"
+    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-01T19:12:25.099291-03:00",
+    "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-01T21:13:20.853068-03:00",
+    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-01T21:13:20.853068-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -345,7 +351,7 @@
     },
     "SHOPEE-58214853079": {
       "preco": 18.99,
-      "ts": "2026-11-26T14:15:01.263822-03:00"
+      "ts": "2026-12-01T21:13:20.853068-03:00"
     },
     "SHOPEE-58258562285": {
       "preco": 4.99,
@@ -372,8 +378,8 @@
       "ts": "2026-11-30T22:27:24.132577-03:00"
     },
     "SHOPEE-18350470458": {
-      "preco": 29.8,
-      "ts": "2026-11-28T15:16:36.668262-03:00"
+      "preco": 29.9,
+      "ts": "2026-12-01T21:13:20.853068-03:00"
     },
     "SHOPEE-58208444702": {
       "preco": 70.19,
