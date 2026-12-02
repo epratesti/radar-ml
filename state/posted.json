@@ -2,8 +2,6 @@
   "ids": {
     "SHOPEE-22892686035": "2026-11-29T22:15:11.338634-03:00",
     "22892686035": "2026-11-29T22:15:11.338634-03:00",
-    "SHOPEE-23497594302": "2026-11-28T21:20:06.400991-03:00",
-    "23497594302": "2026-11-28T21:20:06.400991-03:00",
     "SHOPEE-23198212585": "2026-11-30T18:11:54.694560-03:00",
     "23198212585": "2026-11-30T18:11:54.694560-03:00",
     "SHOPEE-22397182247": "2026-11-29T15:18:05.287275-03:00",
@@ -77,11 +75,14 @@
     "SHOPEE-58214853079": "2026-12-01T21:13:20.853068-03:00",
     "58214853079": "2026-12-01T21:13:20.853068-03:00",
     "SHOPEE-18350470458": "2026-12-01T21:13:20.853068-03:00",
-    "18350470458": "2026-12-01T21:13:20.853068-03:00"
+    "18350470458": "2026-12-01T21:13:20.853068-03:00",
+    "SHOPEE-58258562285": "2026-12-02T07:09:00.144535-03:00",
+    "58258562285": "2026-12-02T07:09:00.144535-03:00",
+    "SHOPEE-58264684239": "2026-12-02T07:09:00.144535-03:00",
+    "58264684239": "2026-12-02T07:09:00.144535-03:00"
   },
   "titulos": {
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-29T22:15:11.338634-03:00",
-    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-11-28T21:20:06.400991-03:00",
     "whey ultra protein concentrado pote 900g ftw": "2026-11-30T18:11:54.694560-03:00",
     "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-11-29T15:18:05.287275-03:00",
     "k12 caixa de som sem fio com microfone karaokê mini alto falante bluetooth portá": "2026-11-29T16:05:24.292486-03:00",
@@ -118,7 +119,9 @@
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-01T19:12:25.099291-03:00",
     "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-01T19:12:25.099291-03:00",
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-01T21:13:20.853068-03:00",
-    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-01T21:13:20.853068-03:00"
+    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-01T21:13:20.853068-03:00",
+    "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-12-02T07:09:00.144535-03:00",
+    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -207,7 +210,7 @@
     },
     "SHOPEE-58264684239": {
       "preco": 71.16,
-      "ts": "2026-11-22T13:11:15.015536-03:00"
+      "ts": "2026-12-02T07:09:00.144535-03:00"
     },
     "SHOPEE-18598350302": {
       "preco": 46.99,
@@ -354,8 +357,8 @@
       "ts": "2026-12-01T21:13:20.853068-03:00"
     },
     "SHOPEE-58258562285": {
-      "preco": 4.99,
-      "ts": "2026-11-25T16:08:58.411378-03:00"
+      "preco": 3.99,
+      "ts": "2026-12-02T07:09:00.144535-03:00"
     },
     "SHOPEE-22197514607": {
       "preco": 90.0,
