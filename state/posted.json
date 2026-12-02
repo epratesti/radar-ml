@@ -4,10 +4,6 @@
     "22892686035": "2026-11-29T22:15:11.338634-03:00",
     "SHOPEE-23198212585": "2026-11-30T18:11:54.694560-03:00",
     "23198212585": "2026-11-30T18:11:54.694560-03:00",
-    "SHOPEE-20999203046": "2026-11-29T20:09:36.714201-03:00",
-    "20999203046": "2026-11-29T20:09:36.714201-03:00",
-    "SHOPEE-22497773735": "2026-11-29T20:09:36.714201-03:00",
-    "22497773735": "2026-11-29T20:09:36.714201-03:00",
     "SHOPEE-21297578652": "2026-11-29T21:26:36.630584-03:00",
     "21297578652": "2026-11-29T21:26:36.630584-03:00",
     "SHOPEE-23899017576": "2026-11-29T21:26:36.630584-03:00",
@@ -65,13 +61,15 @@
     "SHOPEE-23497594302": "2026-12-02T17:27:26.024402-03:00",
     "23497594302": "2026-12-02T17:27:26.024402-03:00",
     "SHOPEE-44464548182": "2026-12-02T17:27:26.024402-03:00",
-    "44464548182": "2026-12-02T17:27:26.024402-03:00"
+    "44464548182": "2026-12-02T17:27:26.024402-03:00",
+    "SHOPEE-23096150316": "2026-12-02T20:12:54.800558-03:00",
+    "23096150316": "2026-12-02T20:12:54.800558-03:00",
+    "SHOPEE-18499853587": "2026-12-02T20:12:54.800558-03:00",
+    "18499853587": "2026-12-02T20:12:54.800558-03:00"
   },
   "titulos": {
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-29T22:15:11.338634-03:00",
     "whey ultra protein concentrado pote 900g ftw": "2026-11-30T18:11:54.694560-03:00",
-    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-11-29T20:09:36.714201-03:00",
-    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-11-29T20:09:36.714201-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-11-29T21:26:36.630584-03:00",
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-11-29T21:26:36.630584-03:00",
     "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-11-29T22:11:25.188501-03:00",
@@ -100,7 +98,9 @@
     "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-12-02T07:09:00.144535-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00",
     "romantic crown mochila de vlagem expansível bolsa executiva notebook masculina e": "2026-12-02T17:27:26.024402-03:00",
-    "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-02T17:27:26.024402-03:00"
+    "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-02T17:27:26.024402-03:00",
+    "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-02T20:12:54.800558-03:00",
+    "carregador sem fio 5000 10000mah iphone": "2026-12-02T20:12:54.800558-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -224,8 +224,8 @@
       "ts": "2026-11-28T15:44:16.468846-03:00"
     },
     "SHOPEE-18499853587": {
-      "preco": 28.85,
-      "ts": "2026-11-24T17:08:25.754413-03:00"
+      "preco": 29.31,
+      "ts": "2026-12-02T20:12:54.800558-03:00"
     },
     "SHOPEE-23797686527": {
       "preco": 12.5,
@@ -253,7 +253,7 @@
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
-      "ts": "2026-11-26T21:23:12.957083-03:00"
+      "ts": "2026-12-02T20:12:54.800558-03:00"
     },
     "SHOPEE-22892686035": {
       "preco": 8.99,
