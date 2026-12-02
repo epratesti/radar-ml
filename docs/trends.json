@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-44464548182",
+    "titulo": "Body Splash Corporal Cheiro de Rica N2 Kokeshi 200ml Floral Fresco Frutado",
+    "preco": 46.9,
+    "desconto": 0,
+    "vendas": 5079,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtquf9epl34371",
+    "link": "https://s.shopee.com.br/7AfafDW86H",
+    "fonte": "shopee",
+    "ts": "2026-12-02T17:27:26.024402-03:00"
+  },
+  {
+    "id": "SHOPEE-23497594302",
+    "titulo": "ROMANTIC CROWN Mochila de Vlagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
+    "preco": 99.98,
+    "desconto": 86,
+    "vendas": 4347,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
+    "link": "https://s.shopee.com.br/3qP45YKNDh",
+    "fonte": "shopee",
+    "ts": "2026-12-02T17:27:26.024402-03:00"
+  },
+  {
     "id": "SHOPEE-58264684239",
     "titulo": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
     "preco": 71.16,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/7KyuWqxVgl",
     "fonte": "shopee",
     "ts": "2026-11-29T21:26:36.630584-03:00"
-  },
-  {
-    "id": "SHOPEE-21297578652",
-    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
-    "preco": 38.0,
-    "desconto": 36,
-    "vendas": 6129,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
-    "link": "https://s.shopee.com.br/40iSloldba",
-    "fonte": "shopee",
-    "ts": "2026-11-29T21:26:36.630584-03:00"
-  },
-  {
-    "id": "SHOPEE-22497773735",
-    "titulo": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
-    "preco": 109.98,
-    "desconto": 63,
-    "vendas": 5260,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
-    "link": "https://s.shopee.com.br/3B9NIKMuZV",
-    "fonte": "shopee",
-    "ts": "2026-11-29T20:09:36.714201-03:00"
   }
 ]

@@ -4,16 +4,6 @@
     "22892686035": "2026-11-29T22:15:11.338634-03:00",
     "SHOPEE-23198212585": "2026-11-30T18:11:54.694560-03:00",
     "23198212585": "2026-11-30T18:11:54.694560-03:00",
-    "SHOPEE-22397182247": "2026-11-29T15:18:05.287275-03:00",
-    "22397182247": "2026-11-29T15:18:05.287275-03:00",
-    "SHOPEE-23098440348": "2026-11-29T16:05:24.292486-03:00",
-    "23098440348": "2026-11-29T16:05:24.292486-03:00",
-    "SHOPEE-58251249633": "2026-11-29T16:05:24.292486-03:00",
-    "58251249633": "2026-11-29T16:05:24.292486-03:00",
-    "SHOPEE-23893966960": "2026-11-29T17:08:50.306909-03:00",
-    "23893966960": "2026-11-29T17:08:50.306909-03:00",
-    "SHOPEE-21198282551": "2026-11-29T17:08:50.306909-03:00",
-    "21198282551": "2026-11-29T17:08:50.306909-03:00",
     "SHOPEE-21399069053": "2026-11-29T18:09:02.162311-03:00",
     "21399069053": "2026-11-29T18:09:02.162311-03:00",
     "SHOPEE-22199220609": "2026-11-29T18:09:02.162311-03:00",
@@ -79,16 +69,15 @@
     "SHOPEE-58258562285": "2026-12-02T07:09:00.144535-03:00",
     "58258562285": "2026-12-02T07:09:00.144535-03:00",
     "SHOPEE-58264684239": "2026-12-02T07:09:00.144535-03:00",
-    "58264684239": "2026-12-02T07:09:00.144535-03:00"
+    "58264684239": "2026-12-02T07:09:00.144535-03:00",
+    "SHOPEE-23497594302": "2026-12-02T17:27:26.024402-03:00",
+    "23497594302": "2026-12-02T17:27:26.024402-03:00",
+    "SHOPEE-44464548182": "2026-12-02T17:27:26.024402-03:00",
+    "44464548182": "2026-12-02T17:27:26.024402-03:00"
   },
   "titulos": {
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-11-29T22:15:11.338634-03:00",
     "whey ultra protein concentrado pote 900g ftw": "2026-11-30T18:11:54.694560-03:00",
-    "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-11-29T15:18:05.287275-03:00",
-    "k12 caixa de som sem fio com microfone karaokê mini alto falante bluetooth portá": "2026-11-29T16:05:24.292486-03:00",
-    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-11-29T16:05:24.292486-03:00",
-    "principia kit essencial gl 03 ch vc ps 01 fps 60 ou ps 05 fps 70": "2026-11-29T17:08:50.306909-03:00",
-    "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-11-29T17:08:50.306909-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-11-29T18:09:02.162311-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-11-29T18:09:02.162311-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-11-29T19:10:30.005541-03:00",
@@ -121,7 +110,9 @@
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-01T21:13:20.853068-03:00",
     "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-01T21:13:20.853068-03:00",
     "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-12-02T07:09:00.144535-03:00",
-    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00"
+    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00",
+    "romantic crown mochila de vlagem expansível bolsa executiva notebook masculina e": "2026-12-02T17:27:26.024402-03:00",
+    "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-02T17:27:26.024402-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -196,10 +187,6 @@
       "preco": 21.99,
       "ts": "2026-11-30T17:12:14.011955-03:00"
     },
-    "SHOPEE-23897644397": {
-      "preco": 26.88,
-      "ts": "2026-11-18T15:10:24.893072-03:00"
-    },
     "SHOPEE-23198212585": {
       "preco": 57.9,
       "ts": "2026-11-30T18:11:54.694560-03:00"
@@ -266,7 +253,7 @@
     },
     "SHOPEE-23497594302": {
       "preco": 99.98,
-      "ts": "2026-11-28T21:20:06.400991-03:00"
+      "ts": "2026-12-02T17:27:26.024402-03:00"
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
@@ -423,6 +410,10 @@
     "SHOPEE-44213872297": {
       "preco": 325.0,
       "ts": "2026-12-01T14:11:38.262887-03:00"
+    },
+    "SHOPEE-44464548182": {
+      "preco": 46.9,
+      "ts": "2026-12-02T17:27:26.024402-03:00"
     }
   },
   "alertas": {}
