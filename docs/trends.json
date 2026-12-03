@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-21297578652",
+    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+    "preco": 38.0,
+    "desconto": 36,
+    "vendas": 6581,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+    "link": "https://s.shopee.com.br/1W1FZoPrwb",
+    "fonte": "shopee",
+    "ts": "2026-12-03T18:27:23.570284-03:00"
+  },
+  {
+    "id": "SHOPEE-23399193375",
+    "titulo": "2026 T800 Ultra 3 MAX Mais Recente Smartwatch Relógio Inteligente NFC Série 10 2.19Polegadas Sem Fio",
+    "preco": 39.9,
+    "desconto": 73,
+    "vendas": 2329,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhq4f2lhz40397",
+    "link": "https://s.shopee.com.br/114ynVQygU",
+    "fonte": "shopee",
+    "ts": "2026-12-03T18:27:23.570284-03:00"
+  },
+  {
     "id": "SHOPEE-23098440348",
     "titulo": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
     "preco": 33.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/3g5c09EehV",
     "fonte": "shopee",
     "ts": "2026-11-30T19:13:20.662898-03:00"
-  },
-  {
-    "id": "SHOPEE-22898980977",
-    "titulo": "Principia Kit Duo c/ 2 Protetores Solares Faciais - PS-01 FPS 60",
-    "preco": 75.59,
-    "desconto": 30,
-    "vendas": 6102,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mm1wtgtq87408a",
-    "link": "https://s.shopee.com.br/8pnlRSGRhl",
-    "fonte": "shopee",
-    "ts": "2026-11-30T19:13:20.662898-03:00"
-  },
-  {
-    "id": "SHOPEE-19499549872",
-    "titulo": "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
-    "preco": 42.69,
-    "desconto": 55,
-    "vendas": 2263,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wi3azb4nid1e",
-    "link": "https://s.shopee.com.br/5AuT8obJWM",
-    "fonte": "shopee",
-    "ts": "2026-11-30T18:11:54.694560-03:00"
   }
 ]

@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23198212585": "2026-11-30T18:11:54.694560-03:00",
-    "23198212585": "2026-11-30T18:11:54.694560-03:00",
-    "SHOPEE-22494941454": "2026-11-30T17:12:14.011955-03:00",
-    "22494941454": "2026-11-30T17:12:14.011955-03:00",
-    "SHOPEE-55359781665": "2026-11-30T17:12:14.011955-03:00",
-    "55359781665": "2026-11-30T17:12:14.011955-03:00",
-    "SHOPEE-19499549872": "2026-11-30T18:11:54.694560-03:00",
-    "19499549872": "2026-11-30T18:11:54.694560-03:00",
     "SHOPEE-22898980977": "2026-11-30T19:13:20.662898-03:00",
     "22898980977": "2026-11-30T19:13:20.662898-03:00",
     "SHOPEE-55666184367": "2026-11-30T19:13:20.662898-03:00",
@@ -65,13 +57,13 @@
     "SHOPEE-23797686527": "2026-12-03T15:41:38.698675-03:00",
     "23797686527": "2026-12-03T15:41:38.698675-03:00",
     "SHOPEE-23098440348": "2026-12-03T15:41:38.698675-03:00",
-    "23098440348": "2026-12-03T15:41:38.698675-03:00"
+    "23098440348": "2026-12-03T15:41:38.698675-03:00",
+    "SHOPEE-23399193375": "2026-12-03T18:27:23.570284-03:00",
+    "23399193375": "2026-12-03T18:27:23.570284-03:00",
+    "SHOPEE-21297578652": "2026-12-03T18:27:23.570284-03:00",
+    "21297578652": "2026-12-03T18:27:23.570284-03:00"
   },
   "titulos": {
-    "whey ultra protein concentrado pote 900g ftw": "2026-11-30T18:11:54.694560-03:00",
-    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-11-30T17:12:14.011955-03:00",
-    "saco lavar tenis sapato máquina lavar roupas protege não danifica lavagem segura": "2026-11-30T17:12:14.011955-03:00",
-    "robô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico inte": "2026-11-30T18:11:54.694560-03:00",
     "principia kit duo c 2 protetores solares faciais ps 01 fps 60": "2026-11-30T19:13:20.662898-03:00",
     "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-11-30T19:13:20.662898-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-11-30T20:10:49.993261-03:00",
@@ -100,7 +92,9 @@
     "whey protein concentrado 1kg dark lab": "2026-12-02T22:11:57.566546-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-02T22:11:57.566546-03:00",
     "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-03T15:41:38.698675-03:00",
-    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-03T15:41:38.698675-03:00"
+    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-03T15:41:38.698675-03:00",
+    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-03T18:27:23.570284-03:00",
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-03T18:27:23.570284-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -195,10 +189,6 @@
       "preco": 11.45,
       "ts": "2026-11-21T10:16:30.974854-03:00"
     },
-    "SHOPEE-58208872077": {
-      "preco": 59.9,
-      "ts": "2026-11-19T16:26:41.693965-03:00"
-    },
     "SHOPEE-23597035403": {
       "preco": 9.59,
       "ts": "2026-11-28T16:08:32.423985-03:00"
@@ -249,7 +239,7 @@
     },
     "SHOPEE-21297578652": {
       "preco": 38.0,
-      "ts": "2026-11-29T21:26:36.630584-03:00"
+      "ts": "2026-12-03T18:27:23.570284-03:00"
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
@@ -260,8 +250,8 @@
       "ts": "2026-11-29T22:15:11.338634-03:00"
     },
     "SHOPEE-23399193375": {
-      "preco": 39.8,
-      "ts": "2026-11-30T15:25:00.621379-03:00"
+      "preco": 39.9,
+      "ts": "2026-12-03T18:27:23.570284-03:00"
     },
     "SHOPEE-58207663151": {
       "preco": 11.99,
