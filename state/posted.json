@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22898980977": "2026-11-30T19:13:20.662898-03:00",
-    "22898980977": "2026-11-30T19:13:20.662898-03:00",
-    "SHOPEE-55666184367": "2026-11-30T19:13:20.662898-03:00",
-    "55666184367": "2026-11-30T19:13:20.662898-03:00",
     "SHOPEE-58200879255": "2026-11-30T20:10:49.993261-03:00",
     "58200879255": "2026-11-30T20:10:49.993261-03:00",
     "SHOPEE-58250184742": "2026-11-30T20:10:49.993261-03:00",
@@ -61,11 +57,13 @@
     "SHOPEE-23399193375": "2026-12-03T18:27:23.570284-03:00",
     "23399193375": "2026-12-03T18:27:23.570284-03:00",
     "SHOPEE-21297578652": "2026-12-03T18:27:23.570284-03:00",
-    "21297578652": "2026-12-03T18:27:23.570284-03:00"
+    "21297578652": "2026-12-03T18:27:23.570284-03:00",
+    "SHOPEE-23197485445": "2026-12-03T20:08:56.829980-03:00",
+    "23197485445": "2026-12-03T20:08:56.829980-03:00",
+    "SHOPEE-58260024382": "2026-12-03T20:08:56.829980-03:00",
+    "58260024382": "2026-12-03T20:08:56.829980-03:00"
   },
   "titulos": {
-    "principia kit duo c 2 protetores solares faciais ps 01 fps 60": "2026-11-30T19:13:20.662898-03:00",
-    "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-11-30T19:13:20.662898-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-11-30T20:10:49.993261-03:00",
     "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2026-11-30T20:10:49.993261-03:00",
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-11-30T22:27:24.132577-03:00",
@@ -94,7 +92,9 @@
     "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-03T15:41:38.698675-03:00",
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-03T15:41:38.698675-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-03T18:27:23.570284-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-03T18:27:23.570284-03:00"
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-03T18:27:23.570284-03:00",
+    "whey protein fuse 900g isolate dark lab": "2026-12-03T20:08:56.829980-03:00",
+    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-03T20:08:56.829980-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -127,7 +127,7 @@
     },
     "SHOPEE-23197485445": {
       "preco": 78.9,
-      "ts": "2026-11-26T15:09:55.173132-03:00"
+      "ts": "2026-12-03T20:08:56.829980-03:00"
     },
     "SHOPEE-22199220609": {
       "preco": 39.99,
@@ -388,6 +388,10 @@
     "SHOPEE-44464548182": {
       "preco": 46.9,
       "ts": "2026-12-02T17:27:26.024402-03:00"
+    },
+    "SHOPEE-58260024382": {
+      "preco": 14.97,
+      "ts": "2026-12-03T20:08:56.829980-03:00"
     }
   },
   "alertas": {}
