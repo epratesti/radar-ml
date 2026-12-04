@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-18598350302": "2026-12-01T14:11:38.262887-03:00",
-    "18598350302": "2026-12-01T14:11:38.262887-03:00",
-    "SHOPEE-44213872297": "2026-12-01T14:11:38.262887-03:00",
-    "44213872297": "2026-12-01T14:11:38.262887-03:00",
-    "SHOPEE-22791523448": "2026-12-01T16:31:04.101767-03:00",
-    "22791523448": "2026-12-01T16:31:04.101767-03:00",
     "SHOPEE-58256926114": "2026-12-01T18:12:03.707647-03:00",
     "58256926114": "2026-12-01T18:12:03.707647-03:00",
     "SHOPEE-58264628974": "2026-12-01T18:12:03.707647-03:00",
@@ -24,8 +18,8 @@
     "58264684239": "2026-12-02T07:09:00.144535-03:00",
     "SHOPEE-23497594302": "2026-12-02T17:27:26.024402-03:00",
     "23497594302": "2026-12-02T17:27:26.024402-03:00",
-    "SHOPEE-44464548182": "2026-12-02T17:27:26.024402-03:00",
-    "44464548182": "2026-12-02T17:27:26.024402-03:00",
+    "SHOPEE-44464548182": "2026-12-04T16:39:36.001441-03:00",
+    "44464548182": "2026-12-04T16:39:36.001441-03:00",
     "SHOPEE-23096150316": "2026-12-02T20:12:54.800558-03:00",
     "23096150316": "2026-12-02T20:12:54.800558-03:00",
     "SHOPEE-18499853587": "2026-12-02T20:12:54.800558-03:00",
@@ -65,12 +59,11 @@
     "SHOPEE-58207663151": "2026-12-04T08:17:44.586334-03:00",
     "58207663151": "2026-12-04T08:17:44.586334-03:00",
     "SHOPEE-23198072057": "2026-12-04T08:17:44.586334-03:00",
-    "23198072057": "2026-12-04T08:17:44.586334-03:00"
+    "23198072057": "2026-12-04T08:17:44.586334-03:00",
+    "SHOPEE-22791523448": "2026-12-04T16:39:36.001441-03:00",
+    "22791523448": "2026-12-04T16:39:36.001441-03:00"
   },
   "titulos": {
-    "alaxe5 generation original speaker immediate shipping best price": "2026-12-01T14:11:38.262887-03:00",
-    "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-01T14:11:38.262887-03:00",
-    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-01T16:31:04.101767-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-01T18:12:03.707647-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-01T18:12:03.707647-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-01T19:12:25.099291-03:00",
@@ -80,7 +73,7 @@
     "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-12-02T07:09:00.144535-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00",
     "romantic crown mochila de vlagem expansível bolsa executiva notebook masculina e": "2026-12-02T17:27:26.024402-03:00",
-    "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-02T17:27:26.024402-03:00",
+    "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-04T16:39:36.001441-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-02T20:12:54.800558-03:00",
     "carregador sem fio 5000 10000mah iphone": "2026-12-02T20:12:54.800558-03:00",
     "fone de ouvido sem fio com cancelamento de ruído bluetooth pop up": "2026-12-02T21:12:42.375753-03:00",
@@ -100,7 +93,8 @@
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-04T07:06:46.024714-03:00",
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-04T07:06:46.024714-03:00",
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-04T08:17:44.586334-03:00",
-    "bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1": "2026-12-04T08:17:44.586334-03:00"
+    "bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1": "2026-12-04T08:17:44.586334-03:00",
+    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-04T16:39:36.001441-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -277,7 +271,7 @@
     },
     "SHOPEE-22791523448": {
       "preco": 20.99,
-      "ts": "2026-12-01T16:31:04.101767-03:00"
+      "ts": "2026-12-04T16:39:36.001441-03:00"
     },
     "SHOPEE-58250947403": {
       "preco": 11.58,
@@ -392,8 +386,8 @@
       "ts": "2026-12-01T14:11:38.262887-03:00"
     },
     "SHOPEE-44464548182": {
-      "preco": 46.9,
-      "ts": "2026-12-02T17:27:26.024402-03:00"
+      "preco": 32.9,
+      "ts": "2026-12-04T16:39:36.001441-03:00"
     },
     "SHOPEE-58260024382": {
       "preco": 14.97,

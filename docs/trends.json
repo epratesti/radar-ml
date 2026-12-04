@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-22791523448",
+    "titulo": "Mini Aspirador De pó Portátil Automotivo e Casa Potente Recarregável",
+    "preco": 20.99,
+    "desconto": 79,
+    "vendas": 7534,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlcl5xgwbp530f",
+    "link": "https://s.shopee.com.br/5LDyO67zRN",
+    "fonte": "shopee",
+    "ts": "2026-12-04T16:39:36.001441-03:00"
+  },
+  {
+    "id": "SHOPEE-44464548182",
+    "titulo": "Body Splash Corporal Cheiro de Rica N2 Kokeshi 200ml Floral Fresco Frutado",
+    "preco": 32.9,
+    "desconto": 30,
+    "vendas": 5086,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mtquf9epl34371",
+    "link": "https://s.shopee.com.br/1BOQeh5SH2",
+    "fonte": "shopee",
+    "ts": "2026-12-04T16:39:36.001441-03:00"
+  },
+  {
     "id": "SHOPEE-23198072057",
     "titulo": "Bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1",
     "preco": 37.28,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/8KrUqXILic",
     "fonte": "shopee",
     "ts": "2026-12-01T19:12:25.099291-03:00"
-  },
-  {
-    "id": "SHOPEE-58264628974",
-    "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
-    "preco": 29.9,
-    "desconto": 70,
-    "vendas": 3612,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
-    "link": "https://s.shopee.com.br/LpBr3l5NA",
-    "fonte": "shopee",
-    "ts": "2026-12-01T18:12:03.707647-03:00"
-  },
-  {
-    "id": "SHOPEE-58256926114",
-    "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
-    "preco": 31.97,
-    "desconto": 81,
-    "vendas": 12343,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
-    "link": "https://s.shopee.com.br/9V3TtgTeSx",
-    "fonte": "shopee",
-    "ts": "2026-12-01T18:12:03.707647-03:00"
   }
 ]
