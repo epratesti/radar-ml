@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58257901118": "2026-11-30T22:27:24.132577-03:00",
-    "58257901118": "2026-11-30T22:27:24.132577-03:00",
-    "SHOPEE-52905774499": "2026-11-30T22:27:24.132577-03:00",
-    "52905774499": "2026-11-30T22:27:24.132577-03:00",
     "SHOPEE-22093160276": "2026-12-01T07:08:26.869446-03:00",
     "22093160276": "2026-12-01T07:08:26.869446-03:00",
     "SHOPEE-23198988208": "2026-12-01T07:08:26.869446-03:00",
@@ -65,11 +61,13 @@
     "SHOPEE-20607193834": "2026-12-03T22:09:18.899978-03:00",
     "20607193834": "2026-12-03T22:09:18.899978-03:00",
     "SHOPEE-58251249633": "2026-12-03T22:09:18.899978-03:00",
-    "58251249633": "2026-12-03T22:09:18.899978-03:00"
+    "58251249633": "2026-12-03T22:09:18.899978-03:00",
+    "SHOPEE-58257901118": "2026-12-04T07:06:46.024714-03:00",
+    "58257901118": "2026-12-04T07:06:46.024714-03:00",
+    "SHOPEE-22099191110": "2026-12-04T07:06:46.024714-03:00",
+    "22099191110": "2026-12-04T07:06:46.024714-03:00"
   },
   "titulos": {
-    "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-11-30T22:27:24.132577-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-11-30T22:27:24.132577-03:00",
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-01T07:08:26.869446-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-01T07:08:26.869446-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2026-12-01T14:11:38.262887-03:00",
@@ -100,7 +98,9 @@
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-03T21:10:06.304968-03:00",
     "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-03T21:10:06.304968-03:00",
     "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-03T22:09:18.899978-03:00",
-    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-03T22:09:18.899978-03:00"
+    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-03T22:09:18.899978-03:00",
+    "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-04T07:06:46.024714-03:00",
+    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-04T07:06:46.024714-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -216,8 +216,8 @@
       "ts": "2026-12-01T07:08:26.869446-03:00"
     },
     "SHOPEE-22099191110": {
-      "preco": 27.99,
-      "ts": "2026-11-28T15:44:16.468846-03:00"
+      "preco": 27.98,
+      "ts": "2026-12-04T07:06:46.024714-03:00"
     },
     "SHOPEE-18499853587": {
       "preco": 29.31,
@@ -345,7 +345,7 @@
     },
     "SHOPEE-58257901118": {
       "preco": 46.11,
-      "ts": "2026-11-30T22:27:24.132577-03:00"
+      "ts": "2026-12-04T07:06:46.024714-03:00"
     },
     "SHOPEE-18350470458": {
       "preco": 29.9,
