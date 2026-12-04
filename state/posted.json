@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58200879255": "2026-11-30T20:10:49.993261-03:00",
-    "58200879255": "2026-11-30T20:10:49.993261-03:00",
-    "SHOPEE-58250184742": "2026-11-30T20:10:49.993261-03:00",
-    "58250184742": "2026-11-30T20:10:49.993261-03:00",
     "SHOPEE-58257901118": "2026-11-30T22:27:24.132577-03:00",
     "58257901118": "2026-11-30T22:27:24.132577-03:00",
     "SHOPEE-52905774499": "2026-11-30T22:27:24.132577-03:00",
@@ -61,11 +57,13 @@
     "SHOPEE-23197485445": "2026-12-03T20:08:56.829980-03:00",
     "23197485445": "2026-12-03T20:08:56.829980-03:00",
     "SHOPEE-58260024382": "2026-12-03T20:08:56.829980-03:00",
-    "58260024382": "2026-12-03T20:08:56.829980-03:00"
+    "58260024382": "2026-12-03T20:08:56.829980-03:00",
+    "SHOPEE-23898692172": "2026-12-03T21:10:06.304968-03:00",
+    "23898692172": "2026-12-03T21:10:06.304968-03:00",
+    "SHOPEE-22098878065": "2026-12-03T21:10:06.304968-03:00",
+    "22098878065": "2026-12-03T21:10:06.304968-03:00"
   },
   "titulos": {
-    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-11-30T20:10:49.993261-03:00",
-    "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2026-11-30T20:10:49.993261-03:00",
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-11-30T22:27:24.132577-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-11-30T22:27:24.132577-03:00",
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-01T07:08:26.869446-03:00",
@@ -94,7 +92,9 @@
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-03T18:27:23.570284-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-03T18:27:23.570284-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-12-03T20:08:56.829980-03:00",
-    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-03T20:08:56.829980-03:00"
+    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-03T20:08:56.829980-03:00",
+    "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-03T21:10:06.304968-03:00",
+    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-03T21:10:06.304968-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -110,8 +110,8 @@
       "ts": "2026-11-29T19:10:30.005541-03:00"
     },
     "SHOPEE-23898692172": {
-      "preco": 51.99,
-      "ts": "2026-11-27T15:10:12.037726-03:00"
+      "preco": 57.77,
+      "ts": "2026-12-03T21:10:06.304968-03:00"
     },
     "SHOPEE-23994387054": {
       "preco": 41.49,
@@ -392,6 +392,10 @@
     "SHOPEE-58260024382": {
       "preco": 14.97,
       "ts": "2026-12-03T20:08:56.829980-03:00"
+    },
+    "SHOPEE-22098878065": {
+      "preco": 19.9,
+      "ts": "2026-12-03T21:10:06.304968-03:00"
     }
   },
   "alertas": {}
