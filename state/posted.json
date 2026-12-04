@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22093160276": "2026-12-01T07:08:26.869446-03:00",
-    "22093160276": "2026-12-01T07:08:26.869446-03:00",
-    "SHOPEE-23198988208": "2026-12-01T07:08:26.869446-03:00",
-    "23198988208": "2026-12-01T07:08:26.869446-03:00",
     "SHOPEE-18598350302": "2026-12-01T14:11:38.262887-03:00",
     "18598350302": "2026-12-01T14:11:38.262887-03:00",
     "SHOPEE-44213872297": "2026-12-01T14:11:38.262887-03:00",
@@ -65,11 +61,13 @@
     "SHOPEE-58257901118": "2026-12-04T07:06:46.024714-03:00",
     "58257901118": "2026-12-04T07:06:46.024714-03:00",
     "SHOPEE-22099191110": "2026-12-04T07:06:46.024714-03:00",
-    "22099191110": "2026-12-04T07:06:46.024714-03:00"
+    "22099191110": "2026-12-04T07:06:46.024714-03:00",
+    "SHOPEE-58207663151": "2026-12-04T08:17:44.586334-03:00",
+    "58207663151": "2026-12-04T08:17:44.586334-03:00",
+    "SHOPEE-23198072057": "2026-12-04T08:17:44.586334-03:00",
+    "23198072057": "2026-12-04T08:17:44.586334-03:00"
   },
   "titulos": {
-    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-01T07:08:26.869446-03:00",
-    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-01T07:08:26.869446-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2026-12-01T14:11:38.262887-03:00",
     "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-01T14:11:38.262887-03:00",
     "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-01T16:31:04.101767-03:00",
@@ -100,7 +98,9 @@
     "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-03T22:09:18.899978-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-03T22:09:18.899978-03:00",
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-04T07:06:46.024714-03:00",
-    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-04T07:06:46.024714-03:00"
+    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-04T07:06:46.024714-03:00",
+    "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-04T08:17:44.586334-03:00",
+    "bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1": "2026-12-04T08:17:44.586334-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -261,7 +261,7 @@
     },
     "SHOPEE-58207663151": {
       "preco": 11.99,
-      "ts": "2026-11-28T16:08:32.423985-03:00"
+      "ts": "2026-12-04T08:17:44.586334-03:00"
     },
     "SHOPEE-20399896346": {
       "preco": 19.99,
@@ -402,6 +402,10 @@
     "SHOPEE-22098878065": {
       "preco": 19.9,
       "ts": "2026-12-03T21:10:06.304968-03:00"
+    },
+    "SHOPEE-23198072057": {
+      "preco": 37.28,
+      "ts": "2026-12-04T08:17:44.586334-03:00"
     }
   },
   "alertas": {}
