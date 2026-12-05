@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58214853079": "2026-12-01T21:13:20.853068-03:00",
-    "58214853079": "2026-12-01T21:13:20.853068-03:00",
-    "SHOPEE-18350470458": "2026-12-01T21:13:20.853068-03:00",
-    "18350470458": "2026-12-01T21:13:20.853068-03:00",
     "SHOPEE-58258562285": "2026-12-02T07:09:00.144535-03:00",
     "58258562285": "2026-12-02T07:09:00.144535-03:00",
     "SHOPEE-58264684239": "2026-12-02T07:09:00.144535-03:00",
@@ -55,11 +51,13 @@
     "SHOPEE-22791523448": "2026-12-04T16:39:36.001441-03:00",
     "22791523448": "2026-12-04T16:39:36.001441-03:00",
     "SHOPEE-52905774499": "2026-12-04T20:09:01.241479-03:00",
-    "52905774499": "2026-12-04T20:09:01.241479-03:00"
+    "52905774499": "2026-12-04T20:09:01.241479-03:00",
+    "SHOPEE-22094238842": "2026-12-04T22:09:07.751245-03:00",
+    "22094238842": "2026-12-04T22:09:07.751245-03:00",
+    "SHOPEE-22392993399": "2026-12-04T22:09:07.751245-03:00",
+    "22392993399": "2026-12-04T22:09:07.751245-03:00"
   },
   "titulos": {
-    "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-01T21:13:20.853068-03:00",
-    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-01T21:13:20.853068-03:00",
     "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-12-02T07:09:00.144535-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00",
     "romantic crown mochila de vlagem expansível bolsa executiva notebook masculina e": "2026-12-02T17:27:26.024402-03:00",
@@ -85,7 +83,9 @@
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-04T08:17:44.586334-03:00",
     "bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1": "2026-12-04T08:17:44.586334-03:00",
     "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-04T16:39:36.001441-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-04T20:09:01.241479-03:00"
+    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-04T20:09:01.241479-03:00",
+    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-04T22:09:07.751245-03:00",
+    "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-04T22:09:07.751245-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -98,7 +98,7 @@
     },
     "SHOPEE-22094238842": {
       "preco": 24.9,
-      "ts": "2026-11-29T19:10:30.005541-03:00"
+      "ts": "2026-12-04T22:09:07.751245-03:00"
     },
     "SHOPEE-23898692172": {
       "preco": 57.77,
@@ -126,7 +126,7 @@
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
-      "ts": "2026-11-28T15:44:16.468846-03:00"
+      "ts": "2026-12-04T22:09:07.751245-03:00"
     },
     "SHOPEE-58262387632": {
       "preco": 61.52,
