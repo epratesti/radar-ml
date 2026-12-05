@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58258562285": "2026-12-02T07:09:00.144535-03:00",
-    "58258562285": "2026-12-02T07:09:00.144535-03:00",
-    "SHOPEE-58264684239": "2026-12-02T07:09:00.144535-03:00",
-    "58264684239": "2026-12-02T07:09:00.144535-03:00",
     "SHOPEE-23497594302": "2026-12-02T17:27:26.024402-03:00",
     "23497594302": "2026-12-02T17:27:26.024402-03:00",
     "SHOPEE-44464548182": "2026-12-04T16:39:36.001441-03:00",
@@ -59,11 +55,13 @@
     "SHOPEE-20398185214": "2026-12-05T07:06:45.730353-03:00",
     "20398185214": "2026-12-05T07:06:45.730353-03:00",
     "SHOPEE-19697980846": "2026-12-05T07:06:45.730353-03:00",
-    "19697980846": "2026-12-05T07:06:45.730353-03:00"
+    "19697980846": "2026-12-05T07:06:45.730353-03:00",
+    "SHOPEE-22093160276": "2026-12-05T08:08:58.953277-03:00",
+    "22093160276": "2026-12-05T08:08:58.953277-03:00",
+    "SHOPEE-23198988208": "2026-12-05T08:08:58.953277-03:00",
+    "23198988208": "2026-12-05T08:08:58.953277-03:00"
   },
   "titulos": {
-    "suporte organizador de ovos dispenser para geladeira prático anti queda utensíli": "2026-12-02T07:09:00.144535-03:00",
-    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-02T07:09:00.144535-03:00",
     "romantic crown mochila de vlagem expansível bolsa executiva notebook masculina e": "2026-12-02T17:27:26.024402-03:00",
     "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-04T16:39:36.001441-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-02T20:12:54.800558-03:00",
@@ -91,7 +89,9 @@
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-04T22:09:07.751245-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-04T22:09:07.751245-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-05T07:06:45.730353-03:00",
-    "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-05T07:06:45.730353-03:00"
+    "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-05T07:06:45.730353-03:00",
+    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-05T08:08:58.953277-03:00",
+    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-05T08:08:58.953277-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -100,7 +100,7 @@
     },
     "SHOPEE-23198988208": {
       "preco": 15.89,
-      "ts": "2026-12-01T07:08:26.869446-03:00"
+      "ts": "2026-12-05T08:08:58.953277-03:00"
     },
     "SHOPEE-22094238842": {
       "preco": 24.9,
@@ -204,7 +204,7 @@
     },
     "SHOPEE-22093160276": {
       "preco": 43.99,
-      "ts": "2026-12-01T07:08:26.869446-03:00"
+      "ts": "2026-12-05T08:08:58.953277-03:00"
     },
     "SHOPEE-22099191110": {
       "preco": 27.98,
