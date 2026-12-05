@@ -59,7 +59,9 @@
     "SHOPEE-22093160276": "2026-12-05T08:08:58.953277-03:00",
     "22093160276": "2026-12-05T08:08:58.953277-03:00",
     "SHOPEE-23198988208": "2026-12-05T08:08:58.953277-03:00",
-    "23198988208": "2026-12-05T08:08:58.953277-03:00"
+    "23198988208": "2026-12-05T08:08:58.953277-03:00",
+    "SHOPEE-20999203046": "2026-12-05T10:24:00.054361-03:00",
+    "20999203046": "2026-12-05T10:24:00.054361-03:00"
   },
   "titulos": {
     "romantic crown mochila de vlagem expansível bolsa executiva notebook masculina e": "2026-12-02T17:27:26.024402-03:00",
@@ -91,7 +93,8 @@
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-05T07:06:45.730353-03:00",
     "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-05T07:06:45.730353-03:00",
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-05T08:08:58.953277-03:00",
-    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-05T08:08:58.953277-03:00"
+    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-05T08:08:58.953277-03:00",
+    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-05T10:24:00.054361-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -181,10 +184,6 @@
     "SHOPEE-18598350302": {
       "preco": 46.99,
       "ts": "2026-12-01T14:11:38.262887-03:00"
-    },
-    "SHOPEE-23093960843": {
-      "preco": 11.45,
-      "ts": "2026-11-21T10:16:30.974854-03:00"
     },
     "SHOPEE-23597035403": {
       "preco": 9.59,
@@ -322,10 +321,6 @@
       "preco": 90.0,
       "ts": "2026-11-26T21:23:12.957083-03:00"
     },
-    "SHOPEE-23195818961": {
-      "preco": 14.99,
-      "ts": "2026-11-21T10:16:30.974854-03:00"
-    },
     "SHOPEE-22099046331": {
       "preco": 11.45,
       "ts": "2026-11-21T14:55:19.125918-03:00"
@@ -359,8 +354,8 @@
       "ts": "2026-11-29T19:10:30.005541-03:00"
     },
     "SHOPEE-20999203046": {
-      "preco": 129.99,
-      "ts": "2026-11-29T20:09:36.714201-03:00"
+      "preco": 145.99,
+      "ts": "2026-12-05T10:24:00.054361-03:00"
     },
     "SHOPEE-22497773735": {
       "preco": 109.98,
