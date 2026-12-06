@@ -2,14 +2,6 @@
   "ids": {
     "SHOPEE-44464548182": "2026-12-04T16:39:36.001441-03:00",
     "44464548182": "2026-12-04T16:39:36.001441-03:00",
-    "SHOPEE-23399193375": "2026-12-03T18:27:23.570284-03:00",
-    "23399193375": "2026-12-03T18:27:23.570284-03:00",
-    "SHOPEE-21297578652": "2026-12-03T18:27:23.570284-03:00",
-    "21297578652": "2026-12-03T18:27:23.570284-03:00",
-    "SHOPEE-23197485445": "2026-12-03T20:08:56.829980-03:00",
-    "23197485445": "2026-12-03T20:08:56.829980-03:00",
-    "SHOPEE-58260024382": "2026-12-03T20:08:56.829980-03:00",
-    "58260024382": "2026-12-03T20:08:56.829980-03:00",
     "SHOPEE-23898692172": "2026-12-03T21:10:06.304968-03:00",
     "23898692172": "2026-12-03T21:10:06.304968-03:00",
     "SHOPEE-22098878065": "2026-12-03T21:10:06.304968-03:00",
@@ -61,14 +53,12 @@
     "SHOPEE-58264684239": "2026-12-06T11:16:40.200642-03:00",
     "58264684239": "2026-12-06T11:16:40.200642-03:00",
     "SHOPEE-58216013968": "2026-12-06T16:07:41.435657-03:00",
-    "58216013968": "2026-12-06T16:07:41.435657-03:00"
+    "58216013968": "2026-12-06T16:07:41.435657-03:00",
+    "SHOPEE-55359781665": "2026-12-06T20:23:32.706634-03:00",
+    "55359781665": "2026-12-06T20:23:32.706634-03:00"
   },
   "titulos": {
     "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-04T16:39:36.001441-03:00",
-    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-03T18:27:23.570284-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-03T18:27:23.570284-03:00",
-    "whey protein fuse 900g isolate dark lab": "2026-12-03T20:08:56.829980-03:00",
-    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-03T20:08:56.829980-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-03T21:10:06.304968-03:00",
     "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-03T21:10:06.304968-03:00",
     "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-03T22:09:18.899978-03:00",
@@ -94,7 +84,8 @@
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-06T09:09:56.399279-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-06T11:16:40.200642-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-06T11:16:40.200642-03:00",
-    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-06T16:07:41.435657-03:00"
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-06T16:07:41.435657-03:00",
+    "kit 2 saco lavar tenis sapato maquina lavar roupas protege nao danifica lavagem ": "2026-12-06T20:23:32.706634-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -166,8 +157,8 @@
       "ts": "2026-11-29T21:26:36.630584-03:00"
     },
     "SHOPEE-55359781665": {
-      "preco": 21.99,
-      "ts": "2026-11-30T17:12:14.011955-03:00"
+      "preco": 35.9,
+      "ts": "2026-12-06T20:23:32.706634-03:00"
     },
     "SHOPEE-23198212585": {
       "preco": 57.9,
