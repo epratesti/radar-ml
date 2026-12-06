@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-19499549872",
+    "titulo": "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+    "preco": 42.69,
+    "desconto": 55,
+    "vendas": 2229,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wi3azb4nid1e",
+    "link": "https://s.shopee.com.br/4VescoB6yi",
+    "fonte": "shopee",
+    "ts": "2026-12-05T22:09:39.978222-03:00"
+  },
+  {
+    "id": "SHOPEE-22099046331",
+    "titulo": "1/2 Peças Suporte de Canto e Reta Porta Shampoo Prateleira Para Banheiro Organizador com Adesivo",
+    "preco": 11.45,
+    "desconto": 73,
+    "vendas": 23329,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
+    "link": "https://s.shopee.com.br/4fyKiZPbuD",
+    "fonte": "shopee",
+    "ts": "2026-12-05T22:09:39.978222-03:00"
+  },
+  {
     "id": "SHOPEE-20197726295",
     "titulo": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
     "preco": 15.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/3qP5YMgODy",
     "fonte": "shopee",
     "ts": "2026-12-02T22:11:57.566546-03:00"
-  },
-  {
-    "id": "SHOPEE-23293253949",
-    "titulo": "Whey Protein Concentrado 1Kg Dark Lab",
-    "preco": 118.92,
-    "desconto": 48,
-    "vendas": 2931,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzkq1yrpylqtc1",
-    "link": "https://s.shopee.com.br/60Ta8Lu8k1",
-    "fonte": "shopee",
-    "ts": "2026-12-02T22:11:57.566546-03:00"
-  },
-  {
-    "id": "SHOPEE-23893966960",
-    "titulo": "Principia Kit Essencial GL-03 + CH + VC + PS-01 FPS 60 ou PS-05 FPS 70",
-    "preco": 163.08,
-    "desconto": 30,
-    "vendas": 5428,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820md-mseerrdpq0w615",
-    "link": "https://s.shopee.com.br/8fULF9H52i",
-    "fonte": "shopee",
-    "ts": "2026-12-02T21:12:42.375753-03:00"
   }
 ]
