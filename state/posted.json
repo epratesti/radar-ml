@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-44464548182": "2026-12-04T16:39:36.001441-03:00",
     "44464548182": "2026-12-04T16:39:36.001441-03:00",
-    "SHOPEE-23797686527": "2026-12-03T15:41:38.698675-03:00",
-    "23797686527": "2026-12-03T15:41:38.698675-03:00",
-    "SHOPEE-23098440348": "2026-12-03T15:41:38.698675-03:00",
-    "23098440348": "2026-12-03T15:41:38.698675-03:00",
     "SHOPEE-23399193375": "2026-12-03T18:27:23.570284-03:00",
     "23399193375": "2026-12-03T18:27:23.570284-03:00",
     "SHOPEE-21297578652": "2026-12-03T18:27:23.570284-03:00",
@@ -63,12 +59,12 @@
     "SHOPEE-22199220609": "2026-12-06T11:16:40.200642-03:00",
     "22199220609": "2026-12-06T11:16:40.200642-03:00",
     "SHOPEE-58264684239": "2026-12-06T11:16:40.200642-03:00",
-    "58264684239": "2026-12-06T11:16:40.200642-03:00"
+    "58264684239": "2026-12-06T11:16:40.200642-03:00",
+    "SHOPEE-58216013968": "2026-12-06T16:07:41.435657-03:00",
+    "58216013968": "2026-12-06T16:07:41.435657-03:00"
   },
   "titulos": {
     "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-04T16:39:36.001441-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-03T15:41:38.698675-03:00",
-    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-03T15:41:38.698675-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-03T18:27:23.570284-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-03T18:27:23.570284-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-12-03T20:08:56.829980-03:00",
@@ -97,7 +93,8 @@
     "robô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico inte": "2026-12-05T22:09:39.978222-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-06T09:09:56.399279-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-06T11:16:40.200642-03:00",
-    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-06T11:16:40.200642-03:00"
+    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-06T11:16:40.200642-03:00",
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-06T16:07:41.435657-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -191,10 +188,6 @@
     "SHOPEE-23597035403": {
       "preco": 9.59,
       "ts": "2026-11-28T16:08:32.423985-03:00"
-    },
-    "SHOPEE-45963749827": {
-      "preco": 34.98,
-      "ts": "2026-11-22T13:11:15.015536-03:00"
     },
     "SHOPEE-49610876725": {
       "preco": 71.9,
@@ -395,6 +388,10 @@
     "SHOPEE-22099046331": {
       "preco": 11.45,
       "ts": "2026-12-05T22:09:39.978222-03:00"
+    },
+    "SHOPEE-58216013968": {
+      "preco": 14.97,
+      "ts": "2026-12-06T16:07:41.435657-03:00"
     }
   },
   "alertas": {}
