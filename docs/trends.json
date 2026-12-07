@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23898692172",
+    "titulo": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
+    "preco": 57.77,
+    "desconto": 50,
+    "vendas": 16729,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mbw84yf3pvcl00",
+    "link": "https://s.shopee.com.br/5fqtVMKDLV",
+    "fonte": "shopee",
+    "ts": "2026-12-06T21:10:48.911781-03:00"
+  },
+  {
+    "id": "SHOPEE-58264628974",
+    "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
+    "preco": 29.9,
+    "desconto": 70,
+    "vendas": 3667,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
+    "link": "https://s.shopee.com.br/20xXeE2Ha7",
+    "fonte": "shopee",
+    "ts": "2026-12-06T21:10:48.911781-03:00"
+  },
+  {
     "id": "SHOPEE-55359781665",
     "titulo": "Kit 2 Saco Lavar Tenis Sapato Maquina Lavar Roupas Protege Nao Danifica Lavagem Sapato Lavanderia",
     "preco": 35.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/1qe69amJ45",
     "fonte": "shopee",
     "ts": "2026-12-03T21:10:06.304968-03:00"
-  },
-  {
-    "id": "SHOPEE-58260024382",
-    "titulo": "Chinelo Feminino Leve e Prático Para Uso em Praia e Lazer",
-    "preco": 14.97,
-    "desconto": 70,
-    "vendas": 8759,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mum5w17d61vrd7",
-    "link": "https://s.shopee.com.br/20xWAjNxvc",
-    "fonte": "shopee",
-    "ts": "2026-12-03T20:08:56.829980-03:00"
-  },
-  {
-    "id": "SHOPEE-23197485445",
-    "titulo": "Whey Protein Fuse 900g Isolate Dark Lab",
-    "preco": 78.9,
-    "desconto": 51,
-    "vendas": 4117,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzaxtiavhw6de4",
-    "link": "https://s.shopee.com.br/8KrZpLMzeH",
-    "fonte": "shopee",
-    "ts": "2026-12-03T20:08:56.829980-03:00"
   }
 ]
