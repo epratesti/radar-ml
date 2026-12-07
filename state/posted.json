@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-44464548182": "2026-12-04T16:39:36.001441-03:00",
     "44464548182": "2026-12-04T16:39:36.001441-03:00",
-    "SHOPEE-58207663151": "2026-12-04T08:17:44.586334-03:00",
-    "58207663151": "2026-12-04T08:17:44.586334-03:00",
-    "SHOPEE-23198072057": "2026-12-04T08:17:44.586334-03:00",
-    "23198072057": "2026-12-04T08:17:44.586334-03:00",
     "SHOPEE-22791523448": "2026-12-04T16:39:36.001441-03:00",
     "22791523448": "2026-12-04T16:39:36.001441-03:00",
     "SHOPEE-52905774499": "2026-12-04T20:09:01.241479-03:00",
@@ -49,12 +45,14 @@
     "SHOPEE-23898692172": "2026-12-06T21:10:48.911781-03:00",
     "23898692172": "2026-12-06T21:10:48.911781-03:00",
     "SHOPEE-23098440348": "2026-12-06T22:10:26.015208-03:00",
-    "23098440348": "2026-12-06T22:10:26.015208-03:00"
+    "23098440348": "2026-12-06T22:10:26.015208-03:00",
+    "SHOPEE-22099191110": "2026-12-07T09:10:39.282103-03:00",
+    "22099191110": "2026-12-07T09:10:39.282103-03:00",
+    "SHOPEE-20399896346": "2026-12-07T09:10:39.282103-03:00",
+    "20399896346": "2026-12-07T09:10:39.282103-03:00"
   },
   "titulos": {
     "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-04T16:39:36.001441-03:00",
-    "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-04T08:17:44.586334-03:00",
-    "bolsa feminina nylon impermeável vira mochila transversal tiracolo leve 3em1": "2026-12-04T08:17:44.586334-03:00",
     "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-04T16:39:36.001441-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-04T20:09:01.241479-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-04T22:09:07.751245-03:00",
@@ -76,7 +74,9 @@
     "kit 2 saco lavar tenis sapato maquina lavar roupas protege nao danifica lavagem ": "2026-12-06T20:23:32.706634-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-06T21:10:48.911781-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-06T21:10:48.911781-03:00",
-    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-06T22:10:26.015208-03:00"
+    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-06T22:10:26.015208-03:00",
+    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-07T09:10:39.282103-03:00",
+    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-07T09:10:39.282103-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -181,7 +181,7 @@
     },
     "SHOPEE-22099191110": {
       "preco": 27.98,
-      "ts": "2026-12-04T07:06:46.024714-03:00"
+      "ts": "2026-12-07T09:10:39.282103-03:00"
     },
     "SHOPEE-18499853587": {
       "preco": 29.31,
@@ -229,7 +229,7 @@
     },
     "SHOPEE-20399896346": {
       "preco": 19.99,
-      "ts": "2026-12-01T19:12:25.099291-03:00"
+      "ts": "2026-12-07T09:10:39.282103-03:00"
     },
     "SHOPEE-19499549872": {
       "preco": 42.69,
