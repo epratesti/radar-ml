@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58216363171",
+    "titulo": "CR2032 3V com 1/2/3/4 Cartelas para Relógio, Controle e Eletrônicos",
+    "preco": 10.99,
+    "desconto": 78,
+    "vendas": 4506,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-ms02am2o3vuu6a",
+    "link": "https://s.shopee.com.br/5fquRXJxns",
+    "fonte": "shopee",
+    "ts": "2026-12-08T08:09:14.605143-03:00"
+  },
+  {
+    "id": "SHOPEE-23994387054",
+    "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
+    "preco": 34.9,
+    "desconto": 30,
+    "vendas": 9997,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
+    "link": "https://s.shopee.com.br/9KkECCndUP",
+    "fonte": "shopee",
+    "ts": "2026-12-08T08:09:14.605143-03:00"
+  },
+  {
     "id": "SHOPEE-23497594302",
     "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
     "preco": 99.98,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/8fUQ6yyaP3",
     "fonte": "shopee",
     "ts": "2026-12-05T07:06:45.730353-03:00"
-  },
-  {
-    "id": "SHOPEE-22392993399",
-    "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
-    "preco": 78.9,
-    "desconto": 51,
-    "vendas": 3114,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
-    "link": "https://s.shopee.com.br/AUw4PKEkFk",
-    "fonte": "shopee",
-    "ts": "2026-12-04T22:09:07.751245-03:00"
-  },
-  {
-    "id": "SHOPEE-22094238842",
-    "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-    "preco": 24.9,
-    "desconto": 38,
-    "vendas": 10199,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-    "link": "https://s.shopee.com.br/1qe7Rv2uv6",
-    "fonte": "shopee",
-    "ts": "2026-12-04T22:09:07.751245-03:00"
   }
 ]
