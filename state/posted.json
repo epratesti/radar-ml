@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-44464548182": "2026-12-04T16:39:36.001441-03:00",
-    "44464548182": "2026-12-04T16:39:36.001441-03:00",
-    "SHOPEE-22791523448": "2026-12-04T16:39:36.001441-03:00",
-    "22791523448": "2026-12-04T16:39:36.001441-03:00",
-    "SHOPEE-52905774499": "2026-12-04T20:09:01.241479-03:00",
-    "52905774499": "2026-12-04T20:09:01.241479-03:00",
     "SHOPEE-22094238842": "2026-12-04T22:09:07.751245-03:00",
     "22094238842": "2026-12-04T22:09:07.751245-03:00",
     "SHOPEE-22392993399": "2026-12-04T22:09:07.751245-03:00",
@@ -53,12 +47,13 @@
     "SHOPEE-22397182247": "2026-12-07T11:17:43.702211-03:00",
     "22397182247": "2026-12-07T11:17:43.702211-03:00",
     "SHOPEE-23797686527": "2026-12-07T11:17:43.702211-03:00",
-    "23797686527": "2026-12-07T11:17:43.702211-03:00"
+    "23797686527": "2026-12-07T11:17:43.702211-03:00",
+    "SHOPEE-58251249633": "2026-12-07T21:11:06.475683-03:00",
+    "58251249633": "2026-12-07T21:11:06.475683-03:00",
+    "SHOPEE-58259749592": "2026-12-07T21:11:06.475683-03:00",
+    "58259749592": "2026-12-07T21:11:06.475683-03:00"
   },
   "titulos": {
-    "body splash corporal cheiro de rica n2 kokeshi 200ml floral fresco frutado": "2026-12-04T16:39:36.001441-03:00",
-    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-04T16:39:36.001441-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-04T20:09:01.241479-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-04T22:09:07.751245-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-04T22:09:07.751245-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-05T07:06:45.730353-03:00",
@@ -82,7 +77,9 @@
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-07T09:10:39.282103-03:00",
     "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-07T09:10:39.282103-03:00",
     "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-07T11:17:43.702211-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-07T11:17:43.702211-03:00"
+    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-07T11:17:43.702211-03:00",
+    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-07T21:11:06.475683-03:00",
+    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-07T21:11:06.475683-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -104,10 +101,6 @@
     "SHOPEE-23994387054": {
       "preco": 41.49,
       "ts": "2026-12-05T16:10:00.233291-03:00"
-    },
-    "SHOPEE-58259749592": {
-      "preco": 29.51,
-      "ts": "2026-11-23T19:18:52.773925-03:00"
     },
     "SHOPEE-22494941454": {
       "preco": 59.97,
@@ -211,7 +204,7 @@
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
-      "ts": "2026-12-03T22:09:18.899978-03:00"
+      "ts": "2026-12-07T21:11:06.475683-03:00"
     },
     "SHOPEE-21297578652": {
       "preco": 38.0,
@@ -260,10 +253,6 @@
     "SHOPEE-52905774499": {
       "preco": 48.99,
       "ts": "2026-12-04T20:09:01.241479-03:00"
-    },
-    "SHOPEE-18499695542": {
-      "preco": 23.99,
-      "ts": "2026-11-23T17:08:53.992527-03:00"
     },
     "SHOPEE-58200879255": {
       "preco": 21.6,
@@ -380,6 +369,10 @@
     "SHOPEE-58216013968": {
       "preco": 14.97,
       "ts": "2026-12-06T16:07:41.435657-03:00"
+    },
+    "SHOPEE-58259749592": {
+      "preco": 29.51,
+      "ts": "2026-12-07T21:11:06.475683-03:00"
     }
   },
   "alertas": {}
