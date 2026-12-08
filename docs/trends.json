@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-21297578652",
+    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+    "preco": 38.0,
+    "desconto": 36,
+    "vendas": 6755,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+    "link": "https://s.shopee.com.br/6fjTs9GMyU",
+    "fonte": "shopee",
+    "ts": "2026-12-08T20:58:30.069542-03:00"
+  },
+  {
+    "id": "SHOPEE-52858085838",
+    "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
+    "preco": 44.99,
+    "desconto": 44,
+    "vendas": 6631,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+    "link": "https://s.shopee.com.br/8VB5g0hBuU",
+    "fonte": "shopee",
+    "ts": "2026-12-08T20:58:30.069542-03:00"
+  },
+  {
     "id": "SHOPEE-52905774499",
     "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
     "preco": 48.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/2qWgXCAaiO",
     "fonte": "shopee",
     "ts": "2026-12-05T21:09:47.145864-03:00"
-  },
-  {
-    "id": "SHOPEE-23994387054",
-    "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
-    "preco": 41.49,
-    "desconto": 17,
-    "vendas": 10399,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
-    "link": "https://s.shopee.com.br/3g5kzxDdiU",
-    "fonte": "shopee",
-    "ts": "2026-12-05T16:10:00.233291-03:00"
-  },
-  {
-    "id": "SHOPEE-20999203046",
-    "titulo": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-    "preco": 145.99,
-    "desconto": 27,
-    "vendas": 31362,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
-    "link": "https://s.shopee.com.br/114zA3pTkq",
-    "fonte": "shopee",
-    "ts": "2026-12-05T10:24:00.054361-03:00"
   }
 ]
