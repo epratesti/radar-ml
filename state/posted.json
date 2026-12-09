@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-23994387054": "2026-12-08T08:09:14.605143-03:00",
     "23994387054": "2026-12-08T08:09:14.605143-03:00",
-    "SHOPEE-22099046331": "2026-12-05T22:09:39.978222-03:00",
-    "22099046331": "2026-12-05T22:09:39.978222-03:00",
-    "SHOPEE-19499549872": "2026-12-05T22:09:39.978222-03:00",
-    "19499549872": "2026-12-05T22:09:39.978222-03:00",
     "SHOPEE-23096150316": "2026-12-06T09:09:56.399279-03:00",
     "23096150316": "2026-12-06T09:09:56.399279-03:00",
     "SHOPEE-22199220609": "2026-12-06T11:16:40.200642-03:00",
@@ -59,12 +55,14 @@
     "SHOPEE-58256926114": "2026-12-08T22:09:26.961507-03:00",
     "58256926114": "2026-12-08T22:09:26.961507-03:00",
     "SHOPEE-58257901118": "2026-12-08T22:09:26.961507-03:00",
-    "58257901118": "2026-12-08T22:09:26.961507-03:00"
+    "58257901118": "2026-12-08T22:09:26.961507-03:00",
+    "SHOPEE-23899017576": "2026-12-09T07:07:20.983346-03:00",
+    "23899017576": "2026-12-09T07:07:20.983346-03:00",
+    "SHOPEE-18598350302": "2026-12-09T07:07:20.983346-03:00",
+    "18598350302": "2026-12-09T07:07:20.983346-03:00"
   },
   "titulos": {
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-08T08:09:14.605143-03:00",
-    "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-05T22:09:39.978222-03:00",
-    "robô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico inte": "2026-12-05T22:09:39.978222-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-06T09:09:56.399279-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-06T11:16:40.200642-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-06T11:16:40.200642-03:00",
@@ -91,7 +89,9 @@
     "garrafa térmica cabo madeira para café 1l": "2026-12-08T20:58:30.069542-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-08T20:58:30.069542-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-08T22:09:26.961507-03:00",
-    "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-08T22:09:26.961507-03:00"
+    "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-08T22:09:26.961507-03:00",
+    "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-09T07:07:20.983346-03:00",
+    "alaxe5 generation original speaker immediate shipping best price": "2026-12-09T07:07:20.983346-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -152,7 +152,7 @@
     },
     "SHOPEE-23899017576": {
       "preco": 28.96,
-      "ts": "2026-11-29T21:26:36.630584-03:00"
+      "ts": "2026-12-09T07:07:20.983346-03:00"
     },
     "SHOPEE-55359781665": {
       "preco": 35.9,
@@ -171,8 +171,8 @@
       "ts": "2026-12-06T11:16:40.200642-03:00"
     },
     "SHOPEE-18598350302": {
-      "preco": 46.99,
-      "ts": "2026-12-01T14:11:38.262887-03:00"
+      "preco": 46.98,
+      "ts": "2026-12-09T07:07:20.983346-03:00"
     },
     "SHOPEE-23597035403": {
       "preco": 9.59,
