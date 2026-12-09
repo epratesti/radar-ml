@@ -63,7 +63,11 @@
     "SHOPEE-22494941454": "2026-12-09T11:17:17.952504-03:00",
     "22494941454": "2026-12-09T11:17:17.952504-03:00",
     "SHOPEE-58200879255": "2026-12-09T11:17:17.952504-03:00",
-    "58200879255": "2026-12-09T11:17:17.952504-03:00"
+    "58200879255": "2026-12-09T11:17:17.952504-03:00",
+    "SHOPEE-22199220609": "2026-12-09T12:10:40.332188-03:00",
+    "22199220609": "2026-12-09T12:10:40.332188-03:00",
+    "SHOPEE-22093160276": "2026-12-09T12:10:40.332188-03:00",
+    "22093160276": "2026-12-09T12:10:40.332188-03:00"
   },
   "titulos": {
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-08T08:09:14.605143-03:00",
@@ -97,7 +101,9 @@
     "whey ultra protein concentrado pote 900g ftw": "2026-12-09T09:23:31.304170-03:00",
     "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-09T09:31:04.519690-03:00",
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-09T11:17:17.952504-03:00",
-    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-09T11:17:17.952504-03:00"
+    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-09T11:17:17.952504-03:00",
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-09T12:10:40.332188-03:00",
+    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-09T12:10:40.332188-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -130,7 +136,7 @@
     },
     "SHOPEE-22199220609": {
       "preco": 39.99,
-      "ts": "2026-12-06T11:16:40.200642-03:00"
+      "ts": "2026-12-09T12:10:40.332188-03:00"
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
@@ -190,7 +196,7 @@
     },
     "SHOPEE-22093160276": {
       "preco": 43.99,
-      "ts": "2026-12-05T08:08:58.953277-03:00"
+      "ts": "2026-12-09T12:10:40.332188-03:00"
     },
     "SHOPEE-22099191110": {
       "preco": 27.98,
