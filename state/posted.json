@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-23994387054": "2026-12-08T08:09:14.605143-03:00",
     "23994387054": "2026-12-08T08:09:14.605143-03:00",
-    "SHOPEE-21399069053": "2026-12-05T21:09:47.145864-03:00",
-    "21399069053": "2026-12-05T21:09:47.145864-03:00",
-    "SHOPEE-20197726295": "2026-12-05T21:09:47.145864-03:00",
-    "20197726295": "2026-12-05T21:09:47.145864-03:00",
     "SHOPEE-22099046331": "2026-12-05T22:09:39.978222-03:00",
     "22099046331": "2026-12-05T22:09:39.978222-03:00",
     "SHOPEE-19499549872": "2026-12-05T22:09:39.978222-03:00",
@@ -59,12 +55,14 @@
     "SHOPEE-52858085838": "2026-12-08T20:58:30.069542-03:00",
     "52858085838": "2026-12-08T20:58:30.069542-03:00",
     "SHOPEE-21297578652": "2026-12-08T20:58:30.069542-03:00",
-    "21297578652": "2026-12-08T20:58:30.069542-03:00"
+    "21297578652": "2026-12-08T20:58:30.069542-03:00",
+    "SHOPEE-58256926114": "2026-12-08T22:09:26.961507-03:00",
+    "58256926114": "2026-12-08T22:09:26.961507-03:00",
+    "SHOPEE-58257901118": "2026-12-08T22:09:26.961507-03:00",
+    "58257901118": "2026-12-08T22:09:26.961507-03:00"
   },
   "titulos": {
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-08T08:09:14.605143-03:00",
-    "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-05T21:09:47.145864-03:00",
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-05T21:09:47.145864-03:00",
     "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-05T22:09:39.978222-03:00",
     "robô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico inte": "2026-12-05T22:09:39.978222-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-06T09:09:56.399279-03:00",
@@ -91,7 +89,9 @@
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-08T10:14:56.398917-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-08T10:14:56.398917-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-08T20:58:30.069542-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-08T20:58:30.069542-03:00"
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-08T20:58:30.069542-03:00",
+    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-08T22:09:26.961507-03:00",
+    "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-08T22:09:26.961507-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -248,7 +248,7 @@
     },
     "SHOPEE-58256926114": {
       "preco": 31.97,
-      "ts": "2026-12-01T18:12:03.707647-03:00"
+      "ts": "2026-12-08T22:09:26.961507-03:00"
     },
     "SHOPEE-52905774499": {
       "preco": 48.99,
@@ -296,7 +296,7 @@
     },
     "SHOPEE-58257901118": {
       "preco": 46.11,
-      "ts": "2026-12-04T07:06:46.024714-03:00"
+      "ts": "2026-12-08T22:09:26.961507-03:00"
     },
     "SHOPEE-18350470458": {
       "preco": 29.9,
