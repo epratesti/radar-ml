@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-23994387054": "2026-12-08T08:09:14.605143-03:00",
     "23994387054": "2026-12-08T08:09:14.605143-03:00",
-    "SHOPEE-22397182247": "2026-12-07T11:17:43.702211-03:00",
-    "22397182247": "2026-12-07T11:17:43.702211-03:00",
-    "SHOPEE-23797686527": "2026-12-07T11:17:43.702211-03:00",
-    "23797686527": "2026-12-07T11:17:43.702211-03:00",
     "SHOPEE-58251249633": "2026-12-07T21:11:06.475683-03:00",
     "58251249633": "2026-12-07T21:11:06.475683-03:00",
     "SHOPEE-58259749592": "2026-12-07T21:11:06.475683-03:00",
@@ -53,12 +49,14 @@
     "SHOPEE-22199220609": "2026-12-09T12:10:40.332188-03:00",
     "22199220609": "2026-12-09T12:10:40.332188-03:00",
     "SHOPEE-22093160276": "2026-12-09T12:10:40.332188-03:00",
-    "22093160276": "2026-12-09T12:10:40.332188-03:00"
+    "22093160276": "2026-12-09T12:10:40.332188-03:00",
+    "SHOPEE-8020679826": "2026-12-10T11:31:29.463966-03:00",
+    "8020679826": "2026-12-10T11:31:29.463966-03:00",
+    "SHOPEE-58250947403": "2026-12-10T11:31:29.463966-03:00",
+    "58250947403": "2026-12-10T11:31:29.463966-03:00"
   },
   "titulos": {
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-08T08:09:14.605143-03:00",
-    "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-07T11:17:43.702211-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-07T11:17:43.702211-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-07T21:11:06.475683-03:00",
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-07T21:11:06.475683-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-12-07T21:24:53.758206-03:00",
@@ -82,7 +80,9 @@
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-09T11:17:17.952504-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-09T11:17:17.952504-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-09T12:10:40.332188-03:00",
-    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-09T12:10:40.332188-03:00"
+    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-09T12:10:40.332188-03:00",
+    "liquidificador mondial l 99 turbo 550 w 3 velocidades": "2026-12-10T11:31:29.463966-03:00",
+    "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-12-10T11:31:29.463966-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -234,8 +234,8 @@
       "ts": "2026-12-04T16:39:36.001441-03:00"
     },
     "SHOPEE-58250947403": {
-      "preco": 11.58,
-      "ts": "2026-11-29T22:11:25.188501-03:00"
+      "preco": 15.96,
+      "ts": "2026-12-10T11:31:29.463966-03:00"
     },
     "SHOPEE-58256926114": {
       "preco": 31.97,
@@ -282,8 +282,8 @@
       "ts": "2026-11-26T21:23:12.957083-03:00"
     },
     "SHOPEE-8020679826": {
-      "preco": 103.99,
-      "ts": "2026-11-27T17:09:47.671518-03:00"
+      "preco": 111.99,
+      "ts": "2026-12-10T11:31:29.463966-03:00"
     },
     "SHOPEE-58257901118": {
       "preco": 46.11,

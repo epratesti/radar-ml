@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58250947403",
+    "titulo": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrapante Premium",
+    "preco": 15.96,
+    "desconto": 60,
+    "vendas": 1629,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz5o43odp1ha5",
+    "link": "https://s.shopee.com.br/AUwF01EVos",
+    "fonte": "shopee",
+    "ts": "2026-12-10T11:31:29.463966-03:00"
+  },
+  {
+    "id": "SHOPEE-8020679826",
+    "titulo": "Liquidificador Mondial L‑99 Turbo 550 W 3 Velocidades",
+    "preco": 111.99,
+    "desconto": 35,
+    "vendas": 7033,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc83lzgst4gw71",
+    "link": "https://s.shopee.com.br/2VtxTK91QQ",
+    "fonte": "shopee",
+    "ts": "2026-12-10T11:31:29.463966-03:00"
+  },
+  {
     "id": "SHOPEE-22093160276",
     "titulo": "2026 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAX",
     "preco": 43.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/1CXYNrgnU",
     "fonte": "shopee",
     "ts": "2026-12-07T09:10:39.282103-03:00"
-  },
-  {
-    "id": "SHOPEE-22099191110",
-    "titulo": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
-    "preco": 27.98,
-    "desconto": 76,
-    "vendas": 5384,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
-    "link": "https://s.shopee.com.br/907MGvfHtf",
-    "fonte": "shopee",
-    "ts": "2026-12-07T09:10:39.282103-03:00"
-  },
-  {
-    "id": "SHOPEE-23098440348",
-    "titulo": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
-    "preco": 33.99,
-    "desconto": 66,
-    "vendas": 8999,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
-    "link": "https://s.shopee.com.br/AKcj81nqCI",
-    "fonte": "shopee",
-    "ts": "2026-12-06T22:10:26.015208-03:00"
   }
 ]
