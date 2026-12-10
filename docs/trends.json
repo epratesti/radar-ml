@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-20197726295",
+    "titulo": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
+    "preco": 15.99,
+    "desconto": 73,
+    "vendas": 6325,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
+    "link": "https://s.shopee.com.br/8VBAj6bjHz",
+    "fonte": "shopee",
+    "ts": "2026-12-10T13:09:47.259468-03:00"
+  },
+  {
+    "id": "SHOPEE-58264684239",
+    "titulo": "Kit Hidrabene Clareador Skincare Clareador Facial: Sabonete, Protetor 70 FPS e Sérum Multicorretivo",
+    "preco": 71.16,
+    "desconto": 56,
+    "vendas": 12086,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mvoyqqp7u5tt80",
+    "link": "https://s.shopee.com.br/40ilIpwJWa",
+    "fonte": "shopee",
+    "ts": "2026-12-10T13:09:47.259468-03:00"
+  },
+  {
     "id": "SHOPEE-58262387632",
     "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
     "preco": 79.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/30q97uk7ti",
     "fonte": "shopee",
     "ts": "2026-12-07T21:11:06.475683-03:00"
-  },
-  {
-    "id": "SHOPEE-58251249633",
-    "titulo": "Relógio Retrô Digital Prata LED Unissex Fashion Masculino Feminino Pulseira Inoxidável Alta Qualidade",
-    "preco": 14.9,
-    "desconto": 70,
-    "vendas": 4672,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhnwr6kx4o3n60",
-    "link": "https://s.shopee.com.br/7Kz8QbDcQA",
-    "fonte": "shopee",
-    "ts": "2026-12-07T21:11:06.475683-03:00"
-  },
-  {
-    "id": "SHOPEE-23797686527",
-    "titulo": "Relógio Masculino digital wr | 100 % qualidade | entrega rápida",
-    "preco": 12.5,
-    "desconto": 88,
-    "vendas": 5049,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1zzq6l901gfa2",
-    "link": "https://s.shopee.com.br/7pvP1WBiPF",
-    "fonte": "shopee",
-    "ts": "2026-12-07T11:17:43.702211-03:00"
   }
 ]
