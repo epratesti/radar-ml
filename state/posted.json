@@ -26,8 +26,8 @@
     "52905774499": "2026-12-08T10:14:56.398917-03:00",
     "SHOPEE-52858085838": "2026-12-08T20:58:30.069542-03:00",
     "52858085838": "2026-12-08T20:58:30.069542-03:00",
-    "SHOPEE-21297578652": "2026-12-08T20:58:30.069542-03:00",
-    "21297578652": "2026-12-08T20:58:30.069542-03:00",
+    "SHOPEE-21297578652": "2026-12-10T12:11:33.204059-03:00",
+    "21297578652": "2026-12-10T12:11:33.204059-03:00",
     "SHOPEE-58256926114": "2026-12-08T22:09:26.961507-03:00",
     "58256926114": "2026-12-08T22:09:26.961507-03:00",
     "SHOPEE-58257901118": "2026-12-08T22:09:26.961507-03:00",
@@ -53,7 +53,9 @@
     "SHOPEE-8020679826": "2026-12-10T11:31:29.463966-03:00",
     "8020679826": "2026-12-10T11:31:29.463966-03:00",
     "SHOPEE-58250947403": "2026-12-10T11:31:29.463966-03:00",
-    "58250947403": "2026-12-10T11:31:29.463966-03:00"
+    "58250947403": "2026-12-10T11:31:29.463966-03:00",
+    "SHOPEE-58262387632": "2026-12-10T12:11:33.204059-03:00",
+    "58262387632": "2026-12-10T12:11:33.204059-03:00"
   },
   "titulos": {
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-08T08:09:14.605143-03:00",
@@ -69,7 +71,7 @@
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-08T10:14:56.398917-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-08T10:14:56.398917-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-08T20:58:30.069542-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-08T20:58:30.069542-03:00",
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-08T22:09:26.961507-03:00",
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-08T22:09:26.961507-03:00",
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-09T07:07:20.983346-03:00",
@@ -82,7 +84,8 @@
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-09T12:10:40.332188-03:00",
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-09T12:10:40.332188-03:00",
     "liquidificador mondial l 99 turbo 550 w 3 velocidades": "2026-12-10T11:31:29.463966-03:00",
-    "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-12-10T11:31:29.463966-03:00"
+    "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-12-10T11:31:29.463966-03:00",
+    "kit renovadores gota de colágeno e rosa mosqueta kokeshi": "2026-12-10T12:11:33.204059-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -202,8 +205,8 @@
       "ts": "2026-12-07T21:11:06.475683-03:00"
     },
     "SHOPEE-21297578652": {
-      "preco": 38.0,
-      "ts": "2026-12-08T20:58:30.069542-03:00"
+      "preco": 32.0,
+      "ts": "2026-12-10T12:11:33.204059-03:00"
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
@@ -368,6 +371,10 @@
     "SHOPEE-58216363171": {
       "preco": 10.99,
       "ts": "2026-12-08T08:09:14.605143-03:00"
+    },
+    "SHOPEE-58262387632": {
+      "preco": 79.9,
+      "ts": "2026-12-10T12:11:33.204059-03:00"
     }
   },
   "alertas": {}

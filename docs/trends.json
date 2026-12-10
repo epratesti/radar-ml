@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58262387632",
+    "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
+    "preco": 79.9,
+    "desconto": 25,
+    "vendas": 11212,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
+    "link": "https://s.shopee.com.br/4Vf1tkuPVj",
+    "fonte": "shopee",
+    "ts": "2026-12-10T12:11:33.204059-03:00"
+  },
+  {
+    "id": "SHOPEE-21297578652",
+    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+    "preco": 32.0,
+    "desconto": 45,
+    "vendas": 6887,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+    "link": "https://s.shopee.com.br/2LaXJlgakw",
+    "fonte": "shopee",
+    "ts": "2026-12-10T12:11:33.204059-03:00"
+  },
+  {
     "id": "SHOPEE-58250947403",
     "titulo": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável Antiderrapante Premium",
     "preco": 15.96,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/7pvP1WBiPF",
     "fonte": "shopee",
     "ts": "2026-12-07T11:17:43.702211-03:00"
-  },
-  {
-    "id": "SHOPEE-22397182247",
-    "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
-    "preco": 18.49,
-    "desconto": 63,
-    "vendas": 11730,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
-    "link": "https://s.shopee.com.br/2qWivbklEf",
-    "fonte": "shopee",
-    "ts": "2026-12-07T11:17:43.702211-03:00"
-  },
-  {
-    "id": "SHOPEE-20399896346",
-    "titulo": "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee Tea Filter--Immediate",
-    "preco": 19.99,
-    "desconto": 75,
-    "vendas": 2501,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i9-mfra08dv9dl91a",
-    "link": "https://s.shopee.com.br/1CXYNrgnU",
-    "fonte": "shopee",
-    "ts": "2026-12-07T09:10:39.282103-03:00"
   }
 ]
