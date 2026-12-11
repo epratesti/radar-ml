@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22094238842": "2026-12-08T10:14:56.398917-03:00",
-    "22094238842": "2026-12-08T10:14:56.398917-03:00",
-    "SHOPEE-52905774499": "2026-12-08T10:14:56.398917-03:00",
-    "52905774499": "2026-12-08T10:14:56.398917-03:00",
     "SHOPEE-52858085838": "2026-12-08T20:58:30.069542-03:00",
     "52858085838": "2026-12-08T20:58:30.069542-03:00",
     "SHOPEE-21297578652": "2026-12-10T12:11:33.204059-03:00",
@@ -51,11 +47,13 @@
     "SHOPEE-18499604408": "2026-12-11T10:11:19.912665-03:00",
     "18499604408": "2026-12-11T10:11:19.912665-03:00",
     "SHOPEE-58216013968": "2026-12-11T10:11:19.912665-03:00",
-    "58216013968": "2026-12-11T10:11:19.912665-03:00"
+    "58216013968": "2026-12-11T10:11:19.912665-03:00",
+    "SHOPEE-22094238842": "2026-12-11T11:33:18.361402-03:00",
+    "22094238842": "2026-12-11T11:33:18.361402-03:00",
+    "SHOPEE-21797728567": "2026-12-11T11:33:18.361402-03:00",
+    "21797728567": "2026-12-11T11:33:18.361402-03:00"
   },
   "titulos": {
-    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-08T10:14:56.398917-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-08T10:14:56.398917-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-08T20:58:30.069542-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-08T22:09:26.961507-03:00",
@@ -79,7 +77,9 @@
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-11T09:10:10.506508-03:00",
     "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-12-11T09:10:10.506508-03:00",
     "2026 novo watch s20 pro max relógio 10 smart watch homens bt chamada sempre em e": "2026-12-11T10:11:19.912665-03:00",
-    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-11T10:11:19.912665-03:00"
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-11T10:11:19.912665-03:00",
+    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-11T11:33:18.361402-03:00",
+    "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-12-11T11:33:18.361402-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -92,7 +92,7 @@
     },
     "SHOPEE-22094238842": {
       "preco": 25.9,
-      "ts": "2026-12-08T10:14:56.398917-03:00"
+      "ts": "2026-12-11T11:33:18.361402-03:00"
     },
     "SHOPEE-23898692172": {
       "preco": 57.77,
@@ -295,8 +295,8 @@
       "ts": "2026-11-29T17:08:50.306909-03:00"
     },
     "SHOPEE-21797728567": {
-      "preco": 40.48,
-      "ts": "2026-11-29T19:10:30.005541-03:00"
+      "preco": 35.35,
+      "ts": "2026-12-11T11:33:18.361402-03:00"
     },
     "SHOPEE-20999203046": {
       "preco": 145.99,
