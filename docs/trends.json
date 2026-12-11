@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23198988208",
+    "titulo": "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Gamer Setup Trabalho Estudo Protetor Mesa",
+    "preco": 15.89,
+    "desconto": 56,
+    "vendas": 3111,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlfcjdzl6ryf41",
+    "link": "https://s.shopee.com.br/9pgYCnH3Ag",
+    "fonte": "shopee",
+    "ts": "2026-12-11T14:09:57.156872-03:00"
+  },
+  {
+    "id": "SHOPEE-23898692172",
+    "titulo": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
+    "preco": 57.77,
+    "desconto": 50,
+    "vendas": 21587,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mbw84yf3pvcl00",
+    "link": "https://s.shopee.com.br/8fUcaRhdwD",
+    "fonte": "shopee",
+    "ts": "2026-12-11T14:09:57.156872-03:00"
+  },
+  {
     "id": "SHOPEE-58214853079",
     "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
     "preco": 19.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/6fjTs9GMyU",
     "fonte": "shopee",
     "ts": "2026-12-08T20:58:30.069542-03:00"
-  },
-  {
-    "id": "SHOPEE-52858085838",
-    "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
-    "preco": 44.99,
-    "desconto": 44,
-    "vendas": 6631,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-    "link": "https://s.shopee.com.br/8VB5g0hBuU",
-    "fonte": "shopee",
-    "ts": "2026-12-08T20:58:30.069542-03:00"
-  },
-  {
-    "id": "SHOPEE-52905774499",
-    "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
-    "preco": 48.99,
-    "desconto": 84,
-    "vendas": 5290,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260c-mlw5gdmlji8493",
-    "link": "https://s.shopee.com.br/9AQnHfvpNa",
-    "fonte": "shopee",
-    "ts": "2026-12-08T10:14:56.398917-03:00"
   }
 ]
