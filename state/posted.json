@@ -47,7 +47,11 @@
     "SHOPEE-58251249633": "2026-12-11T09:10:10.506508-03:00",
     "58251249633": "2026-12-11T09:10:10.506508-03:00",
     "SHOPEE-49610876725": "2026-12-11T09:10:10.506508-03:00",
-    "49610876725": "2026-12-11T09:10:10.506508-03:00"
+    "49610876725": "2026-12-11T09:10:10.506508-03:00",
+    "SHOPEE-18499604408": "2026-12-11T10:11:19.912665-03:00",
+    "18499604408": "2026-12-11T10:11:19.912665-03:00",
+    "SHOPEE-58216013968": "2026-12-11T10:11:19.912665-03:00",
+    "58216013968": "2026-12-11T10:11:19.912665-03:00"
   },
   "titulos": {
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-08T10:14:56.398917-03:00",
@@ -73,7 +77,9 @@
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-11T07:07:30.004176-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-11T07:07:30.004176-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-11T09:10:10.506508-03:00",
-    "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-12-11T09:10:10.506508-03:00"
+    "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-12-11T09:10:10.506508-03:00",
+    "2026 novo watch s20 pro max relógio 10 smart watch homens bt chamada sempre em e": "2026-12-11T10:11:19.912665-03:00",
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-11T10:11:19.912665-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -341,8 +347,8 @@
       "ts": "2026-12-05T22:09:39.978222-03:00"
     },
     "SHOPEE-58216013968": {
-      "preco": 14.97,
-      "ts": "2026-12-06T16:07:41.435657-03:00"
+      "preco": 14.99,
+      "ts": "2026-12-11T10:11:19.912665-03:00"
     },
     "SHOPEE-58259749592": {
       "preco": 29.51,
@@ -355,6 +361,10 @@
     "SHOPEE-58262387632": {
       "preco": 79.9,
       "ts": "2026-12-10T12:11:33.204059-03:00"
+    },
+    "SHOPEE-18499604408": {
+      "preco": 39.88,
+      "ts": "2026-12-11T10:11:19.912665-03:00"
     }
   },
   "alertas": {}
