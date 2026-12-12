@@ -47,7 +47,11 @@
     "SHOPEE-22099191110": "2026-12-12T10:10:56.531498-03:00",
     "22099191110": "2026-12-12T10:10:56.531498-03:00",
     "SHOPEE-58264628974": "2026-12-12T10:10:56.531498-03:00",
-    "58264628974": "2026-12-12T10:10:56.531498-03:00"
+    "58264628974": "2026-12-12T10:10:56.531498-03:00",
+    "SHOPEE-23198212585": "2026-12-12T11:09:30.730009-03:00",
+    "23198212585": "2026-12-12T11:09:30.730009-03:00",
+    "SHOPEE-20999203046": "2026-12-12T11:09:30.730009-03:00",
+    "20999203046": "2026-12-12T11:09:30.730009-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
@@ -73,7 +77,9 @@
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-11T14:09:57.156872-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-11T14:09:57.156872-03:00",
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-12T10:10:56.531498-03:00",
-    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-12T10:10:56.531498-03:00"
+    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-12T10:10:56.531498-03:00",
+    "whey ultra protein concentrado pote 900g ftw": "2026-12-12T11:09:30.730009-03:00",
+    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-12T11:09:30.730009-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -137,8 +143,8 @@
       "ts": "2026-12-06T20:23:32.706634-03:00"
     },
     "SHOPEE-23198212585": {
-      "preco": 74.9,
-      "ts": "2026-12-09T09:23:31.304170-03:00"
+      "preco": 48.9,
+      "ts": "2026-12-12T11:09:30.730009-03:00"
     },
     "SHOPEE-23098440348": {
       "preco": 33.99,
@@ -289,8 +295,8 @@
       "ts": "2026-12-11T11:33:18.361402-03:00"
     },
     "SHOPEE-20999203046": {
-      "preco": 145.99,
-      "ts": "2026-12-05T10:24:00.054361-03:00"
+      "preco": 128.99,
+      "ts": "2026-12-12T11:09:30.730009-03:00"
     },
     "SHOPEE-22497773735": {
       "preco": 109.98,

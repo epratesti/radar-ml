@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-20999203046",
+    "titulo": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
+    "preco": 128.99,
+    "desconto": 36,
+    "vendas": 34175,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
+    "link": "https://s.shopee.com.br/8AYLzWjXx2",
+    "fonte": "shopee",
+    "ts": "2026-12-12T11:09:30.730009-03:00"
+  },
+  {
+    "id": "SHOPEE-23198212585",
+    "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
+    "preco": 48.9,
+    "desconto": 56,
+    "vendas": 3133,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
+    "link": "https://s.shopee.com.br/1BOd38Zh04",
+    "fonte": "shopee",
+    "ts": "2026-12-12T11:09:30.730009-03:00"
+  },
+  {
     "id": "SHOPEE-58264628974",
     "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
     "preco": 29.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/5qAJhfJa0W",
     "fonte": "shopee",
     "ts": "2026-12-09T09:23:31.304170-03:00"
-  },
-  {
-    "id": "SHOPEE-18598350302",
-    "titulo": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
-    "preco": 46.98,
-    "desconto": 57,
-    "vendas": 7322,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh4dohuahhc099",
-    "link": "https://s.shopee.com.br/AUw9KKnCrL",
-    "fonte": "shopee",
-    "ts": "2026-12-09T07:07:20.983346-03:00"
-  },
-  {
-    "id": "SHOPEE-23899017576",
-    "titulo": "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh",
-    "preco": 28.96,
-    "desconto": 56,
-    "vendas": 7279,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6",
-    "link": "https://s.shopee.com.br/40iim7a2Xi",
-    "fonte": "shopee",
-    "ts": "2026-12-09T07:07:20.983346-03:00"
   }
 ]
