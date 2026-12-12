@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23694435102",
+    "titulo": "Chinelo Rasteira Feminina Adulto e Infantil com Nó Bico Quadrado Confortável e Elegante para Dia a Dia",
+    "preco": 39.9,
+    "desconto": 56,
+    "vendas": 8981,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlnmkfz6dvr8e0",
+    "link": "https://s.shopee.com.br/2VtxW4fxPz",
+    "fonte": "shopee",
+    "ts": "2026-12-12T14:07:40.450231-03:00"
+  },
+  {
+    "id": "SHOPEE-23497594302",
+    "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
+    "preco": 94.98,
+    "desconto": 86,
+    "vendas": 4845,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
+    "link": "https://s.shopee.com.br/50bLoQMYGr",
+    "fonte": "shopee",
+    "ts": "2026-12-12T14:07:40.450231-03:00"
+  },
+  {
     "id": "SHOPEE-52905774499",
     "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
     "preco": 44.09,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/3g5pv8haXu",
     "fonte": "shopee",
     "ts": "2026-12-09T11:17:17.952504-03:00"
-  },
-  {
-    "id": "SHOPEE-22494941454",
-    "titulo": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
-    "preco": 62.86,
-    "desconto": 32,
-    "vendas": 12353,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
-    "link": "https://s.shopee.com.br/9V3eOVn09Q",
-    "fonte": "shopee",
-    "ts": "2026-12-09T11:17:17.952504-03:00"
-  },
-  {
-    "id": "SHOPEE-20607193834",
-    "titulo": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
-    "preco": 37.49,
-    "desconto": 63,
-    "vendas": 5759,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
-    "link": "https://s.shopee.com.br/5AugAGVbAz",
-    "fonte": "shopee",
-    "ts": "2026-12-09T09:31:04.519690-03:00"
   }
 ]

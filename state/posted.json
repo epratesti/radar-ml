@@ -47,7 +47,11 @@
     "SHOPEE-20999203046": "2026-12-12T11:09:30.730009-03:00",
     "20999203046": "2026-12-12T11:09:30.730009-03:00",
     "SHOPEE-52905774499": "2026-12-12T12:21:46.881844-03:00",
-    "52905774499": "2026-12-12T12:21:46.881844-03:00"
+    "52905774499": "2026-12-12T12:21:46.881844-03:00",
+    "SHOPEE-23497594302": "2026-12-12T14:07:40.450231-03:00",
+    "23497594302": "2026-12-12T14:07:40.450231-03:00",
+    "SHOPEE-23694435102": "2026-12-12T14:07:40.450231-03:00",
+    "23694435102": "2026-12-12T14:07:40.450231-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
@@ -73,7 +77,9 @@
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-12T10:10:56.531498-03:00",
     "whey ultra protein concentrado pote 900g ftw": "2026-12-12T11:09:30.730009-03:00",
     "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-12T11:09:30.730009-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-12T12:21:46.881844-03:00"
+    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-12T12:21:46.881844-03:00",
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-12T14:07:40.450231-03:00",
+    "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-12T14:07:40.450231-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -181,8 +187,8 @@
       "ts": "2026-12-11T13:08:31.950835-03:00"
     },
     "SHOPEE-23497594302": {
-      "preco": 99.98,
-      "ts": "2026-12-08T07:06:55.070479-03:00"
+      "preco": 94.98,
+      "ts": "2026-12-12T14:07:40.450231-03:00"
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
@@ -355,6 +361,10 @@
     "SHOPEE-18499604408": {
       "preco": 39.88,
       "ts": "2026-12-11T10:11:19.912665-03:00"
+    },
+    "SHOPEE-23694435102": {
+      "preco": 39.9,
+      "ts": "2026-12-12T14:07:40.450231-03:00"
     }
   },
   "alertas": {}
