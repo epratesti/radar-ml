@@ -2,14 +2,8 @@
   "ids": {
     "SHOPEE-21297578652": "2026-12-10T12:11:33.204059-03:00",
     "21297578652": "2026-12-10T12:11:33.204059-03:00",
-    "SHOPEE-22494941454": "2026-12-09T11:17:17.952504-03:00",
-    "22494941454": "2026-12-09T11:17:17.952504-03:00",
     "SHOPEE-58200879255": "2026-12-12T08:06:48.324559-03:00",
     "58200879255": "2026-12-12T08:06:48.324559-03:00",
-    "SHOPEE-22199220609": "2026-12-09T12:10:40.332188-03:00",
-    "22199220609": "2026-12-09T12:10:40.332188-03:00",
-    "SHOPEE-22093160276": "2026-12-09T12:10:40.332188-03:00",
-    "22093160276": "2026-12-09T12:10:40.332188-03:00",
     "SHOPEE-8020679826": "2026-12-10T11:31:29.463966-03:00",
     "8020679826": "2026-12-10T11:31:29.463966-03:00",
     "SHOPEE-58250947403": "2026-12-10T11:31:29.463966-03:00",
@@ -20,8 +14,8 @@
     "58264684239": "2026-12-10T13:09:47.259468-03:00",
     "SHOPEE-20197726295": "2026-12-10T13:09:47.259468-03:00",
     "20197726295": "2026-12-10T13:09:47.259468-03:00",
-    "SHOPEE-23098440348": "2026-12-11T07:07:30.004176-03:00",
-    "23098440348": "2026-12-11T07:07:30.004176-03:00",
+    "SHOPEE-23098440348": "2026-12-12T12:21:46.881844-03:00",
+    "23098440348": "2026-12-12T12:21:46.881844-03:00",
     "SHOPEE-23399193375": "2026-12-11T07:07:30.004176-03:00",
     "23399193375": "2026-12-11T07:07:30.004176-03:00",
     "SHOPEE-58251249633": "2026-12-11T09:10:10.506508-03:00",
@@ -51,20 +45,19 @@
     "SHOPEE-23198212585": "2026-12-12T11:09:30.730009-03:00",
     "23198212585": "2026-12-12T11:09:30.730009-03:00",
     "SHOPEE-20999203046": "2026-12-12T11:09:30.730009-03:00",
-    "20999203046": "2026-12-12T11:09:30.730009-03:00"
+    "20999203046": "2026-12-12T11:09:30.730009-03:00",
+    "SHOPEE-52905774499": "2026-12-12T12:21:46.881844-03:00",
+    "52905774499": "2026-12-12T12:21:46.881844-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
-    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-09T11:17:17.952504-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-12T08:06:48.324559-03:00",
-    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-09T12:10:40.332188-03:00",
-    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-09T12:10:40.332188-03:00",
     "liquidificador mondial l 99 turbo 550 w 3 velocidades": "2026-12-10T11:31:29.463966-03:00",
     "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-12-10T11:31:29.463966-03:00",
     "kit renovadores gota de colágeno e rosa mosqueta kokeshi": "2026-12-10T12:11:33.204059-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-10T13:09:47.259468-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-10T13:09:47.259468-03:00",
-    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-11T07:07:30.004176-03:00",
+    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-12T12:21:46.881844-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-11T07:07:30.004176-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-11T09:10:10.506508-03:00",
     "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-12-11T09:10:10.506508-03:00",
@@ -79,7 +72,8 @@
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-12T10:10:56.531498-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-12T10:10:56.531498-03:00",
     "whey ultra protein concentrado pote 900g ftw": "2026-12-12T11:09:30.730009-03:00",
-    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-12T11:09:30.730009-03:00"
+    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-12T11:09:30.730009-03:00",
+    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-12T12:21:46.881844-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -147,8 +141,8 @@
       "ts": "2026-12-12T11:09:30.730009-03:00"
     },
     "SHOPEE-23098440348": {
-      "preco": 33.99,
-      "ts": "2026-12-11T07:07:30.004176-03:00"
+      "preco": 29.99,
+      "ts": "2026-12-12T12:21:46.881844-03:00"
     },
     "SHOPEE-58264684239": {
       "preco": 71.16,
@@ -235,8 +229,8 @@
       "ts": "2026-12-08T22:09:26.961507-03:00"
     },
     "SHOPEE-52905774499": {
-      "preco": 48.99,
-      "ts": "2026-12-08T10:14:56.398917-03:00"
+      "preco": 44.09,
+      "ts": "2026-12-12T12:21:46.881844-03:00"
     },
     "SHOPEE-58200879255": {
       "preco": 22.08,
