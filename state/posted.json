@@ -2,12 +2,6 @@
   "ids": {
     "SHOPEE-21297578652": "2026-12-10T12:11:33.204059-03:00",
     "21297578652": "2026-12-10T12:11:33.204059-03:00",
-    "SHOPEE-19697980846": "2026-12-09T09:23:31.304170-03:00",
-    "19697980846": "2026-12-09T09:23:31.304170-03:00",
-    "SHOPEE-23198212585": "2026-12-09T09:23:31.304170-03:00",
-    "23198212585": "2026-12-09T09:23:31.304170-03:00",
-    "SHOPEE-20607193834": "2026-12-09T09:31:04.519690-03:00",
-    "20607193834": "2026-12-09T09:31:04.519690-03:00",
     "SHOPEE-22494941454": "2026-12-09T11:17:17.952504-03:00",
     "22494941454": "2026-12-09T11:17:17.952504-03:00",
     "SHOPEE-58200879255": "2026-12-12T08:06:48.324559-03:00",
@@ -49,13 +43,14 @@
     "SHOPEE-23898692172": "2026-12-11T14:09:57.156872-03:00",
     "23898692172": "2026-12-11T14:09:57.156872-03:00",
     "SHOPEE-23198988208": "2026-12-11T14:09:57.156872-03:00",
-    "23198988208": "2026-12-11T14:09:57.156872-03:00"
+    "23198988208": "2026-12-11T14:09:57.156872-03:00",
+    "SHOPEE-22099191110": "2026-12-12T10:10:56.531498-03:00",
+    "22099191110": "2026-12-12T10:10:56.531498-03:00",
+    "SHOPEE-58264628974": "2026-12-12T10:10:56.531498-03:00",
+    "58264628974": "2026-12-12T10:10:56.531498-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
-    "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-09T09:23:31.304170-03:00",
-    "whey ultra protein concentrado pote 900g ftw": "2026-12-09T09:23:31.304170-03:00",
-    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-09T09:31:04.519690-03:00",
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-09T11:17:17.952504-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-12T08:06:48.324559-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-09T12:10:40.332188-03:00",
@@ -76,7 +71,9 @@
     "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-11T13:08:31.950835-03:00",
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-11T13:08:31.950835-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-11T14:09:57.156872-03:00",
-    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-11T14:09:57.156872-03:00"
+    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-11T14:09:57.156872-03:00",
+    "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-12T10:10:56.531498-03:00",
+    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-12T10:10:56.531498-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -169,7 +166,7 @@
     },
     "SHOPEE-22099191110": {
       "preco": 27.98,
-      "ts": "2026-12-07T09:10:39.282103-03:00"
+      "ts": "2026-12-12T10:10:56.531498-03:00"
     },
     "SHOPEE-18499853587": {
       "preco": 29.31,
@@ -253,7 +250,7 @@
     },
     "SHOPEE-58264628974": {
       "preco": 29.9,
-      "ts": "2026-12-06T21:10:48.911781-03:00"
+      "ts": "2026-12-12T10:10:56.531498-03:00"
     },
     "SHOPEE-58214853079": {
       "preco": 19.99,

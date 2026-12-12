@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58264628974",
+    "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
+    "preco": 29.9,
+    "desconto": 70,
+    "vendas": 3503,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
+    "link": "https://s.shopee.com.br/6fjY1zulck",
+    "fonte": "shopee",
+    "ts": "2026-12-12T10:10:56.531498-03:00"
+  },
+  {
+    "id": "SHOPEE-22099191110",
+    "titulo": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
+    "preco": 27.98,
+    "desconto": 76,
+    "vendas": 5598,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+    "link": "https://s.shopee.com.br/4qHvLr3BFh",
+    "fonte": "shopee",
+    "ts": "2026-12-12T10:10:56.531498-03:00"
+  },
+  {
     "id": "SHOPEE-58200879255",
     "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
     "preco": 22.08,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/40iim7a2Xi",
     "fonte": "shopee",
     "ts": "2026-12-09T07:07:20.983346-03:00"
-  },
-  {
-    "id": "SHOPEE-58257901118",
-    "titulo": "Kit Gota de Colágeno Pele de Porcelana Kokeshi Hidratação e Firmeza",
-    "preco": 46.11,
-    "desconto": 41,
-    "vendas": 7836,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mq7yn0qc2vib9e",
-    "link": "https://s.shopee.com.br/8AYGo3s4rI",
-    "fonte": "shopee",
-    "ts": "2026-12-08T22:09:26.961507-03:00"
-  },
-  {
-    "id": "SHOPEE-58256926114",
-    "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
-    "preco": 31.97,
-    "desconto": 81,
-    "vendas": 12957,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
-    "link": "https://s.shopee.com.br/6L6dYPR9o7",
-    "fonte": "shopee",
-    "ts": "2026-12-08T22:09:26.961507-03:00"
   }
 ]
