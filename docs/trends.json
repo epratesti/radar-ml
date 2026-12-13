@@ -1,5 +1,16 @@
 [
   {
+    "id": "SHOPEE-23197485445",
+    "titulo": "Whey Protein Fuse 900g Isolate Dark Lab",
+    "preco": 78.9,
+    "desconto": 51,
+    "vendas": 3864,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mwkigtsa8e8077",
+    "link": "https://s.shopee.com.br/1Li3FRZ3f5",
+    "fonte": "shopee",
+    "ts": "2026-12-13T07:15:29.624593-03:00"
+  },
+  {
     "id": "SHOPEE-23694435102",
     "titulo": "Chinelo Rasteira Feminina Adulto e Infantil com Nó Bico Quadrado Confortável e Elegante para Dia a Dia",
     "preco": 39.9,
@@ -317,16 +328,5 @@
     "link": "https://s.shopee.com.br/3qPGG9I4CQ",
     "fonte": "shopee",
     "ts": "2026-12-09T12:10:40.332188-03:00"
-  },
-  {
-    "id": "SHOPEE-58200879255",
-    "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
-    "preco": 24.98,
-    "desconto": 64,
-    "vendas": 4653,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpfk4paqdm9v32",
-    "link": "https://s.shopee.com.br/3g5pv8haXu",
-    "fonte": "shopee",
-    "ts": "2026-12-09T11:17:17.952504-03:00"
   }
 ]

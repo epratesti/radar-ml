@@ -51,7 +51,9 @@
     "SHOPEE-23497594302": "2026-12-12T14:07:40.450231-03:00",
     "23497594302": "2026-12-12T14:07:40.450231-03:00",
     "SHOPEE-23694435102": "2026-12-12T14:07:40.450231-03:00",
-    "23694435102": "2026-12-12T14:07:40.450231-03:00"
+    "23694435102": "2026-12-12T14:07:40.450231-03:00",
+    "SHOPEE-23197485445": "2026-12-13T07:15:29.624593-03:00",
+    "23197485445": "2026-12-13T07:15:29.624593-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
@@ -79,7 +81,8 @@
     "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-12T11:09:30.730009-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-12T12:21:46.881844-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-12T14:07:40.450231-03:00",
-    "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-12T14:07:40.450231-03:00"
+    "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-12T14:07:40.450231-03:00",
+    "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -108,7 +111,7 @@
     },
     "SHOPEE-23197485445": {
       "preco": 78.9,
-      "ts": "2026-12-07T21:24:53.758206-03:00"
+      "ts": "2026-12-13T07:15:29.624593-03:00"
     },
     "SHOPEE-22199220609": {
       "preco": 39.99,
@@ -157,10 +160,6 @@
     "SHOPEE-18598350302": {
       "preco": 46.98,
       "ts": "2026-12-09T07:07:20.983346-03:00"
-    },
-    "SHOPEE-23597035403": {
-      "preco": 9.59,
-      "ts": "2026-11-28T16:08:32.423985-03:00"
     },
     "SHOPEE-49610876725": {
       "preco": 72.9,
@@ -277,14 +276,6 @@
     "SHOPEE-18350470458": {
       "preco": 29.9,
       "ts": "2026-12-01T21:13:20.853068-03:00"
-    },
-    "SHOPEE-58208444702": {
-      "preco": 70.19,
-      "ts": "2026-11-28T19:09:25.678046-03:00"
-    },
-    "SHOPEE-21997150349": {
-      "preco": 11.99,
-      "ts": "2026-11-28T19:09:25.678046-03:00"
     },
     "SHOPEE-21198282551": {
       "preco": 10.8,
