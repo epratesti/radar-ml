@@ -53,7 +53,11 @@
     "SHOPEE-23694435102": "2026-12-12T14:07:40.450231-03:00",
     "23694435102": "2026-12-12T14:07:40.450231-03:00",
     "SHOPEE-23197485445": "2026-12-13T07:15:29.624593-03:00",
-    "23197485445": "2026-12-13T07:15:29.624593-03:00"
+    "23197485445": "2026-12-13T07:15:29.624593-03:00",
+    "SHOPEE-58256926114": "2026-12-13T08:08:36.976498-03:00",
+    "58256926114": "2026-12-13T08:08:36.976498-03:00",
+    "SHOPEE-22199220609": "2026-12-13T08:08:36.976498-03:00",
+    "22199220609": "2026-12-13T08:08:36.976498-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
@@ -82,7 +86,9 @@
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-12T12:21:46.881844-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-12T14:07:40.450231-03:00",
     "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-12T14:07:40.450231-03:00",
-    "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00"
+    "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00",
+    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-13T08:08:36.976498-03:00",
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-13T08:08:36.976498-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -115,7 +121,7 @@
     },
     "SHOPEE-22199220609": {
       "preco": 39.99,
-      "ts": "2026-12-09T12:10:40.332188-03:00"
+      "ts": "2026-12-13T08:08:36.976498-03:00"
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
@@ -231,7 +237,7 @@
     },
     "SHOPEE-58256926114": {
       "preco": 31.97,
-      "ts": "2026-12-08T22:09:26.961507-03:00"
+      "ts": "2026-12-13T08:08:36.976498-03:00"
     },
     "SHOPEE-52905774499": {
       "preco": 44.09,

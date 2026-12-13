@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-22199220609",
+    "titulo": "B&BRobô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+    "preco": 39.99,
+    "desconto": 67,
+    "vendas": 7917,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dm-mh9dj2twkavd00",
+    "link": "https://s.shopee.com.br/3qPPcVxpyH",
+    "fonte": "shopee",
+    "ts": "2026-12-13T08:08:36.976498-03:00"
+  },
+  {
+    "id": "SHOPEE-58256926114",
+    "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+    "preco": 31.97,
+    "desconto": 81,
+    "vendas": 12892,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+    "link": "https://s.shopee.com.br/1BObeeNrpH",
+    "fonte": "shopee",
+    "ts": "2026-12-13T08:08:36.976498-03:00"
+  },
+  {
     "id": "SHOPEE-23197485445",
     "titulo": "Whey Protein Fuse 900g Isolate Dark Lab",
     "preco": 78.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/2VtxTK91QQ",
     "fonte": "shopee",
     "ts": "2026-12-10T11:31:29.463966-03:00"
-  },
-  {
-    "id": "SHOPEE-22093160276",
-    "titulo": "2026 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAX",
-    "preco": 43.99,
-    "desconto": 72,
-    "vendas": 1877,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdym-lxrzfhio6fhl9d",
-    "link": "https://s.shopee.com.br/1qeBsUYYaX",
-    "fonte": "shopee",
-    "ts": "2026-12-09T12:10:40.332188-03:00"
-  },
-  {
-    "id": "SHOPEE-22199220609",
-    "titulo": "B&BRobô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
-    "preco": 39.99,
-    "desconto": 67,
-    "vendas": 8733,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dm-mh9dj2twkavd00",
-    "link": "https://s.shopee.com.br/3qPGG9I4CQ",
-    "fonte": "shopee",
-    "ts": "2026-12-09T12:10:40.332188-03:00"
   }
 ]
