@@ -1,15 +1,7 @@
 {
   "ids": {
-    "SHOPEE-21297578652": "2026-12-10T12:11:33.204059-03:00",
-    "21297578652": "2026-12-10T12:11:33.204059-03:00",
     "SHOPEE-58200879255": "2026-12-12T08:06:48.324559-03:00",
     "58200879255": "2026-12-12T08:06:48.324559-03:00",
-    "SHOPEE-58262387632": "2026-12-10T12:11:33.204059-03:00",
-    "58262387632": "2026-12-10T12:11:33.204059-03:00",
-    "SHOPEE-58264684239": "2026-12-10T13:09:47.259468-03:00",
-    "58264684239": "2026-12-10T13:09:47.259468-03:00",
-    "SHOPEE-20197726295": "2026-12-10T13:09:47.259468-03:00",
-    "20197726295": "2026-12-10T13:09:47.259468-03:00",
     "SHOPEE-23098440348": "2026-12-12T12:21:46.881844-03:00",
     "23098440348": "2026-12-12T12:21:46.881844-03:00",
     "SHOPEE-23399193375": "2026-12-11T07:07:30.004176-03:00",
@@ -61,14 +53,14 @@
     "SHOPEE-23994387054": "2026-12-13T12:09:46.993093-03:00",
     "23994387054": "2026-12-13T12:09:46.993093-03:00",
     "SHOPEE-58259749592": "2026-12-13T12:09:46.993093-03:00",
-    "58259749592": "2026-12-13T12:09:46.993093-03:00"
+    "58259749592": "2026-12-13T12:09:46.993093-03:00",
+    "SHOPEE-22392993399": "2026-12-13T13:19:55.022782-03:00",
+    "22392993399": "2026-12-13T13:19:55.022782-03:00",
+    "SHOPEE-18598350302": "2026-12-13T13:19:55.022782-03:00",
+    "18598350302": "2026-12-13T13:19:55.022782-03:00"
   },
   "titulos": {
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-12T08:06:48.324559-03:00",
-    "kit renovadores gota de colágeno e rosa mosqueta kokeshi": "2026-12-10T12:11:33.204059-03:00",
-    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-10T13:09:47.259468-03:00",
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-10T13:09:47.259468-03:00",
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-12T12:21:46.881844-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-11T07:07:30.004176-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-11T09:10:10.506508-03:00",
@@ -94,7 +86,9 @@
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-13T11:10:44.507352-03:00",
     "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-13T11:10:44.507352-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-13T12:09:46.993093-03:00",
-    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-13T12:09:46.993093-03:00"
+    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-13T12:09:46.993093-03:00",
+    "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-13T13:19:55.022782-03:00",
+    "alaxe5 generation original speaker immediate shipping best price": "2026-12-13T13:19:55.022782-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -131,7 +125,7 @@
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
-      "ts": "2026-12-08T07:06:55.070479-03:00"
+      "ts": "2026-12-13T13:19:55.022782-03:00"
     },
     "SHOPEE-21399069053": {
       "preco": 18.72,
@@ -170,8 +164,8 @@
       "ts": "2026-12-10T13:09:47.259468-03:00"
     },
     "SHOPEE-18598350302": {
-      "preco": 46.98,
-      "ts": "2026-12-09T07:07:20.983346-03:00"
+      "preco": 46.99,
+      "ts": "2026-12-13T13:19:55.022782-03:00"
     },
     "SHOPEE-49610876725": {
       "preco": 72.9,
