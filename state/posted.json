@@ -57,7 +57,11 @@
     "SHOPEE-58256926114": "2026-12-13T08:08:36.976498-03:00",
     "58256926114": "2026-12-13T08:08:36.976498-03:00",
     "SHOPEE-22199220609": "2026-12-13T08:08:36.976498-03:00",
-    "22199220609": "2026-12-13T08:08:36.976498-03:00"
+    "22199220609": "2026-12-13T08:08:36.976498-03:00",
+    "SHOPEE-20398185214": "2026-12-13T11:10:44.507352-03:00",
+    "20398185214": "2026-12-13T11:10:44.507352-03:00",
+    "SHOPEE-22497773735": "2026-12-13T11:10:44.507352-03:00",
+    "22497773735": "2026-12-13T11:10:44.507352-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
@@ -88,7 +92,9 @@
     "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-12T14:07:40.450231-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-13T08:08:36.976498-03:00",
-    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-13T08:08:36.976498-03:00"
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-13T08:08:36.976498-03:00",
+    "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-13T11:10:44.507352-03:00",
+    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-13T11:10:44.507352-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -297,7 +303,7 @@
     },
     "SHOPEE-22497773735": {
       "preco": 109.98,
-      "ts": "2026-11-29T20:09:36.714201-03:00"
+      "ts": "2026-12-13T11:10:44.507352-03:00"
     },
     "SHOPEE-22898980977": {
       "preco": 75.59,
@@ -332,8 +338,8 @@
       "ts": "2026-12-04T08:17:44.586334-03:00"
     },
     "SHOPEE-20398185214": {
-      "preco": 56.49,
-      "ts": "2026-12-05T07:06:45.730353-03:00"
+      "preco": 56.48,
+      "ts": "2026-12-13T11:10:44.507352-03:00"
     },
     "SHOPEE-22099046331": {
       "preco": 11.45,
