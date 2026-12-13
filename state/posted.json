@@ -4,10 +4,6 @@
     "21297578652": "2026-12-10T12:11:33.204059-03:00",
     "SHOPEE-58200879255": "2026-12-12T08:06:48.324559-03:00",
     "58200879255": "2026-12-12T08:06:48.324559-03:00",
-    "SHOPEE-8020679826": "2026-12-10T11:31:29.463966-03:00",
-    "8020679826": "2026-12-10T11:31:29.463966-03:00",
-    "SHOPEE-58250947403": "2026-12-10T11:31:29.463966-03:00",
-    "58250947403": "2026-12-10T11:31:29.463966-03:00",
     "SHOPEE-58262387632": "2026-12-10T12:11:33.204059-03:00",
     "58262387632": "2026-12-10T12:11:33.204059-03:00",
     "SHOPEE-58264684239": "2026-12-10T13:09:47.259468-03:00",
@@ -61,13 +57,15 @@
     "SHOPEE-20398185214": "2026-12-13T11:10:44.507352-03:00",
     "20398185214": "2026-12-13T11:10:44.507352-03:00",
     "SHOPEE-22497773735": "2026-12-13T11:10:44.507352-03:00",
-    "22497773735": "2026-12-13T11:10:44.507352-03:00"
+    "22497773735": "2026-12-13T11:10:44.507352-03:00",
+    "SHOPEE-23994387054": "2026-12-13T12:09:46.993093-03:00",
+    "23994387054": "2026-12-13T12:09:46.993093-03:00",
+    "SHOPEE-58259749592": "2026-12-13T12:09:46.993093-03:00",
+    "58259749592": "2026-12-13T12:09:46.993093-03:00"
   },
   "titulos": {
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-10T12:11:33.204059-03:00",
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-12T08:06:48.324559-03:00",
-    "liquidificador mondial l 99 turbo 550 w 3 velocidades": "2026-12-10T11:31:29.463966-03:00",
-    "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-12-10T11:31:29.463966-03:00",
     "kit renovadores gota de colágeno e rosa mosqueta kokeshi": "2026-12-10T12:11:33.204059-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-10T13:09:47.259468-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-10T13:09:47.259468-03:00",
@@ -94,7 +92,9 @@
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-13T08:08:36.976498-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-13T08:08:36.976498-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-13T11:10:44.507352-03:00",
-    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-13T11:10:44.507352-03:00"
+    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-13T11:10:44.507352-03:00",
+    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-13T12:09:46.993093-03:00",
+    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-13T12:09:46.993093-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -114,8 +114,8 @@
       "ts": "2026-12-11T14:09:57.156872-03:00"
     },
     "SHOPEE-23994387054": {
-      "preco": 34.9,
-      "ts": "2026-12-08T08:09:14.605143-03:00"
+      "preco": 39.9,
+      "ts": "2026-12-13T12:09:46.993093-03:00"
     },
     "SHOPEE-22494941454": {
       "preco": 62.86,
@@ -351,7 +351,7 @@
     },
     "SHOPEE-58259749592": {
       "preco": 29.51,
-      "ts": "2026-12-07T21:11:06.475683-03:00"
+      "ts": "2026-12-13T12:09:46.993093-03:00"
     },
     "SHOPEE-58216363171": {
       "preco": 10.99,

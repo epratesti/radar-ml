@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58259749592",
+    "titulo": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
+    "preco": 29.51,
+    "desconto": 41,
+    "vendas": 6959,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258n-mr8vmek85csha1",
+    "link": "https://s.shopee.com.br/6fjY8WpyFq",
+    "fonte": "shopee",
+    "ts": "2026-12-13T12:09:46.993093-03:00"
+  },
+  {
+    "id": "SHOPEE-23994387054",
+    "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
+    "preco": 39.9,
+    "desconto": 30,
+    "vendas": 9529,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
+    "link": "https://s.shopee.com.br/4LLbhRv2qg",
+    "fonte": "shopee",
+    "ts": "2026-12-13T12:09:46.993093-03:00"
+  },
+  {
     "id": "SHOPEE-22497773735",
     "titulo": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
     "preco": 109.98,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/40ilIpwJWa",
     "fonte": "shopee",
     "ts": "2026-12-10T13:09:47.259468-03:00"
-  },
-  {
-    "id": "SHOPEE-58262387632",
-    "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
-    "preco": 79.9,
-    "desconto": 25,
-    "vendas": 11212,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
-    "link": "https://s.shopee.com.br/4Vf1tkuPVj",
-    "fonte": "shopee",
-    "ts": "2026-12-10T12:11:33.204059-03:00"
-  },
-  {
-    "id": "SHOPEE-21297578652",
-    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
-    "preco": 32.0,
-    "desconto": 45,
-    "vendas": 6887,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
-    "link": "https://s.shopee.com.br/2LaXJlgakw",
-    "fonte": "shopee",
-    "ts": "2026-12-10T12:11:33.204059-03:00"
   }
 ]
