@@ -4,8 +4,6 @@
     "58200879255": "2026-12-12T08:06:48.324559-03:00",
     "SHOPEE-23098440348": "2026-12-12T12:21:46.881844-03:00",
     "23098440348": "2026-12-12T12:21:46.881844-03:00",
-    "SHOPEE-23399193375": "2026-12-11T07:07:30.004176-03:00",
-    "23399193375": "2026-12-11T07:07:30.004176-03:00",
     "SHOPEE-58251249633": "2026-12-11T09:10:10.506508-03:00",
     "58251249633": "2026-12-11T09:10:10.506508-03:00",
     "SHOPEE-49610876725": "2026-12-11T09:10:10.506508-03:00",
@@ -59,12 +57,13 @@
     "SHOPEE-18598350302": "2026-12-13T13:19:55.022782-03:00",
     "18598350302": "2026-12-13T13:19:55.022782-03:00",
     "SHOPEE-21297578652": "2026-12-13T15:06:53.032088-03:00",
-    "21297578652": "2026-12-13T15:06:53.032088-03:00"
+    "21297578652": "2026-12-13T15:06:53.032088-03:00",
+    "SHOPEE-22098878065": "2026-12-14T08:09:23.300112-03:00",
+    "22098878065": "2026-12-14T08:09:23.300112-03:00"
   },
   "titulos": {
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-12T08:06:48.324559-03:00",
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-12T12:21:46.881844-03:00",
-    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-11T07:07:30.004176-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-11T09:10:10.506508-03:00",
     "rádio caixa de som bluetooth recarregável lanterna retro portátil fm am usb sd p": "2026-12-11T09:10:10.506508-03:00",
     "2026 novo watch s20 pro max relógio 10 smart watch homens bt chamada sempre em e": "2026-12-11T10:11:19.912665-03:00",
@@ -91,7 +90,8 @@
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-13T12:09:46.993093-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-13T13:19:55.022782-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2026-12-13T13:19:55.022782-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-13T15:06:53.032088-03:00"
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-13T15:06:53.032088-03:00",
+    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-14T08:09:23.300112-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -210,10 +210,6 @@
       "preco": 9.89,
       "ts": "2026-12-06T09:09:56.399279-03:00"
     },
-    "SHOPEE-22892686035": {
-      "preco": 8.99,
-      "ts": "2026-11-29T22:15:11.338634-03:00"
-    },
     "SHOPEE-23399193375": {
       "preco": 39.8,
       "ts": "2026-12-11T07:07:30.004176-03:00"
@@ -286,10 +282,6 @@
       "preco": 29.9,
       "ts": "2026-12-01T21:13:20.853068-03:00"
     },
-    "SHOPEE-21198282551": {
-      "preco": 10.8,
-      "ts": "2026-11-29T17:08:50.306909-03:00"
-    },
     "SHOPEE-21797728567": {
       "preco": 35.35,
       "ts": "2026-12-11T11:33:18.361402-03:00"
@@ -328,7 +320,7 @@
     },
     "SHOPEE-22098878065": {
       "preco": 19.9,
-      "ts": "2026-12-03T21:10:06.304968-03:00"
+      "ts": "2026-12-14T08:09:23.300112-03:00"
     },
     "SHOPEE-23198072057": {
       "preco": 37.28,
