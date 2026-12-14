@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-52858085838",
+    "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
+    "preco": 44.99,
+    "desconto": 44,
+    "vendas": 6386,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+    "link": "https://s.shopee.com.br/1CfayLa3g",
+    "fonte": "shopee",
+    "ts": "2026-12-14T12:15:34.407368-03:00"
+  },
+  {
+    "id": "SHOPEE-23293253949",
+    "titulo": "Whey Protein Concentrado 1Kg Dark Lab",
+    "preco": 136.9,
+    "desconto": 40,
+    "vendas": 3446,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mwkiqby5mbcy37",
+    "link": "https://s.shopee.com.br/LpW3bcrgz",
+    "fonte": "shopee",
+    "ts": "2026-12-14T12:15:34.407368-03:00"
+  },
+  {
     "id": "SHOPEE-22098878065",
     "titulo": "Chinelo Bandeirinha Original Sandalia De Dedo Unissex Verão. Presente para o Dia dos Pais",
     "preco": 19.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/5LEA9I3wNj",
     "fonte": "shopee",
     "ts": "2026-12-11T10:11:19.912665-03:00"
-  },
-  {
-    "id": "SHOPEE-49610876725",
-    "titulo": "Rádio Caixa de Som Bluetooth Recarregável Lanterna Retro Portátil FM AM USB SD Pilha",
-    "preco": 72.9,
-    "desconto": 48,
-    "vendas": 3707,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mogu34styw3n6e",
-    "link": "https://s.shopee.com.br/AAJPuAPxEs",
-    "fonte": "shopee",
-    "ts": "2026-12-11T09:10:10.506508-03:00"
-  },
-  {
-    "id": "SHOPEE-58251249633",
-    "titulo": "Relógio Retrô Digital Prata LED Unissex Fashion Masculino Feminino Pulseira Inoxidável Alta Qualidade",
-    "preco": 14.9,
-    "desconto": 70,
-    "vendas": 4862,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhnwr6kx4o3n60",
-    "link": "https://s.shopee.com.br/3B9fhjLJYu",
-    "fonte": "shopee",
-    "ts": "2026-12-11T09:10:10.506508-03:00"
   }
 ]

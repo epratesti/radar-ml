@@ -4,10 +4,6 @@
     "58200879255": "2026-12-12T08:06:48.324559-03:00",
     "SHOPEE-23098440348": "2026-12-12T12:21:46.881844-03:00",
     "23098440348": "2026-12-12T12:21:46.881844-03:00",
-    "SHOPEE-22094238842": "2026-12-11T11:33:18.361402-03:00",
-    "22094238842": "2026-12-11T11:33:18.361402-03:00",
-    "SHOPEE-21797728567": "2026-12-11T11:33:18.361402-03:00",
-    "21797728567": "2026-12-11T11:33:18.361402-03:00",
     "SHOPEE-22397182247": "2026-12-11T13:08:31.950835-03:00",
     "22397182247": "2026-12-11T13:08:31.950835-03:00",
     "SHOPEE-58214853079": "2026-12-11T13:08:31.950835-03:00",
@@ -51,13 +47,15 @@
     "SHOPEE-21297578652": "2026-12-13T15:06:53.032088-03:00",
     "21297578652": "2026-12-13T15:06:53.032088-03:00",
     "SHOPEE-22098878065": "2026-12-14T08:09:23.300112-03:00",
-    "22098878065": "2026-12-14T08:09:23.300112-03:00"
+    "22098878065": "2026-12-14T08:09:23.300112-03:00",
+    "SHOPEE-23293253949": "2026-12-14T12:15:34.407368-03:00",
+    "23293253949": "2026-12-14T12:15:34.407368-03:00",
+    "SHOPEE-52858085838": "2026-12-14T12:15:34.407368-03:00",
+    "52858085838": "2026-12-14T12:15:34.407368-03:00"
   },
   "titulos": {
     "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-12T08:06:48.324559-03:00",
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-12T12:21:46.881844-03:00",
-    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-11T11:33:18.361402-03:00",
-    "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-12-11T11:33:18.361402-03:00",
     "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-11T13:08:31.950835-03:00",
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-11T13:08:31.950835-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-11T14:09:57.156872-03:00",
@@ -79,7 +77,9 @@
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-13T13:19:55.022782-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2026-12-13T13:19:55.022782-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-13T15:06:53.032088-03:00",
-    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-14T08:09:23.300112-03:00"
+    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-14T08:09:23.300112-03:00",
+    "whey protein concentrado 1kg dark lab": "2026-12-14T12:15:34.407368-03:00",
+    "garrafa térmica cabo madeira para café 1l": "2026-12-14T12:15:34.407368-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -128,11 +128,11 @@
     },
     "SHOPEE-52858085838": {
       "preco": 44.99,
-      "ts": "2026-12-08T20:58:30.069542-03:00"
+      "ts": "2026-12-14T12:15:34.407368-03:00"
     },
     "SHOPEE-23293253949": {
       "preco": 136.9,
-      "ts": "2026-12-08T08:45:36.623930-03:00"
+      "ts": "2026-12-14T12:15:34.407368-03:00"
     },
     "SHOPEE-23899017576": {
       "preco": 28.96,
