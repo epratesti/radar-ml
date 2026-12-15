@@ -41,7 +41,9 @@
     "SHOPEE-22093160276": "2026-12-15T14:19:42.445303-03:00",
     "22093160276": "2026-12-15T14:19:42.445303-03:00",
     "SHOPEE-23497594302": "2026-12-15T14:19:42.445303-03:00",
-    "23497594302": "2026-12-15T14:19:42.445303-03:00"
+    "23497594302": "2026-12-15T14:19:42.445303-03:00",
+    "SHOPEE-21198282551": "2026-12-15T15:06:37.554648-03:00",
+    "21198282551": "2026-12-15T15:06:37.554648-03:00"
   },
   "titulos": {
     "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00",
@@ -64,7 +66,8 @@
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-15T12:15:59.025732-03:00",
     "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-15T12:15:59.025732-03:00",
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-15T14:19:42.445303-03:00",
-    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-15T14:19:42.445303-03:00"
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-15T14:19:42.445303-03:00",
+    "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-12-15T15:06:37.554648-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -314,6 +317,10 @@
     "SHOPEE-23694435102": {
       "preco": 39.9,
       "ts": "2026-12-12T14:07:40.450231-03:00"
+    },
+    "SHOPEE-21198282551": {
+      "preco": 10.89,
+      "ts": "2026-12-15T15:06:37.554648-03:00"
     }
   },
   "alertas": {}
