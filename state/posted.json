@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23098440348": "2026-12-12T12:21:46.881844-03:00",
-    "23098440348": "2026-12-12T12:21:46.881844-03:00",
-    "SHOPEE-52905774499": "2026-12-12T12:21:46.881844-03:00",
-    "52905774499": "2026-12-12T12:21:46.881844-03:00",
-    "SHOPEE-23497594302": "2026-12-12T14:07:40.450231-03:00",
-    "23497594302": "2026-12-12T14:07:40.450231-03:00",
-    "SHOPEE-23694435102": "2026-12-12T14:07:40.450231-03:00",
-    "23694435102": "2026-12-12T14:07:40.450231-03:00",
     "SHOPEE-23197485445": "2026-12-13T07:15:29.624593-03:00",
     "23197485445": "2026-12-13T07:15:29.624593-03:00",
     "SHOPEE-58256926114": "2026-12-13T08:08:36.976498-03:00",
@@ -45,13 +37,13 @@
     "SHOPEE-22094238842": "2026-12-15T12:15:59.025732-03:00",
     "22094238842": "2026-12-15T12:15:59.025732-03:00",
     "SHOPEE-20399896346": "2026-12-15T12:15:59.025732-03:00",
-    "20399896346": "2026-12-15T12:15:59.025732-03:00"
+    "20399896346": "2026-12-15T12:15:59.025732-03:00",
+    "SHOPEE-22093160276": "2026-12-15T14:19:42.445303-03:00",
+    "22093160276": "2026-12-15T14:19:42.445303-03:00",
+    "SHOPEE-23497594302": "2026-12-15T14:19:42.445303-03:00",
+    "23497594302": "2026-12-15T14:19:42.445303-03:00"
   },
   "titulos": {
-    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-12T12:21:46.881844-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-12T12:21:46.881844-03:00",
-    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-12T14:07:40.450231-03:00",
-    "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-12T14:07:40.450231-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-13T08:08:36.976498-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-13T08:08:36.976498-03:00",
@@ -70,7 +62,9 @@
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-15T09:09:43.071042-03:00",
     "carregador sem fio 5000 10000mah iphone": "2026-12-15T09:09:43.071042-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-15T12:15:59.025732-03:00",
-    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-15T12:15:59.025732-03:00"
+    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-15T12:15:59.025732-03:00",
+    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-15T14:19:42.445303-03:00",
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-15T14:19:42.445303-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -155,7 +149,7 @@
     },
     "SHOPEE-22093160276": {
       "preco": 43.99,
-      "ts": "2026-12-09T12:10:40.332188-03:00"
+      "ts": "2026-12-15T14:19:42.445303-03:00"
     },
     "SHOPEE-22099191110": {
       "preco": 27.98,
@@ -174,8 +168,8 @@
       "ts": "2026-12-11T13:08:31.950835-03:00"
     },
     "SHOPEE-23497594302": {
-      "preco": 94.98,
-      "ts": "2026-12-12T14:07:40.450231-03:00"
+      "preco": 99.99,
+      "ts": "2026-12-15T14:19:42.445303-03:00"
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
@@ -272,10 +266,6 @@
     "SHOPEE-22497773735": {
       "preco": 109.98,
       "ts": "2026-12-13T11:10:44.507352-03:00"
-    },
-    "SHOPEE-44213872297": {
-      "preco": 325.0,
-      "ts": "2026-12-01T14:11:38.262887-03:00"
     },
     "SHOPEE-44464548182": {
       "preco": 32.9,
