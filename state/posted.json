@@ -1,7 +1,5 @@
 {
   "ids": {
-    "SHOPEE-21297578652": "2026-12-13T15:06:53.032088-03:00",
-    "21297578652": "2026-12-13T15:06:53.032088-03:00",
     "SHOPEE-22098878065": "2026-12-14T08:09:23.300112-03:00",
     "22098878065": "2026-12-14T08:09:23.300112-03:00",
     "SHOPEE-23293253949": "2026-12-14T12:15:34.407368-03:00",
@@ -41,10 +39,13 @@
     "SHOPEE-58256926114": "2026-12-16T13:09:17.430044-03:00",
     "58256926114": "2026-12-16T13:09:17.430044-03:00",
     "SHOPEE-23994387054": "2026-12-16T13:09:17.430044-03:00",
-    "23994387054": "2026-12-16T13:09:17.430044-03:00"
+    "23994387054": "2026-12-16T13:09:17.430044-03:00",
+    "SHOPEE-22494941454": "2026-12-16T15:07:02.025919-03:00",
+    "22494941454": "2026-12-16T15:07:02.025919-03:00",
+    "SHOPEE-22199220609": "2026-12-16T15:07:02.025919-03:00",
+    "22199220609": "2026-12-16T15:07:02.025919-03:00"
   },
   "titulos": {
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-13T15:06:53.032088-03:00",
     "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-14T08:09:23.300112-03:00",
     "whey protein concentrado 1kg dark lab": "2026-12-14T12:15:34.407368-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-14T12:15:34.407368-03:00",
@@ -64,7 +65,9 @@
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-16T10:14:50.623730-03:00",
     "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-16T10:14:50.623730-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-16T13:09:17.430044-03:00",
-    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-16T13:09:17.430044-03:00"
+    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-16T13:09:17.430044-03:00",
+    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-16T15:07:02.025919-03:00",
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-16T15:07:02.025919-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -88,8 +91,8 @@
       "ts": "2026-12-16T13:09:17.430044-03:00"
     },
     "SHOPEE-22494941454": {
-      "preco": 62.86,
-      "ts": "2026-12-09T11:17:17.952504-03:00"
+      "preco": 69.9,
+      "ts": "2026-12-16T15:07:02.025919-03:00"
     },
     "SHOPEE-23197485445": {
       "preco": 78.9,
@@ -97,7 +100,7 @@
     },
     "SHOPEE-22199220609": {
       "preco": 39.99,
-      "ts": "2026-12-13T08:08:36.976498-03:00"
+      "ts": "2026-12-16T15:07:02.025919-03:00"
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
