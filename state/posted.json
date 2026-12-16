@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23197485445": "2026-12-13T07:15:29.624593-03:00",
-    "23197485445": "2026-12-13T07:15:29.624593-03:00",
-    "SHOPEE-58256926114": "2026-12-13T08:08:36.976498-03:00",
-    "58256926114": "2026-12-13T08:08:36.976498-03:00",
-    "SHOPEE-22199220609": "2026-12-13T08:08:36.976498-03:00",
-    "22199220609": "2026-12-13T08:08:36.976498-03:00",
     "SHOPEE-20398185214": "2026-12-13T11:10:44.507352-03:00",
     "20398185214": "2026-12-13T11:10:44.507352-03:00",
     "SHOPEE-22497773735": "2026-12-13T11:10:44.507352-03:00",
@@ -47,12 +41,13 @@
     "SHOPEE-22099191110": "2026-12-15T16:06:42.384259-03:00",
     "22099191110": "2026-12-15T16:06:42.384259-03:00",
     "SHOPEE-23098440348": "2026-12-15T16:06:42.384259-03:00",
-    "23098440348": "2026-12-15T16:06:42.384259-03:00"
+    "23098440348": "2026-12-15T16:06:42.384259-03:00",
+    "SHOPEE-58264628974": "2026-12-16T08:17:54.748375-03:00",
+    "58264628974": "2026-12-16T08:17:54.748375-03:00",
+    "SHOPEE-58216013968": "2026-12-16T08:17:54.748375-03:00",
+    "58216013968": "2026-12-16T08:17:54.748375-03:00"
   },
   "titulos": {
-    "whey protein fuse 900g isolate dark lab": "2026-12-13T07:15:29.624593-03:00",
-    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-13T08:08:36.976498-03:00",
-    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-13T08:08:36.976498-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-13T11:10:44.507352-03:00",
     "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-13T11:10:44.507352-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-13T12:09:46.993093-03:00",
@@ -73,7 +68,9 @@
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-15T14:19:42.445303-03:00",
     "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-12-15T15:06:37.554648-03:00",
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-15T16:06:42.384259-03:00",
-    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-15T16:06:42.384259-03:00"
+    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-15T16:06:42.384259-03:00",
+    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-16T08:17:54.748375-03:00",
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-16T08:17:54.748375-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -242,15 +239,11 @@
     },
     "SHOPEE-58264628974": {
       "preco": 29.9,
-      "ts": "2026-12-12T10:10:56.531498-03:00"
+      "ts": "2026-12-16T08:17:54.748375-03:00"
     },
     "SHOPEE-58214853079": {
       "preco": 19.99,
       "ts": "2026-12-11T13:08:31.950835-03:00"
-    },
-    "SHOPEE-58258562285": {
-      "preco": 3.99,
-      "ts": "2026-12-02T07:09:00.144535-03:00"
     },
     "SHOPEE-8020679826": {
       "preco": 111.99,
@@ -259,10 +252,6 @@
     "SHOPEE-58257901118": {
       "preco": 46.11,
       "ts": "2026-12-08T22:09:26.961507-03:00"
-    },
-    "SHOPEE-18350470458": {
-      "preco": 29.9,
-      "ts": "2026-12-01T21:13:20.853068-03:00"
     },
     "SHOPEE-21797728567": {
       "preco": 35.35,
@@ -302,7 +291,7 @@
     },
     "SHOPEE-58216013968": {
       "preco": 14.99,
-      "ts": "2026-12-11T10:11:19.912665-03:00"
+      "ts": "2026-12-16T08:17:54.748375-03:00"
     },
     "SHOPEE-58259749592": {
       "preco": 29.51,
