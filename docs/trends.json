@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23797686527",
+    "titulo": "Relógio Masculino digital wr | 100 % qualidade | entrega rápida",
+    "preco": 12.5,
+    "desconto": 88,
+    "vendas": 5513,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1zzq6l901gfa2",
+    "link": "https://s.shopee.com.br/AAJY5UqYsn",
+    "fonte": "shopee",
+    "ts": "2026-12-16T10:14:50.623730-03:00"
+  },
+  {
+    "id": "SHOPEE-23198988208",
+    "titulo": "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Gamer Setup Trabalho Estudo Protetor Mesa",
+    "preco": 15.89,
+    "desconto": 56,
+    "vendas": 3202,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlfcjdzl6ryf41",
+    "link": "https://s.shopee.com.br/5Aus8IWPXf",
+    "fonte": "shopee",
+    "ts": "2026-12-16T10:14:50.623730-03:00"
+  },
+  {
     "id": "SHOPEE-58216013968",
     "titulo": "Chinelo Feminino Florêcy Pérola Conforto Estilo e Delicadeza 33 ao 40",
     "preco": 14.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/50bLoQMYGr",
     "fonte": "shopee",
     "ts": "2026-12-12T14:07:40.450231-03:00"
-  },
-  {
-    "id": "SHOPEE-52905774499",
-    "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
-    "preco": 44.09,
-    "desconto": 85,
-    "vendas": 5300,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260c-mlw5gdmlji8493",
-    "link": "https://s.shopee.com.br/1Li05BDSnF",
-    "fonte": "shopee",
-    "ts": "2026-12-12T12:21:46.881844-03:00"
-  },
-  {
-    "id": "SHOPEE-23098440348",
-    "titulo": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
-    "preco": 29.99,
-    "desconto": 70,
-    "vendas": 8743,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
-    "link": "https://s.shopee.com.br/9V3j6wSUag",
-    "fonte": "shopee",
-    "ts": "2026-12-12T12:21:46.881844-03:00"
   }
 ]

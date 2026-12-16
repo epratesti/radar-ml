@@ -45,7 +45,11 @@
     "SHOPEE-58264628974": "2026-12-16T08:17:54.748375-03:00",
     "58264628974": "2026-12-16T08:17:54.748375-03:00",
     "SHOPEE-58216013968": "2026-12-16T08:17:54.748375-03:00",
-    "58216013968": "2026-12-16T08:17:54.748375-03:00"
+    "58216013968": "2026-12-16T08:17:54.748375-03:00",
+    "SHOPEE-23198988208": "2026-12-16T10:14:50.623730-03:00",
+    "23198988208": "2026-12-16T10:14:50.623730-03:00",
+    "SHOPEE-23797686527": "2026-12-16T10:14:50.623730-03:00",
+    "23797686527": "2026-12-16T10:14:50.623730-03:00"
   },
   "titulos": {
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-13T11:10:44.507352-03:00",
@@ -70,7 +74,9 @@
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-15T16:06:42.384259-03:00",
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-15T16:06:42.384259-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-16T08:17:54.748375-03:00",
-    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-16T08:17:54.748375-03:00"
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-16T08:17:54.748375-03:00",
+    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-16T10:14:50.623730-03:00",
+    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-16T10:14:50.623730-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -79,7 +85,7 @@
     },
     "SHOPEE-23198988208": {
       "preco": 15.89,
-      "ts": "2026-12-11T14:09:57.156872-03:00"
+      "ts": "2026-12-16T10:14:50.623730-03:00"
     },
     "SHOPEE-22094238842": {
       "preco": 25.9,
@@ -167,7 +173,7 @@
     },
     "SHOPEE-23797686527": {
       "preco": 12.5,
-      "ts": "2026-12-07T11:17:43.702211-03:00"
+      "ts": "2026-12-16T10:14:50.623730-03:00"
     },
     "SHOPEE-22397182247": {
       "preco": 17.99,
