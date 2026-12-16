@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-19499549872",
+    "titulo": "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
+    "preco": 42.69,
+    "desconto": 55,
+    "vendas": 2044,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wi3azb4nid1e",
+    "link": "https://s.shopee.com.br/9pgi0wZhYC",
+    "fonte": "shopee",
+    "ts": "2026-12-16T16:07:27.976040-03:00"
+  },
+  {
+    "id": "SHOPEE-58262387632",
+    "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
+    "preco": 79.9,
+    "desconto": 25,
+    "vendas": 10354,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
+    "link": "https://s.shopee.com.br/2qWxXzMk7q",
+    "fonte": "shopee",
+    "ts": "2026-12-16T16:07:27.976040-03:00"
+  },
+  {
     "id": "SHOPEE-22199220609",
     "titulo": "B&BRobô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
     "preco": 39.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/4LLf1CP5cf",
     "fonte": "shopee",
     "ts": "2026-12-13T11:10:44.507352-03:00"
-  },
-  {
-    "id": "SHOPEE-20398185214",
-    "titulo": "Sapateira Organizadora com 9 Prateleiras para Organizar Sapatos Calçados Chinelos Roupas Objetos 24 Pares - Black",
-    "preco": 56.48,
-    "desconto": 72,
-    "vendas": 6410,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratk-ma318jb4a6ng62",
-    "link": "https://s.shopee.com.br/70MMwLhRL4",
-    "fonte": "shopee",
-    "ts": "2026-12-13T11:10:44.507352-03:00"
-  },
-  {
-    "id": "SHOPEE-22199220609",
-    "titulo": "B&BRobô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
-    "preco": 39.99,
-    "desconto": 67,
-    "vendas": 7917,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dm-mh9dj2twkavd00",
-    "link": "https://s.shopee.com.br/3qPPcVxpyH",
-    "fonte": "shopee",
-    "ts": "2026-12-13T08:08:36.976498-03:00"
   }
 ]
