@@ -1,5 +1,16 @@
 [
   {
+    "id": "SHOPEE-19247856659",
+    "titulo": "Deo Colônia Tabu Flores 60Ml",
+    "preco": 14.9,
+    "desconto": 29,
+    "vendas": 7009,
+    "imagem": "https://cf.shopee.com.br/file/31444566684c1fab3fb7e3b8f32a2ac7",
+    "link": "https://s.shopee.com.br/4B2MnPud5j",
+    "fonte": "shopee",
+    "ts": "2026-12-17T14:08:47.651205-03:00"
+  },
+  {
     "id": "SHOPEE-23597035403",
     "titulo": "1/3/5 Pcs Cápsula Café Reutilizável Dolce Gusto Recarregável Refrescante Efectivo Promoção",
     "preco": 9.59,
@@ -315,17 +326,6 @@
     "vendas": 6386,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
     "link": "https://s.shopee.com.br/1CfayLa3g",
-    "fonte": "shopee",
-    "ts": "2026-12-14T12:15:34.407368-03:00"
-  },
-  {
-    "id": "SHOPEE-23293253949",
-    "titulo": "Whey Protein Concentrado 1Kg Dark Lab",
-    "preco": 136.9,
-    "desconto": 40,
-    "vendas": 3446,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mwkiqby5mbcy37",
-    "link": "https://s.shopee.com.br/LpW3bcrgz",
     "fonte": "shopee",
     "ts": "2026-12-14T12:15:34.407368-03:00"
   }
