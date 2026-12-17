@@ -1,7 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22098878065": "2026-12-14T08:09:23.300112-03:00",
-    "22098878065": "2026-12-14T08:09:23.300112-03:00",
     "SHOPEE-23293253949": "2026-12-14T12:15:34.407368-03:00",
     "23293253949": "2026-12-14T12:15:34.407368-03:00",
     "SHOPEE-52858085838": "2026-12-14T12:15:34.407368-03:00",
@@ -51,10 +49,13 @@
     "SHOPEE-20197726295": "2026-12-16T22:44:13.586015-03:00",
     "20197726295": "2026-12-16T22:44:13.586015-03:00",
     "SHOPEE-21297578652": "2026-12-16T22:44:13.586015-03:00",
-    "21297578652": "2026-12-16T22:44:13.586015-03:00"
+    "21297578652": "2026-12-16T22:44:13.586015-03:00",
+    "SHOPEE-58251249633": "2026-12-17T08:18:13.968632-03:00",
+    "58251249633": "2026-12-17T08:18:13.968632-03:00",
+    "SHOPEE-21997150349": "2026-12-17T08:18:13.968632-03:00",
+    "21997150349": "2026-12-17T08:18:13.968632-03:00"
   },
   "titulos": {
-    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-14T08:09:23.300112-03:00",
     "whey protein concentrado 1kg dark lab": "2026-12-14T12:15:34.407368-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-14T12:15:34.407368-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-14T16:06:17.984263-03:00",
@@ -79,7 +80,9 @@
     "kit renovadores gota de colágeno e rosa mosqueta kokeshi": "2026-12-16T16:07:27.976040-03:00",
     "robô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico inte": "2026-12-16T16:07:27.976040-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-16T22:44:13.586015-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-16T22:44:13.586015-03:00"
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-16T22:44:13.586015-03:00",
+    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-17T08:18:13.968632-03:00",
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-17T08:18:13.968632-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -188,7 +191,7 @@
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
-      "ts": "2026-12-11T09:10:10.506508-03:00"
+      "ts": "2026-12-17T08:18:13.968632-03:00"
     },
     "SHOPEE-21297578652": {
       "preco": 38.0,
@@ -317,6 +320,10 @@
     "SHOPEE-21198282551": {
       "preco": 10.89,
       "ts": "2026-12-15T15:06:37.554648-03:00"
+    },
+    "SHOPEE-21997150349": {
+      "preco": 12.49,
+      "ts": "2026-12-17T08:18:13.968632-03:00"
     }
   },
   "alertas": {}
