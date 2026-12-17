@@ -61,7 +61,11 @@
     "SHOPEE-52858085838": "2026-12-17T16:06:41.179252-03:00",
     "52858085838": "2026-12-17T16:06:41.179252-03:00",
     "SHOPEE-43050661409": "2026-12-17T16:06:41.179252-03:00",
-    "43050661409": "2026-12-17T16:06:41.179252-03:00"
+    "43050661409": "2026-12-17T16:06:41.179252-03:00",
+    "SHOPEE-21399069053": "2026-12-17T19:42:09.919693-03:00",
+    "21399069053": "2026-12-17T19:42:09.919693-03:00",
+    "SHOPEE-54557028525": "2026-12-17T19:42:09.919693-03:00",
+    "54557028525": "2026-12-17T19:42:09.919693-03:00"
   },
   "titulos": {
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-15T09:09:43.071042-03:00",
@@ -94,7 +98,9 @@
     "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2026-12-17T14:09:16.890704-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-17T14:09:16.890704-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-17T16:06:41.179252-03:00",
-    "mousepad gamer apex control mouse pad grande 49x42 mouse pad branco preto blade ": "2026-12-17T16:06:41.179252-03:00"
+    "mousepad gamer apex control mouse pad grande 49x42 mouse pad branco preto blade ": "2026-12-17T16:06:41.179252-03:00",
+    "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-17T19:42:09.919693-03:00",
+    "chaleira elétrica inox 1 8l 1000w ou 1200w desligamento automático bule jarra ca": "2026-12-17T19:42:09.919693-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -135,7 +141,7 @@
     },
     "SHOPEE-21399069053": {
       "preco": 18.72,
-      "ts": "2026-12-14T16:06:17.984263-03:00"
+      "ts": "2026-12-17T19:42:09.919693-03:00"
     },
     "SHOPEE-20607193834": {
       "preco": 37.49,
@@ -352,6 +358,10 @@
     "SHOPEE-43050661409": {
       "preco": 69.89,
       "ts": "2026-12-17T16:06:41.179252-03:00"
+    },
+    "SHOPEE-54557028525": {
+      "preco": 45.03,
+      "ts": "2026-12-17T19:42:09.919693-03:00"
     }
   },
   "alertas": {}
