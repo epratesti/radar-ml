@@ -57,7 +57,11 @@
     "SHOPEE-23597035403": "2026-12-17T12:17:08.267133-03:00",
     "23597035403": "2026-12-17T12:17:08.267133-03:00",
     "SHOPEE-19247856659": "2026-12-17T14:08:47.651205-03:00",
-    "19247856659": "2026-12-17T14:08:47.651205-03:00"
+    "19247856659": "2026-12-17T14:08:47.651205-03:00",
+    "SHOPEE-58250184742": "2026-12-17T14:09:16.890704-03:00",
+    "58250184742": "2026-12-17T14:09:16.890704-03:00",
+    "SHOPEE-23399193375": "2026-12-17T14:09:16.890704-03:00",
+    "23399193375": "2026-12-17T14:09:16.890704-03:00"
   },
   "titulos": {
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-14T16:06:17.984263-03:00",
@@ -88,7 +92,9 @@
     "kit 2 saco lavar tenis sapato maquina lavar roupas protege nao danifica lavagem ": "2026-12-17T11:17:58.592881-03:00",
     "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-17T12:17:08.267133-03:00",
     "1 3 5 pcs cápsula café reutilizável dolce gusto recarregável refrescante efectiv": "2026-12-17T12:17:08.267133-03:00",
-    "deo colônia tabu flores 60ml": "2026-12-17T14:08:47.651205-03:00"
+    "deo colônia tabu flores 60ml": "2026-12-17T14:08:47.651205-03:00",
+    "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2026-12-17T14:09:16.890704-03:00",
+    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-17T14:09:16.890704-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -208,8 +214,8 @@
       "ts": "2026-12-06T09:09:56.399279-03:00"
     },
     "SHOPEE-23399193375": {
-      "preco": 39.8,
-      "ts": "2026-12-11T07:07:30.004176-03:00"
+      "preco": 39.9,
+      "ts": "2026-12-17T14:09:16.890704-03:00"
     },
     "SHOPEE-58207663151": {
       "preco": 11.99,
@@ -338,6 +344,10 @@
     "SHOPEE-19247856659": {
       "preco": 14.9,
       "ts": "2026-12-17T14:08:47.651205-03:00"
+    },
+    "SHOPEE-58250184742": {
+      "preco": 14.99,
+      "ts": "2026-12-17T14:09:16.890704-03:00"
     }
   },
   "alertas": {}
