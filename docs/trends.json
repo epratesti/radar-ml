@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58216363171",
+    "titulo": "CR2032 3V com 1/2/3/4 Cartelas para Relógio, Controle e Eletrônicos",
+    "preco": 10.99,
+    "desconto": 78,
+    "vendas": 4711,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-ms02am2o3vuu6a",
+    "link": "https://s.shopee.com.br/2qWyotLh2g",
+    "fonte": "shopee",
+    "ts": "2026-12-18T17:59:57.660997-03:00"
+  },
+  {
+    "id": "SHOPEE-22392993399",
+    "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
+    "preco": 78.9,
+    "desconto": 51,
+    "vendas": 3361,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
+    "link": "https://s.shopee.com.br/4qI59Yxx8o",
+    "fonte": "shopee",
+    "ts": "2026-12-18T17:59:57.660997-03:00"
+  },
+  {
     "id": "SHOPEE-23694435102",
     "titulo": "Chinelo Rasteira Feminina Adulto e Infantil com Nó Bico Quadrado Confortável e Elegante para Dia a Dia",
     "preco": 39.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/30qNkIM6mr",
     "fonte": "shopee",
     "ts": "2026-12-16T13:09:17.430044-03:00"
-  },
-  {
-    "id": "SHOPEE-58256926114",
-    "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
-    "preco": 31.97,
-    "desconto": 81,
-    "vendas": 12086,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
-    "link": "https://s.shopee.com.br/7KzJudqXTP",
-    "fonte": "shopee",
-    "ts": "2026-12-16T13:09:17.430044-03:00"
-  },
-  {
-    "id": "SHOPEE-23797686527",
-    "titulo": "Relógio Masculino digital wr | 100 % qualidade | entrega rápida",
-    "preco": 12.5,
-    "desconto": 88,
-    "vendas": 5513,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1zzq6l901gfa2",
-    "link": "https://s.shopee.com.br/AAJY5UqYsn",
-    "fonte": "shopee",
-    "ts": "2026-12-16T10:14:50.623730-03:00"
   }
 ]
