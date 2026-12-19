@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58256926114": "2026-12-16T13:09:17.430044-03:00",
-    "58256926114": "2026-12-16T13:09:17.430044-03:00",
-    "SHOPEE-23994387054": "2026-12-16T13:09:17.430044-03:00",
-    "23994387054": "2026-12-16T13:09:17.430044-03:00",
-    "SHOPEE-22494941454": "2026-12-16T15:07:02.025919-03:00",
-    "22494941454": "2026-12-16T15:07:02.025919-03:00",
-    "SHOPEE-22199220609": "2026-12-16T15:07:02.025919-03:00",
-    "22199220609": "2026-12-16T15:07:02.025919-03:00",
     "SHOPEE-58262387632": "2026-12-16T16:07:27.976040-03:00",
     "58262387632": "2026-12-16T16:07:27.976040-03:00",
     "SHOPEE-19499549872": "2026-12-16T16:07:27.976040-03:00",
@@ -71,13 +63,13 @@
     "SHOPEE-58264628974": "2026-12-19T12:44:43.866011-03:00",
     "58264628974": "2026-12-19T12:44:43.866011-03:00",
     "SHOPEE-23497594302": "2026-12-19T12:44:43.866011-03:00",
-    "23497594302": "2026-12-19T12:44:43.866011-03:00"
+    "23497594302": "2026-12-19T12:44:43.866011-03:00",
+    "SHOPEE-23198988208": "2026-12-19T15:11:52.408689-03:00",
+    "23198988208": "2026-12-19T15:11:52.408689-03:00",
+    "SHOPEE-44213872297": "2026-12-19T15:11:52.408689-03:00",
+    "44213872297": "2026-12-19T15:11:52.408689-03:00"
   },
   "titulos": {
-    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-16T13:09:17.430044-03:00",
-    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-16T13:09:17.430044-03:00",
-    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-16T15:07:02.025919-03:00",
-    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-16T15:07:02.025919-03:00",
     "kit renovadores gota de colágeno e rosa mosqueta kokeshi": "2026-12-16T16:07:27.976040-03:00",
     "robô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico inte": "2026-12-16T16:07:27.976040-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-16T22:44:13.586015-03:00",
@@ -109,7 +101,9 @@
     "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-18T18:06:53.314182-03:00",
     "whey protein concentrado 1kg dark lab": "2026-12-19T12:32:53.669580-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-19T12:44:43.866011-03:00",
-    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-19T12:44:43.866011-03:00"
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-19T12:44:43.866011-03:00",
+    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-19T15:11:52.408689-03:00",
+    "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-19T15:11:52.408689-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -118,7 +112,7 @@
     },
     "SHOPEE-23198988208": {
       "preco": 15.89,
-      "ts": "2026-12-16T10:14:50.623730-03:00"
+      "ts": "2026-12-19T15:11:52.408689-03:00"
     },
     "SHOPEE-22094238842": {
       "preco": 17.7,
@@ -355,6 +349,10 @@
     "SHOPEE-54557028525": {
       "preco": 45.03,
       "ts": "2026-12-17T19:42:09.919693-03:00"
+    },
+    "SHOPEE-44213872297": {
+      "preco": 325.0,
+      "ts": "2026-12-19T15:11:52.408689-03:00"
     }
   },
   "alertas": {}
