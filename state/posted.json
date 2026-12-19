@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58264628974": "2026-12-16T08:17:54.748375-03:00",
-    "58264628974": "2026-12-16T08:17:54.748375-03:00",
-    "SHOPEE-58216013968": "2026-12-16T08:17:54.748375-03:00",
-    "58216013968": "2026-12-16T08:17:54.748375-03:00",
-    "SHOPEE-23198988208": "2026-12-16T10:14:50.623730-03:00",
-    "23198988208": "2026-12-16T10:14:50.623730-03:00",
-    "SHOPEE-23797686527": "2026-12-16T10:14:50.623730-03:00",
-    "23797686527": "2026-12-16T10:14:50.623730-03:00",
     "SHOPEE-58256926114": "2026-12-16T13:09:17.430044-03:00",
     "58256926114": "2026-12-16T13:09:17.430044-03:00",
     "SHOPEE-23994387054": "2026-12-16T13:09:17.430044-03:00",
@@ -73,13 +65,11 @@
     "SHOPEE-21797728567": "2026-12-18T18:06:53.314182-03:00",
     "21797728567": "2026-12-18T18:06:53.314182-03:00",
     "SHOPEE-22093160276": "2026-12-18T18:06:53.314182-03:00",
-    "22093160276": "2026-12-18T18:06:53.314182-03:00"
+    "22093160276": "2026-12-18T18:06:53.314182-03:00",
+    "SHOPEE-23293253949": "2026-12-19T12:32:53.669580-03:00",
+    "23293253949": "2026-12-19T12:32:53.669580-03:00"
   },
   "titulos": {
-    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-16T08:17:54.748375-03:00",
-    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-16T08:17:54.748375-03:00",
-    "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-16T10:14:50.623730-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-16T10:14:50.623730-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-16T13:09:17.430044-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-16T13:09:17.430044-03:00",
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-16T15:07:02.025919-03:00",
@@ -112,7 +102,8 @@
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-18T17:59:57.660997-03:00",
     "cr2032 3v com 1 2 3 4 cartelas para relógio controle e eletrônicos": "2026-12-18T17:59:57.660997-03:00",
     "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-12-18T18:06:53.314182-03:00",
-    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-18T18:06:53.314182-03:00"
+    "2026 nova série 8 relógio t800 ultra smart watch esportivo sem fio prova d água ": "2026-12-18T18:06:53.314182-03:00",
+    "whey protein concentrado 1kg dark lab": "2026-12-19T12:32:53.669580-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -165,7 +156,7 @@
     },
     "SHOPEE-23293253949": {
       "preco": 136.9,
-      "ts": "2026-12-14T12:15:34.407368-03:00"
+      "ts": "2026-12-19T12:32:53.669580-03:00"
     },
     "SHOPEE-23899017576": {
       "preco": 28.96,
