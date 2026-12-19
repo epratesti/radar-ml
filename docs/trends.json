@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-22099191110",
+    "titulo": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
+    "preco": 27.99,
+    "desconto": 76,
+    "vendas": 5480,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+    "link": "https://s.shopee.com.br/2qWzL4hJB3",
+    "fonte": "shopee",
+    "ts": "2026-12-19T20:08:37.445979-03:00"
+  },
+  {
+    "id": "SHOPEE-58256926114",
+    "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+    "preco": 31.97,
+    "desconto": 81,
+    "vendas": 10477,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+    "link": "https://s.shopee.com.br/40j0BcNJ07",
+    "fonte": "shopee",
+    "ts": "2026-12-19T20:08:37.445979-03:00"
+  },
+  {
     "id": "SHOPEE-20398185214",
     "titulo": "Sapateira Organizadora com 9 Prateleiras para Organizar Sapatos Calçados Chinelos Roupas Objetos 24 Pares - Black",
     "preco": 57.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/7pvem52eto",
     "fonte": "shopee",
     "ts": "2026-12-17T14:09:16.890704-03:00"
-  },
-  {
-    "id": "SHOPEE-58250184742",
-    "titulo": "Kit 100/200/300 Forro de Papel Descartável para Airfryer Antiaderente,Quadrado,Anti-Óleo Sem Limpeza",
-    "preco": 14.99,
-    "desconto": 62,
-    "vendas": 3553,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-821ee-mggvnhpoe5n07f",
-    "link": "https://s.shopee.com.br/4VfCnxbpNq",
-    "fonte": "shopee",
-    "ts": "2026-12-17T14:09:16.890704-03:00"
-  },
-  {
-    "id": "SHOPEE-19247856659",
-    "titulo": "Deo Colônia Tabu Flores 60Ml",
-    "preco": 14.9,
-    "desconto": 29,
-    "vendas": 7009,
-    "imagem": "https://cf.shopee.com.br/file/31444566684c1fab3fb7e3b8f32a2ac7",
-    "link": "https://s.shopee.com.br/4B2MnPud5j",
-    "fonte": "shopee",
-    "ts": "2026-12-17T14:08:47.651205-03:00"
   }
 ]
