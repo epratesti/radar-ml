@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23497594302",
+    "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
+    "preco": 99.99,
+    "desconto": 86,
+    "vendas": 4878,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
+    "link": "https://s.shopee.com.br/8poDstxx4V",
+    "fonte": "shopee",
+    "ts": "2026-12-19T12:44:43.866011-03:00"
+  },
+  {
+    "id": "SHOPEE-58264628974",
+    "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
+    "preco": 29.9,
+    "desconto": 70,
+    "vendas": 2968,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
+    "link": "https://s.shopee.com.br/4qI3ads5jn",
+    "fonte": "shopee",
+    "ts": "2026-12-19T12:44:43.866011-03:00"
+  },
+  {
     "id": "SHOPEE-23293253949",
     "titulo": "Whey Protein Concentrado 1Kg Dark Lab",
     "preco": 136.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/4B2KwSrkRt",
     "fonte": "shopee",
     "ts": "2026-12-16T22:44:13.586015-03:00"
-  },
-  {
-    "id": "SHOPEE-19499549872",
-    "titulo": "Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica Robótico Inteligente E Silencioso",
-    "preco": 42.69,
-    "desconto": 55,
-    "vendas": 2044,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2wi3azb4nid1e",
-    "link": "https://s.shopee.com.br/9pgi0wZhYC",
-    "fonte": "shopee",
-    "ts": "2026-12-16T16:07:27.976040-03:00"
-  },
-  {
-    "id": "SHOPEE-58262387632",
-    "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
-    "preco": 79.9,
-    "desconto": 25,
-    "vendas": 10354,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
-    "link": "https://s.shopee.com.br/2qWxXzMk7q",
-    "fonte": "shopee",
-    "ts": "2026-12-16T16:07:27.976040-03:00"
   }
 ]
