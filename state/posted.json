@@ -69,7 +69,11 @@
     "SHOPEE-18799900509": "2026-12-19T16:55:10.508321-03:00",
     "18799900509": "2026-12-19T16:55:10.508321-03:00",
     "SHOPEE-23797686527": "2026-12-19T17:09:06.311389-03:00",
-    "23797686527": "2026-12-19T17:09:06.311389-03:00"
+    "23797686527": "2026-12-19T17:09:06.311389-03:00",
+    "SHOPEE-23098440348": "2026-12-19T19:07:30.467034-03:00",
+    "23098440348": "2026-12-19T19:07:30.467034-03:00",
+    "SHOPEE-20398185214": "2026-12-19T19:07:30.467034-03:00",
+    "20398185214": "2026-12-19T19:07:30.467034-03:00"
   },
   "titulos": {
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-16T22:44:13.586015-03:00",
@@ -106,7 +110,9 @@
     "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-19T15:11:52.408689-03:00",
     "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-19T16:55:10.508321-03:00",
     "t900 ultra smartwatch relógio inteligente prova bluetooth monitoramento de saúde": "2026-12-19T16:55:10.508321-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-19T17:09:06.311389-03:00"
+    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-19T17:09:06.311389-03:00",
+    "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-19T19:07:30.467034-03:00",
+    "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-19T19:07:30.467034-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -175,7 +181,7 @@
     },
     "SHOPEE-23098440348": {
       "preco": 33.99,
-      "ts": "2026-12-15T16:06:42.384259-03:00"
+      "ts": "2026-12-19T19:07:30.467034-03:00"
     },
     "SHOPEE-58264684239": {
       "preco": 71.16,
@@ -294,8 +300,8 @@
       "ts": "2026-12-14T08:09:23.300112-03:00"
     },
     "SHOPEE-20398185214": {
-      "preco": 56.48,
-      "ts": "2026-12-13T11:10:44.507352-03:00"
+      "preco": 57.99,
+      "ts": "2026-12-19T19:07:30.467034-03:00"
     },
     "SHOPEE-22099046331": {
       "preco": 11.45,
