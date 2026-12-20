@@ -65,7 +65,11 @@
     "SHOPEE-22397182247": "2026-12-20T15:14:17.572648-03:00",
     "22397182247": "2026-12-20T15:14:17.572648-03:00",
     "SHOPEE-26980788215": "2026-12-20T15:14:17.572648-03:00",
-    "26980788215": "2026-12-20T15:14:17.572648-03:00"
+    "26980788215": "2026-12-20T15:14:17.572648-03:00",
+    "SHOPEE-21297578652": "2026-12-20T17:30:06.897092-03:00",
+    "21297578652": "2026-12-20T17:30:06.897092-03:00",
+    "SHOPEE-58257687130": "2026-12-20T17:30:06.897092-03:00",
+    "58257687130": "2026-12-20T17:30:06.897092-03:00"
   },
   "titulos": {
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-17T19:42:09.919693-03:00",
@@ -100,7 +104,9 @@
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-20T13:00:35.898926-03:00",
     "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-20T13:00:35.898926-03:00",
     "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-20T15:14:17.572648-03:00",
-    "romantic crown copo térmico inox portátil 1200ml 600ml 1 2l garrafa térmica inox": "2026-12-20T15:14:17.572648-03:00"
+    "romantic crown copo térmico inox portátil 1200ml 600ml 1 2l garrafa térmica inox": "2026-12-20T15:14:17.572648-03:00",
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-20T17:30:06.897092-03:00",
+    "zíper de conserto universal e reparo instantâneo sem costura prático para bolsa ": "2026-12-20T17:30:06.897092-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -213,7 +219,7 @@
     },
     "SHOPEE-21297578652": {
       "preco": 38.0,
-      "ts": "2026-12-16T22:44:13.586015-03:00"
+      "ts": "2026-12-20T17:30:06.897092-03:00"
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
@@ -362,6 +368,10 @@
     "SHOPEE-26980788215": {
       "preco": 34.99,
       "ts": "2026-12-20T15:14:17.572648-03:00"
+    },
+    "SHOPEE-58257687130": {
+      "preco": 10.9,
+      "ts": "2026-12-20T17:30:06.897092-03:00"
     }
   },
   "alertas": {}
