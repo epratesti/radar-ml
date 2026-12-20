@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-19247856659": "2026-12-17T14:08:47.651205-03:00",
-    "19247856659": "2026-12-17T14:08:47.651205-03:00",
-    "SHOPEE-58250184742": "2026-12-17T14:09:16.890704-03:00",
-    "58250184742": "2026-12-17T14:09:16.890704-03:00",
-    "SHOPEE-23399193375": "2026-12-17T14:09:16.890704-03:00",
-    "23399193375": "2026-12-17T14:09:16.890704-03:00",
     "SHOPEE-52858085838": "2026-12-17T16:06:41.179252-03:00",
     "52858085838": "2026-12-17T16:06:41.179252-03:00",
     "SHOPEE-43050661409": "2026-12-17T16:06:41.179252-03:00",
@@ -71,12 +65,13 @@
     "SHOPEE-58207663151": "2026-12-20T13:00:35.898926-03:00",
     "58207663151": "2026-12-20T13:00:35.898926-03:00",
     "SHOPEE-20607193834": "2026-12-20T13:00:35.898926-03:00",
-    "20607193834": "2026-12-20T13:00:35.898926-03:00"
+    "20607193834": "2026-12-20T13:00:35.898926-03:00",
+    "SHOPEE-22397182247": "2026-12-20T15:14:17.572648-03:00",
+    "22397182247": "2026-12-20T15:14:17.572648-03:00",
+    "SHOPEE-26980788215": "2026-12-20T15:14:17.572648-03:00",
+    "26980788215": "2026-12-20T15:14:17.572648-03:00"
   },
   "titulos": {
-    "deo colônia tabu flores 60ml": "2026-12-17T14:08:47.651205-03:00",
-    "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2026-12-17T14:09:16.890704-03:00",
-    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-17T14:09:16.890704-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-17T16:06:41.179252-03:00",
     "mousepad gamer apex control mouse pad grande 49x42 mouse pad branco preto blade ": "2026-12-17T16:06:41.179252-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-17T19:42:09.919693-03:00",
@@ -109,7 +104,9 @@
     "pasta sanfonada para documento com 12 divisórias e pasta prancheta tamanho a4 es": "2026-12-19T20:47:44.958941-03:00",
     "liquidificador mondial l 99 turbo 550 w 3 velocidades": "2026-12-19T20:47:44.958941-03:00",
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-20T13:00:35.898926-03:00",
-    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-20T13:00:35.898926-03:00"
+    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-20T13:00:35.898926-03:00",
+    "carregador iphone turbo tipo c 20w cabo lightining para iphone carga rápida": "2026-12-20T15:14:17.572648-03:00",
+    "romantic crown copo térmico inox portátil 1200ml 600ml 1 2l garrafa térmica inox": "2026-12-20T15:14:17.572648-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -210,7 +207,7 @@
     },
     "SHOPEE-22397182247": {
       "preco": 18.49,
-      "ts": "2026-12-17T12:17:08.267133-03:00"
+      "ts": "2026-12-20T15:14:17.572648-03:00"
     },
     "SHOPEE-23497594302": {
       "preco": 99.99,
@@ -367,6 +364,10 @@
     "SHOPEE-23093960843": {
       "preco": 11.45,
       "ts": "2026-12-19T20:47:44.958941-03:00"
+    },
+    "SHOPEE-26980788215": {
+      "preco": 34.99,
+      "ts": "2026-12-20T15:14:17.572648-03:00"
     }
   },
   "alertas": {}
