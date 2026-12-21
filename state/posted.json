@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23197485445": "2026-12-18T13:39:55.969598-03:00",
-    "23197485445": "2026-12-18T13:39:55.969598-03:00",
-    "SHOPEE-52905774499": "2026-12-18T13:39:55.969598-03:00",
-    "52905774499": "2026-12-18T13:39:55.969598-03:00",
-    "SHOPEE-22497773735": "2026-12-18T14:09:59.520856-03:00",
-    "22497773735": "2026-12-18T14:09:59.520856-03:00",
     "SHOPEE-22094238842": "2026-12-18T16:06:58.427080-03:00",
     "22094238842": "2026-12-18T16:06:58.427080-03:00",
     "SHOPEE-23694435102": "2026-12-18T16:06:58.427080-03:00",
@@ -73,12 +67,13 @@
     "SHOPEE-22199220609": "2026-12-21T13:23:44.311247-03:00",
     "22199220609": "2026-12-21T13:23:44.311247-03:00",
     "SHOPEE-21997150349": "2026-12-21T13:23:44.311247-03:00",
-    "21997150349": "2026-12-21T13:23:44.311247-03:00"
+    "21997150349": "2026-12-21T13:23:44.311247-03:00",
+    "SHOPEE-58251249633": "2026-12-21T15:15:08.968188-03:00",
+    "58251249633": "2026-12-21T15:15:08.968188-03:00",
+    "SHOPEE-52858085838": "2026-12-21T15:15:08.968188-03:00",
+    "52858085838": "2026-12-21T15:15:08.968188-03:00"
   },
   "titulos": {
-    "whey protein fuse 900g isolate dark lab": "2026-12-18T13:39:55.969598-03:00",
-    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-18T13:39:55.969598-03:00",
-    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-18T14:09:59.520856-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-18T16:06:58.427080-03:00",
     "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-18T16:06:58.427080-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-18T17:59:57.660997-03:00",
@@ -112,7 +107,9 @@
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-20T21:18:23.874004-03:00",
     "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-20T21:18:23.874004-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-21T13:23:44.311247-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-21T13:23:44.311247-03:00"
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-21T13:23:44.311247-03:00",
+    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-21T15:15:08.968188-03:00",
+    "garrafa térmica cabo madeira para café 1l": "2026-12-21T15:15:08.968188-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -161,7 +158,7 @@
     },
     "SHOPEE-52858085838": {
       "preco": 44.99,
-      "ts": "2026-12-17T16:06:41.179252-03:00"
+      "ts": "2026-12-21T15:15:08.968188-03:00"
     },
     "SHOPEE-23293253949": {
       "preco": 136.9,
@@ -221,7 +218,7 @@
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
-      "ts": "2026-12-17T08:18:13.968632-03:00"
+      "ts": "2026-12-21T15:15:08.968188-03:00"
     },
     "SHOPEE-21297578652": {
       "preco": 38.0,
