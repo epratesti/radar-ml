@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22094238842": "2026-12-18T16:06:58.427080-03:00",
-    "22094238842": "2026-12-18T16:06:58.427080-03:00",
-    "SHOPEE-23694435102": "2026-12-18T16:06:58.427080-03:00",
-    "23694435102": "2026-12-18T16:06:58.427080-03:00",
     "SHOPEE-22392993399": "2026-12-18T17:59:57.660997-03:00",
     "22392993399": "2026-12-18T17:59:57.660997-03:00",
     "SHOPEE-58216363171": "2026-12-18T17:59:57.660997-03:00",
@@ -71,11 +67,13 @@
     "SHOPEE-58251249633": "2026-12-21T15:15:08.968188-03:00",
     "58251249633": "2026-12-21T15:15:08.968188-03:00",
     "SHOPEE-52858085838": "2026-12-21T15:15:08.968188-03:00",
-    "52858085838": "2026-12-21T15:15:08.968188-03:00"
+    "52858085838": "2026-12-21T15:15:08.968188-03:00",
+    "SHOPEE-23197485445": "2026-12-21T17:08:06.228788-03:00",
+    "23197485445": "2026-12-21T17:08:06.228788-03:00",
+    "SHOPEE-23399193375": "2026-12-21T17:08:06.228788-03:00",
+    "23399193375": "2026-12-21T17:08:06.228788-03:00"
   },
   "titulos": {
-    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-18T16:06:58.427080-03:00",
-    "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-18T16:06:58.427080-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-18T17:59:57.660997-03:00",
     "cr2032 3v com 1 2 3 4 cartelas para relógio controle e eletrônicos": "2026-12-18T17:59:57.660997-03:00",
     "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-12-18T18:06:53.314182-03:00",
@@ -109,7 +107,9 @@
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-21T13:23:44.311247-03:00",
     "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-21T13:23:44.311247-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-21T15:15:08.968188-03:00",
-    "garrafa térmica cabo madeira para café 1l": "2026-12-21T15:15:08.968188-03:00"
+    "garrafa térmica cabo madeira para café 1l": "2026-12-21T15:15:08.968188-03:00",
+    "blend protein isolate fuse 900g dark lab": "2026-12-21T17:08:06.228788-03:00",
+    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-21T17:08:06.228788-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -138,7 +138,7 @@
     },
     "SHOPEE-23197485445": {
       "preco": 78.9,
-      "ts": "2026-12-18T13:39:55.969598-03:00"
+      "ts": "2026-12-21T17:08:06.228788-03:00"
     },
     "SHOPEE-22199220609": {
       "preco": 41.99,
@@ -230,7 +230,7 @@
     },
     "SHOPEE-23399193375": {
       "preco": 39.9,
-      "ts": "2026-12-17T14:09:16.890704-03:00"
+      "ts": "2026-12-21T17:08:06.228788-03:00"
     },
     "SHOPEE-58207663151": {
       "preco": 11.99,
