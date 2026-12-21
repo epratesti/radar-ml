@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22099046331": "2026-12-18T12:09:49.268664-03:00",
-    "22099046331": "2026-12-18T12:09:49.268664-03:00",
-    "SHOPEE-58250947403": "2026-12-18T12:09:49.268664-03:00",
-    "58250947403": "2026-12-18T12:09:49.268664-03:00",
-    "SHOPEE-23096150316": "2026-12-18T13:10:39.663400-03:00",
-    "23096150316": "2026-12-18T13:10:39.663400-03:00",
-    "SHOPEE-58259749592": "2026-12-18T13:10:39.663400-03:00",
-    "58259749592": "2026-12-18T13:10:39.663400-03:00",
     "SHOPEE-23197485445": "2026-12-18T13:39:55.969598-03:00",
     "23197485445": "2026-12-18T13:39:55.969598-03:00",
     "SHOPEE-52905774499": "2026-12-18T13:39:55.969598-03:00",
@@ -77,13 +69,13 @@
     "SHOPEE-20197726295": "2026-12-20T21:18:23.874004-03:00",
     "20197726295": "2026-12-20T21:18:23.874004-03:00",
     "SHOPEE-58260024382": "2026-12-20T21:18:23.874004-03:00",
-    "58260024382": "2026-12-20T21:18:23.874004-03:00"
+    "58260024382": "2026-12-20T21:18:23.874004-03:00",
+    "SHOPEE-22199220609": "2026-12-21T13:23:44.311247-03:00",
+    "22199220609": "2026-12-21T13:23:44.311247-03:00",
+    "SHOPEE-21997150349": "2026-12-21T13:23:44.311247-03:00",
+    "21997150349": "2026-12-21T13:23:44.311247-03:00"
   },
   "titulos": {
-    "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-18T12:09:49.268664-03:00",
-    "mouse pad rgb grande gamer personalizado apoio ergonômico confortável antiderrap": "2026-12-18T12:09:49.268664-03:00",
-    "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-18T13:10:39.663400-03:00",
-    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-18T13:10:39.663400-03:00",
     "whey protein fuse 900g isolate dark lab": "2026-12-18T13:39:55.969598-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-18T13:39:55.969598-03:00",
     "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-18T14:09:59.520856-03:00",
@@ -118,7 +110,9 @@
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-20T20:10:38.606833-03:00",
     "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-20T20:10:38.606833-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-20T21:18:23.874004-03:00",
-    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-20T21:18:23.874004-03:00"
+    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-20T21:18:23.874004-03:00",
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-21T13:23:44.311247-03:00",
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-21T13:23:44.311247-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -150,8 +144,8 @@
       "ts": "2026-12-18T13:39:55.969598-03:00"
     },
     "SHOPEE-22199220609": {
-      "preco": 39.99,
-      "ts": "2026-12-16T15:07:02.025919-03:00"
+      "preco": 41.99,
+      "ts": "2026-12-21T13:23:44.311247-03:00"
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
@@ -343,7 +337,7 @@
     },
     "SHOPEE-21997150349": {
       "preco": 12.49,
-      "ts": "2026-12-17T08:18:13.968632-03:00"
+      "ts": "2026-12-21T13:23:44.311247-03:00"
     },
     "SHOPEE-23597035403": {
       "preco": 9.59,
