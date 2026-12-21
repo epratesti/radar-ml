@@ -67,7 +67,11 @@
     "SHOPEE-23899017576": "2026-12-21T19:08:43.758577-03:00",
     "23899017576": "2026-12-21T19:08:43.758577-03:00",
     "SHOPEE-55666184367": "2026-12-21T19:08:43.758577-03:00",
-    "55666184367": "2026-12-21T19:08:43.758577-03:00"
+    "55666184367": "2026-12-21T19:08:43.758577-03:00",
+    "SHOPEE-22392993399": "2026-12-21T20:09:07.151072-03:00",
+    "22392993399": "2026-12-21T20:09:07.151072-03:00",
+    "SHOPEE-52905774499": "2026-12-21T20:09:07.151072-03:00",
+    "52905774499": "2026-12-21T20:09:07.151072-03:00"
   },
   "titulos": {
     "whey protein concentrado 1kg dark lab": "2026-12-19T12:32:53.669580-03:00",
@@ -103,7 +107,9 @@
     "blend protein isolate fuse 900g dark lab": "2026-12-21T17:08:06.228788-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-21T17:08:06.228788-03:00",
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-21T19:08:43.758577-03:00",
-    "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-21T19:08:43.758577-03:00"
+    "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-21T19:08:43.758577-03:00",
+    "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-21T20:09:07.151072-03:00",
+    "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-21T20:09:07.151072-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -140,7 +146,7 @@
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
-      "ts": "2026-12-18T17:59:57.660997-03:00"
+      "ts": "2026-12-21T20:09:07.151072-03:00"
     },
     "SHOPEE-21399069053": {
       "preco": 18.05,
@@ -248,7 +254,7 @@
     },
     "SHOPEE-52905774499": {
       "preco": 48.99,
-      "ts": "2026-12-18T13:39:55.969598-03:00"
+      "ts": "2026-12-21T20:09:07.151072-03:00"
     },
     "SHOPEE-58200879255": {
       "preco": 22.08,
