@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23293253949": "2026-12-19T12:32:53.669580-03:00",
-    "23293253949": "2026-12-19T12:32:53.669580-03:00",
-    "SHOPEE-58264628974": "2026-12-19T12:44:43.866011-03:00",
-    "58264628974": "2026-12-19T12:44:43.866011-03:00",
-    "SHOPEE-23497594302": "2026-12-19T12:44:43.866011-03:00",
-    "23497594302": "2026-12-19T12:44:43.866011-03:00",
     "SHOPEE-23198988208": "2026-12-19T15:11:52.408689-03:00",
     "23198988208": "2026-12-19T15:11:52.408689-03:00",
     "SHOPEE-44213872297": "2026-12-19T15:11:52.408689-03:00",
@@ -75,12 +69,13 @@
     "SHOPEE-58259749592": "2026-12-21T22:20:56.257794-03:00",
     "58259749592": "2026-12-21T22:20:56.257794-03:00",
     "SHOPEE-22892686035": "2026-12-21T22:20:56.257794-03:00",
-    "22892686035": "2026-12-21T22:20:56.257794-03:00"
+    "22892686035": "2026-12-21T22:20:56.257794-03:00",
+    "SHOPEE-23497594302": "2026-12-22T14:10:30.724657-03:00",
+    "23497594302": "2026-12-22T14:10:30.724657-03:00",
+    "SHOPEE-22791523448": "2026-12-22T14:10:30.724657-03:00",
+    "22791523448": "2026-12-22T14:10:30.724657-03:00"
   },
   "titulos": {
-    "whey protein concentrado 1kg dark lab": "2026-12-19T12:32:53.669580-03:00",
-    "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-19T12:44:43.866011-03:00",
-    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-19T12:44:43.866011-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-19T15:11:52.408689-03:00",
     "smartwatch gps bettdow com aplicativo de ia integrado 100 modos esportivos resis": "2026-12-19T15:11:52.408689-03:00",
     "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-19T16:55:10.508321-03:00",
@@ -115,7 +110,9 @@
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-21T20:09:07.151072-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-21T20:09:07.151072-03:00",
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-21T22:20:56.257794-03:00",
-    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-21T22:20:56.257794-03:00"
+    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-21T22:20:56.257794-03:00",
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-22T14:10:30.724657-03:00",
+    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-22T14:10:30.724657-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -220,7 +217,7 @@
     },
     "SHOPEE-23497594302": {
       "preco": 99.99,
-      "ts": "2026-12-19T12:44:43.866011-03:00"
+      "ts": "2026-12-22T14:10:30.724657-03:00"
     },
     "SHOPEE-58251249633": {
       "preco": 14.9,
@@ -393,6 +390,10 @@
     "SHOPEE-22892686035": {
       "preco": 11.49,
       "ts": "2026-12-21T22:20:56.257794-03:00"
+    },
+    "SHOPEE-22791523448": {
+      "preco": 28.81,
+      "ts": "2026-12-22T14:10:30.724657-03:00"
     }
   },
   "alertas": {}
