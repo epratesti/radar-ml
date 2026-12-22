@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23098440348",
+    "titulo": "K12 Mini Caixa de Som Bluetooth Portátil para Karaokê com 1 ou 2 Microfones Sem Fio",
+    "preco": 33.99,
+    "desconto": 66,
+    "vendas": 8196,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rff1-m96a3707agyh54",
+    "link": "https://s.shopee.com.br/9fNRlBkuv6",
+    "fonte": "shopee",
+    "ts": "2026-12-22T20:45:01.784830-03:00"
+  },
+  {
+    "id": "SHOPEE-23096150316",
+    "titulo": "1/2/5 Suporte De Parede Multifuncional Caixa De Armazenamento Casa Para Carregar Remoto Um Slot Organizadores para Casa",
+    "preco": 9.89,
+    "desconto": 62,
+    "vendas": 8652,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-msf4mu1o9q1124",
+    "link": "https://s.shopee.com.br/6L6zn4JT3V",
+    "fonte": "shopee",
+    "ts": "2026-12-22T20:45:01.784830-03:00"
+  },
+  {
     "id": "SHOPEE-45963749827",
     "titulo": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
     "preco": 34.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/2VuDfWdFWj",
     "fonte": "shopee",
     "ts": "2026-12-20T15:14:17.572648-03:00"
-  },
-  {
-    "id": "SHOPEE-20607193834",
-    "titulo": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
-    "preco": 37.89,
-    "desconto": 62,
-    "vendas": 5242,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
-    "link": "https://s.shopee.com.br/5frEAgGxcX",
-    "fonte": "shopee",
-    "ts": "2026-12-20T13:00:35.898926-03:00"
-  },
-  {
-    "id": "SHOPEE-58207663151",
-    "titulo": "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Fritadedira Promoção",
-    "preco": 11.99,
-    "desconto": 54,
-    "vendas": 9941,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mm9sym8py58v5c",
-    "link": "https://s.shopee.com.br/gSZKyTguk",
-    "fonte": "shopee",
-    "ts": "2026-12-20T13:00:35.898926-03:00"
   }
 ]
