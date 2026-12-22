@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-20399896346": "2026-12-19T16:55:10.508321-03:00",
-    "20399896346": "2026-12-19T16:55:10.508321-03:00",
-    "SHOPEE-18799900509": "2026-12-19T16:55:10.508321-03:00",
-    "18799900509": "2026-12-19T16:55:10.508321-03:00",
-    "SHOPEE-23797686527": "2026-12-19T17:09:06.311389-03:00",
-    "23797686527": "2026-12-19T17:09:06.311389-03:00",
     "SHOPEE-23098440348": "2026-12-19T19:07:30.467034-03:00",
     "23098440348": "2026-12-19T19:07:30.467034-03:00",
     "SHOPEE-20398185214": "2026-12-19T19:07:30.467034-03:00",
@@ -73,12 +67,13 @@
     "SHOPEE-21198282551": "2026-12-22T14:54:31.756127-03:00",
     "21198282551": "2026-12-22T14:54:31.756127-03:00",
     "SHOPEE-18350470458": "2026-12-22T14:54:31.756127-03:00",
-    "18350470458": "2026-12-22T14:54:31.756127-03:00"
+    "18350470458": "2026-12-22T14:54:31.756127-03:00",
+    "SHOPEE-23994387054": "2026-12-22T18:06:54.001893-03:00",
+    "23994387054": "2026-12-22T18:06:54.001893-03:00",
+    "SHOPEE-45963749827": "2026-12-22T18:06:54.001893-03:00",
+    "45963749827": "2026-12-22T18:06:54.001893-03:00"
   },
   "titulos": {
-    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-19T16:55:10.508321-03:00",
-    "t900 ultra smartwatch relógio inteligente prova bluetooth monitoramento de saúde": "2026-12-19T16:55:10.508321-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-19T17:09:06.311389-03:00",
     "k12 mini caixa de som bluetooth portátil para karaokê com 1 ou 2 microfones sem ": "2026-12-19T19:07:30.467034-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-19T19:07:30.467034-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-19T20:08:37.445979-03:00",
@@ -112,7 +107,9 @@
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-22T14:10:30.724657-03:00",
     "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-22T14:10:30.724657-03:00",
     "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-12-22T14:54:31.756127-03:00",
-    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-22T14:54:31.756127-03:00"
+    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-22T14:54:31.756127-03:00",
+    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-22T18:06:54.001893-03:00",
+    "romantic crown copo térmico inox portátil 1200ml 600ml com tampa e canudo garraf": "2026-12-22T18:06:54.001893-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -132,8 +129,8 @@
       "ts": "2026-12-20T19:09:07.292688-03:00"
     },
     "SHOPEE-23994387054": {
-      "preco": 39.9,
-      "ts": "2026-12-16T13:09:17.430044-03:00"
+      "preco": 34.9,
+      "ts": "2026-12-22T18:06:54.001893-03:00"
     },
     "SHOPEE-22494941454": {
       "preco": 69.9,
@@ -398,6 +395,10 @@
     "SHOPEE-18350470458": {
       "preco": 29.9,
       "ts": "2026-12-22T14:54:31.756127-03:00"
+    },
+    "SHOPEE-45963749827": {
+      "preco": 34.99,
+      "ts": "2026-12-22T18:06:54.001893-03:00"
     }
   },
   "alertas": {}
