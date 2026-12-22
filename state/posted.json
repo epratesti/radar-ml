@@ -73,7 +73,11 @@
     "SHOPEE-23497594302": "2026-12-22T14:10:30.724657-03:00",
     "23497594302": "2026-12-22T14:10:30.724657-03:00",
     "SHOPEE-22791523448": "2026-12-22T14:10:30.724657-03:00",
-    "22791523448": "2026-12-22T14:10:30.724657-03:00"
+    "22791523448": "2026-12-22T14:10:30.724657-03:00",
+    "SHOPEE-21198282551": "2026-12-22T14:54:31.756127-03:00",
+    "21198282551": "2026-12-22T14:54:31.756127-03:00",
+    "SHOPEE-18350470458": "2026-12-22T14:54:31.756127-03:00",
+    "18350470458": "2026-12-22T14:54:31.756127-03:00"
   },
   "titulos": {
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-19T15:11:52.408689-03:00",
@@ -112,7 +116,9 @@
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-21T22:20:56.257794-03:00",
     "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-21T22:20:56.257794-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-22T14:10:30.724657-03:00",
-    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-22T14:10:30.724657-03:00"
+    "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-22T14:10:30.724657-03:00",
+    "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-12-22T14:54:31.756127-03:00",
+    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-22T14:54:31.756127-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -332,8 +338,8 @@
       "ts": "2026-12-18T16:06:58.427080-03:00"
     },
     "SHOPEE-21198282551": {
-      "preco": 10.89,
-      "ts": "2026-12-15T15:06:37.554648-03:00"
+      "preco": 10.8,
+      "ts": "2026-12-22T14:54:31.756127-03:00"
     },
     "SHOPEE-21997150349": {
       "preco": 12.49,
@@ -394,6 +400,10 @@
     "SHOPEE-22791523448": {
       "preco": 28.81,
       "ts": "2026-12-22T14:10:30.724657-03:00"
+    },
+    "SHOPEE-18350470458": {
+      "preco": 29.9,
+      "ts": "2026-12-22T14:54:31.756127-03:00"
     }
   },
   "alertas": {}
