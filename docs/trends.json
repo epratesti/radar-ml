@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-21297578652",
+    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+    "preco": 38.0,
+    "desconto": 41,
+    "vendas": 6104,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+    "link": "https://s.shopee.com.br/LppSar2wj",
+    "fonte": "shopee",
+    "ts": "2026-12-24T15:06:50.570012-03:00"
+  },
+  {
+    "id": "SHOPEE-23198988208",
+    "titulo": "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Gamer Setup Trabalho Estudo Protetor Mesa",
+    "preco": 15.89,
+    "desconto": 56,
+    "vendas": 3137,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlfcjdzl6ryf41",
+    "link": "https://s.shopee.com.br/8poNaDgcKI",
+    "fonte": "shopee",
+    "ts": "2026-12-24T15:06:50.570012-03:00"
+  },
+  {
     "id": "SHOPEE-58214853079",
     "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
     "preco": 19.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/6AnXky5jf7",
     "fonte": "shopee",
     "ts": "2026-12-21T17:08:06.228788-03:00"
-  },
-  {
-    "id": "SHOPEE-52858085838",
-    "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
-    "preco": 44.99,
-    "desconto": 44,
-    "vendas": 5272,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-    "link": "https://s.shopee.com.br/AKd59FMOsR",
-    "fonte": "shopee",
-    "ts": "2026-12-21T15:15:08.968188-03:00"
-  },
-  {
-    "id": "SHOPEE-58251249633",
-    "titulo": "Relógio Retrô Digital Prata LED Unissex Fashion Masculino Feminino Pulseira Inoxidável Alta Qualidade",
-    "preco": 14.9,
-    "desconto": 70,
-    "vendas": 4652,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhnwr6kx4o3n60",
-    "link": "https://s.shopee.com.br/2qX5f65ffW",
-    "fonte": "shopee",
-    "ts": "2026-12-21T15:15:08.968188-03:00"
   }
 ]
