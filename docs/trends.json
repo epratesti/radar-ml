@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-20607193834",
+    "titulo": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH",
+    "preco": 37.89,
+    "desconto": 62,
+    "vendas": 4833,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mw070kyygao120",
+    "link": "https://s.shopee.com.br/9V439UbBs1",
+    "fonte": "shopee",
+    "ts": "2026-12-23T21:10:51.644148-03:00"
+  },
+  {
+    "id": "SHOPEE-23293253949",
+    "titulo": "Whey Protein Concentrado 1Kg Dark Lab",
+    "preco": 136.9,
+    "desconto": 40,
+    "vendas": 3095,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mwkiqby5mbcy37",
+    "link": "https://s.shopee.com.br/5VXqxk8H13",
+    "fonte": "shopee",
+    "ts": "2026-12-23T21:10:51.644148-03:00"
+  },
+  {
     "id": "SHOPEE-23898692172",
     "titulo": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
     "preco": 57.77,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/2BHJsT4Ljd",
     "fonte": "shopee",
     "ts": "2026-12-20T21:18:23.874004-03:00"
-  },
-  {
-    "id": "SHOPEE-19697980846",
-    "titulo": "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz Branco Amarelo Bivolt",
-    "preco": 43.99,
-    "desconto": 51,
-    "vendas": 12047,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqkzkrt4w03ba",
-    "link": "https://s.shopee.com.br/2gDe7xlpQZ",
-    "fonte": "shopee",
-    "ts": "2026-12-20T20:10:38.606833-03:00"
-  },
-  {
-    "id": "SHOPEE-21399069053",
-    "titulo": "Caneta Paint Original Reparadora Pintura Automotiva Permanente Não Sai Na Água Tira Riscos Carro Moto Retoque de Placa Tênis Pneus para Ferro Metal Madeira Plástico Gesso Vidro Couro Tecido Cores Preto Branco Prata (Cinza) Dourado Azul Vermelha",
-    "preco": 18.05,
-    "desconto": 57,
-    "vendas": 6945,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsirz2r48wfv6e",
-    "link": "https://s.shopee.com.br/7fcK9N2dVh",
-    "fonte": "shopee",
-    "ts": "2026-12-20T20:10:38.606833-03:00"
   }
 ]

@@ -55,7 +55,11 @@
     "SHOPEE-58256926114": "2026-12-23T20:40:57.661470-03:00",
     "58256926114": "2026-12-23T20:40:57.661470-03:00",
     "SHOPEE-23898692172": "2026-12-23T20:40:57.661470-03:00",
-    "23898692172": "2026-12-23T20:40:57.661470-03:00"
+    "23898692172": "2026-12-23T20:40:57.661470-03:00",
+    "SHOPEE-23293253949": "2026-12-23T21:10:51.644148-03:00",
+    "23293253949": "2026-12-23T21:10:51.644148-03:00",
+    "SHOPEE-20607193834": "2026-12-23T21:10:51.644148-03:00",
+    "20607193834": "2026-12-23T21:10:51.644148-03:00"
   },
   "titulos": {
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-20T21:18:23.874004-03:00",
@@ -85,7 +89,9 @@
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-23T15:07:16.115589-03:00",
     "arara 4 5 andares multiuso c sapateira cabideiro e suporte p roupas tênis e clos": "2026-12-23T15:07:16.115589-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-23T20:40:57.661470-03:00",
-    "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-23T20:40:57.661470-03:00"
+    "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-23T20:40:57.661470-03:00",
+    "whey protein concentrado 1kg dark lab": "2026-12-23T21:10:51.644148-03:00",
+    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-23T21:10:51.644148-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -130,7 +136,7 @@
     },
     "SHOPEE-20607193834": {
       "preco": 37.89,
-      "ts": "2026-12-20T13:00:35.898926-03:00"
+      "ts": "2026-12-23T21:10:51.644148-03:00"
     },
     "SHOPEE-52858085838": {
       "preco": 44.99,
@@ -138,7 +144,7 @@
     },
     "SHOPEE-23293253949": {
       "preco": 136.9,
-      "ts": "2026-12-19T12:32:53.669580-03:00"
+      "ts": "2026-12-23T21:10:51.644148-03:00"
     },
     "SHOPEE-23899017576": {
       "preco": 28.98,
