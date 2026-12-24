@@ -57,7 +57,11 @@
     "SHOPEE-20607193834": "2026-12-23T21:10:51.644148-03:00",
     "20607193834": "2026-12-23T21:10:51.644148-03:00",
     "SHOPEE-23797686527": "2026-12-23T22:10:00.102832-03:00",
-    "23797686527": "2026-12-23T22:10:00.102832-03:00"
+    "23797686527": "2026-12-23T22:10:00.102832-03:00",
+    "SHOPEE-22494941454": "2026-12-24T07:06:45.885077-03:00",
+    "22494941454": "2026-12-24T07:06:45.885077-03:00",
+    "SHOPEE-58214853079": "2026-12-24T07:06:45.885077-03:00",
+    "58214853079": "2026-12-24T07:06:45.885077-03:00"
   },
   "titulos": {
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-21T13:23:44.311247-03:00",
@@ -88,7 +92,9 @@
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-23T20:40:57.661470-03:00",
     "whey protein concentrado 1kg dark lab": "2026-12-23T21:10:51.644148-03:00",
     "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-23T21:10:51.644148-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-23T22:10:00.102832-03:00"
+    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-23T22:10:00.102832-03:00",
+    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-24T07:06:45.885077-03:00",
+    "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-24T07:06:45.885077-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -112,8 +118,8 @@
       "ts": "2026-12-22T18:06:54.001893-03:00"
     },
     "SHOPEE-22494941454": {
-      "preco": 69.9,
-      "ts": "2026-12-16T15:07:02.025919-03:00"
+      "preco": 66.32,
+      "ts": "2026-12-24T07:06:45.885077-03:00"
     },
     "SHOPEE-23197485445": {
       "preco": 78.9,
@@ -249,7 +255,7 @@
     },
     "SHOPEE-58214853079": {
       "preco": 19.99,
-      "ts": "2026-12-11T13:08:31.950835-03:00"
+      "ts": "2026-12-24T07:06:45.885077-03:00"
     },
     "SHOPEE-8020679826": {
       "preco": 112.99,
