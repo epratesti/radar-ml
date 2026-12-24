@@ -1,15 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58251249633": "2026-12-21T15:15:08.968188-03:00",
-    "58251249633": "2026-12-21T15:15:08.968188-03:00",
-    "SHOPEE-52858085838": "2026-12-21T15:15:08.968188-03:00",
-    "52858085838": "2026-12-21T15:15:08.968188-03:00",
-    "SHOPEE-23197485445": "2026-12-21T17:08:06.228788-03:00",
-    "23197485445": "2026-12-21T17:08:06.228788-03:00",
-    "SHOPEE-23399193375": "2026-12-21T17:08:06.228788-03:00",
-    "23399193375": "2026-12-21T17:08:06.228788-03:00",
-    "SHOPEE-23899017576": "2026-12-21T19:08:43.758577-03:00",
-    "23899017576": "2026-12-21T19:08:43.758577-03:00",
     "SHOPEE-55666184367": "2026-12-23T22:10:00.102832-03:00",
     "55666184367": "2026-12-23T22:10:00.102832-03:00",
     "SHOPEE-22392993399": "2026-12-21T20:09:07.151072-03:00",
@@ -61,14 +51,11 @@
     "SHOPEE-23198988208": "2026-12-24T15:06:50.570012-03:00",
     "23198988208": "2026-12-24T15:06:50.570012-03:00",
     "SHOPEE-21297578652": "2026-12-24T15:06:50.570012-03:00",
-    "21297578652": "2026-12-24T15:06:50.570012-03:00"
+    "21297578652": "2026-12-24T15:06:50.570012-03:00",
+    "SHOPEE-23399193375": "2026-12-24T19:08:47.859524-03:00",
+    "23399193375": "2026-12-24T19:08:47.859524-03:00"
   },
   "titulos": {
-    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-21T15:15:08.968188-03:00",
-    "garrafa térmica cabo madeira para café 1l": "2026-12-21T15:15:08.968188-03:00",
-    "blend protein isolate fuse 900g dark lab": "2026-12-21T17:08:06.228788-03:00",
-    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-21T17:08:06.228788-03:00",
-    "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-21T19:08:43.758577-03:00",
     "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-23T22:10:00.102832-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-21T20:09:07.151072-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-21T20:09:07.151072-03:00",
@@ -94,7 +81,8 @@
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-24T07:06:45.885077-03:00",
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-24T07:06:45.885077-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-24T15:06:50.570012-03:00",
-    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-24T15:06:50.570012-03:00"
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-24T15:06:50.570012-03:00",
+    "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-24T19:08:47.859524-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -211,7 +199,7 @@
     },
     "SHOPEE-23399193375": {
       "preco": 39.9,
-      "ts": "2026-12-21T17:08:06.228788-03:00"
+      "ts": "2026-12-24T19:08:47.859524-03:00"
     },
     "SHOPEE-58207663151": {
       "preco": 11.99,
