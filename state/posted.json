@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-20197726295": "2026-12-20T21:18:23.874004-03:00",
-    "20197726295": "2026-12-20T21:18:23.874004-03:00",
-    "SHOPEE-58260024382": "2026-12-20T21:18:23.874004-03:00",
-    "58260024382": "2026-12-20T21:18:23.874004-03:00",
     "SHOPEE-22199220609": "2026-12-21T13:23:44.311247-03:00",
     "22199220609": "2026-12-21T13:23:44.311247-03:00",
     "SHOPEE-21997150349": "2026-12-21T13:23:44.311247-03:00",
@@ -18,8 +14,8 @@
     "23399193375": "2026-12-21T17:08:06.228788-03:00",
     "SHOPEE-23899017576": "2026-12-21T19:08:43.758577-03:00",
     "23899017576": "2026-12-21T19:08:43.758577-03:00",
-    "SHOPEE-55666184367": "2026-12-21T19:08:43.758577-03:00",
-    "55666184367": "2026-12-21T19:08:43.758577-03:00",
+    "SHOPEE-55666184367": "2026-12-23T22:10:00.102832-03:00",
+    "55666184367": "2026-12-23T22:10:00.102832-03:00",
     "SHOPEE-22392993399": "2026-12-21T20:09:07.151072-03:00",
     "22392993399": "2026-12-21T20:09:07.151072-03:00",
     "SHOPEE-52905774499": "2026-12-21T20:09:07.151072-03:00",
@@ -59,11 +55,11 @@
     "SHOPEE-23293253949": "2026-12-23T21:10:51.644148-03:00",
     "23293253949": "2026-12-23T21:10:51.644148-03:00",
     "SHOPEE-20607193834": "2026-12-23T21:10:51.644148-03:00",
-    "20607193834": "2026-12-23T21:10:51.644148-03:00"
+    "20607193834": "2026-12-23T21:10:51.644148-03:00",
+    "SHOPEE-23797686527": "2026-12-23T22:10:00.102832-03:00",
+    "23797686527": "2026-12-23T22:10:00.102832-03:00"
   },
   "titulos": {
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-20T21:18:23.874004-03:00",
-    "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-20T21:18:23.874004-03:00",
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-21T13:23:44.311247-03:00",
     "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-21T13:23:44.311247-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-21T15:15:08.968188-03:00",
@@ -71,7 +67,7 @@
     "blend protein isolate fuse 900g dark lab": "2026-12-21T17:08:06.228788-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-21T17:08:06.228788-03:00",
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-21T19:08:43.758577-03:00",
-    "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-21T19:08:43.758577-03:00",
+    "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-23T22:10:00.102832-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-21T20:09:07.151072-03:00",
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-21T20:09:07.151072-03:00",
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-21T22:20:56.257794-03:00",
@@ -91,7 +87,8 @@
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-23T20:40:57.661470-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-23T20:40:57.661470-03:00",
     "whey protein concentrado 1kg dark lab": "2026-12-23T21:10:51.644148-03:00",
-    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-23T21:10:51.644148-03:00"
+    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-23T21:10:51.644148-03:00",
+    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-23T22:10:00.102832-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -188,7 +185,7 @@
     },
     "SHOPEE-23797686527": {
       "preco": 12.5,
-      "ts": "2026-12-19T17:09:06.311389-03:00"
+      "ts": "2026-12-23T22:10:00.102832-03:00"
     },
     "SHOPEE-22397182247": {
       "preco": 18.49,
@@ -359,8 +356,8 @@
       "ts": "2026-12-20T21:18:23.874004-03:00"
     },
     "SHOPEE-55666184367": {
-      "preco": 54.99,
-      "ts": "2026-12-21T19:08:43.758577-03:00"
+      "preco": 44.99,
+      "ts": "2026-12-23T22:10:00.102832-03:00"
     },
     "SHOPEE-22892686035": {
       "preco": 11.49,
