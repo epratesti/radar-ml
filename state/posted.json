@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-55666184367": "2026-12-23T22:10:00.102832-03:00",
     "55666184367": "2026-12-23T22:10:00.102832-03:00",
-    "SHOPEE-21198282551": "2026-12-22T14:54:31.756127-03:00",
-    "21198282551": "2026-12-22T14:54:31.756127-03:00",
-    "SHOPEE-18350470458": "2026-12-22T14:54:31.756127-03:00",
-    "18350470458": "2026-12-22T14:54:31.756127-03:00",
     "SHOPEE-23994387054": "2026-12-22T18:06:54.001893-03:00",
     "23994387054": "2026-12-22T18:06:54.001893-03:00",
     "SHOPEE-45963749827": "2026-12-22T18:06:54.001893-03:00",
@@ -47,12 +43,14 @@
     "SHOPEE-21997150349": "2026-12-24T22:09:33.329209-03:00",
     "21997150349": "2026-12-24T22:09:33.329209-03:00",
     "SHOPEE-58216013968": "2026-12-25T07:07:08.975134-03:00",
-    "58216013968": "2026-12-25T07:07:08.975134-03:00"
+    "58216013968": "2026-12-25T07:07:08.975134-03:00",
+    "SHOPEE-58257901118": "2026-12-25T16:07:24.546403-03:00",
+    "58257901118": "2026-12-25T16:07:24.546403-03:00",
+    "SHOPEE-20999203046": "2026-12-25T16:07:24.546403-03:00",
+    "20999203046": "2026-12-25T16:07:24.546403-03:00"
   },
   "titulos": {
     "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-23T22:10:00.102832-03:00",
-    "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-12-22T14:54:31.756127-03:00",
-    "mochila bolsa reforçada notebook resistente trabalho faculdade coreana": "2026-12-22T14:54:31.756127-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-22T18:06:54.001893-03:00",
     "romantic crown copo térmico inox portátil 1200ml 600ml com tampa e canudo garraf": "2026-12-22T18:06:54.001893-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-22T20:45:01.784830-03:00",
@@ -73,7 +71,9 @@
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-24T19:08:47.859524-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-24T22:09:33.329209-03:00",
     "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-24T22:09:33.329209-03:00",
-    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-25T07:07:08.975134-03:00"
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-25T07:07:08.975134-03:00",
+    "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-25T16:07:24.546403-03:00",
+    "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-25T16:07:24.546403-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -237,8 +237,8 @@
       "ts": "2026-12-23T15:07:16.115589-03:00"
     },
     "SHOPEE-20999203046": {
-      "preco": 128.99,
-      "ts": "2026-12-12T11:09:30.730009-03:00"
+      "preco": 139.99,
+      "ts": "2026-12-25T16:07:24.546403-03:00"
     },
     "SHOPEE-22497773735": {
       "preco": 109.99,
@@ -347,6 +347,10 @@
     "SHOPEE-45963749827": {
       "preco": 34.99,
       "ts": "2026-12-22T18:06:54.001893-03:00"
+    },
+    "SHOPEE-58257901118": {
+      "preco": 59.9,
+      "ts": "2026-12-25T16:07:24.546403-03:00"
     }
   },
   "alertas": {}

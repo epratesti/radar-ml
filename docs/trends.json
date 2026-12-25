@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-20999203046",
+    "titulo": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
+    "preco": 139.99,
+    "desconto": 30,
+    "vendas": 12530,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
+    "link": "https://s.shopee.com.br/1W1oVnjXxc",
+    "fonte": "shopee",
+    "ts": "2026-12-25T16:07:24.546403-03:00"
+  },
+  {
+    "id": "SHOPEE-58257901118",
+    "titulo": "Kit Gota de Colágeno Pele de Porcelana Kokeshi Hidratação e Firmeza",
+    "preco": 59.9,
+    "desconto": 20,
+    "vendas": 6926,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mq7yn0qc2vib9e",
+    "link": "https://s.shopee.com.br/115ViqiYu1",
+    "fonte": "shopee",
+    "ts": "2026-12-25T16:07:24.546403-03:00"
+  },
+  {
     "id": "SHOPEE-58216013968",
     "titulo": "Chinelo Feminino Florêcy Pérola Conforto Estilo e Delicadeza 33 ao 40",
     "preco": 14.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/20xx4bf9Xe",
     "fonte": "shopee",
     "ts": "2026-12-21T22:20:56.257794-03:00"
-  },
-  {
-    "id": "SHOPEE-52905774499",
-    "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
-    "preco": 48.99,
-    "desconto": 84,
-    "vendas": 5192,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260c-mlw5gdmlji8493",
-    "link": "https://s.shopee.com.br/907jKbeHpS",
-    "fonte": "shopee",
-    "ts": "2026-12-21T20:09:07.151072-03:00"
-  },
-  {
-    "id": "SHOPEE-22392993399",
-    "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
-    "preco": 78.9,
-    "desconto": 51,
-    "vendas": 3360,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
-    "link": "https://s.shopee.com.br/6L6xxH56KA",
-    "fonte": "shopee",
-    "ts": "2026-12-21T20:09:07.151072-03:00"
   }
 ]
