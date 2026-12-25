@@ -2,10 +2,6 @@
   "ids": {
     "SHOPEE-55666184367": "2026-12-23T22:10:00.102832-03:00",
     "55666184367": "2026-12-23T22:10:00.102832-03:00",
-    "SHOPEE-58259749592": "2026-12-21T22:20:56.257794-03:00",
-    "58259749592": "2026-12-21T22:20:56.257794-03:00",
-    "SHOPEE-22892686035": "2026-12-21T22:20:56.257794-03:00",
-    "22892686035": "2026-12-21T22:20:56.257794-03:00",
     "SHOPEE-23497594302": "2026-12-22T14:10:30.724657-03:00",
     "23497594302": "2026-12-22T14:10:30.724657-03:00",
     "SHOPEE-22791523448": "2026-12-22T14:10:30.724657-03:00",
@@ -53,12 +49,12 @@
     "SHOPEE-20197726295": "2026-12-24T22:09:33.329209-03:00",
     "20197726295": "2026-12-24T22:09:33.329209-03:00",
     "SHOPEE-21997150349": "2026-12-24T22:09:33.329209-03:00",
-    "21997150349": "2026-12-24T22:09:33.329209-03:00"
+    "21997150349": "2026-12-24T22:09:33.329209-03:00",
+    "SHOPEE-58216013968": "2026-12-25T07:07:08.975134-03:00",
+    "58216013968": "2026-12-25T07:07:08.975134-03:00"
   },
   "titulos": {
     "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-23T22:10:00.102832-03:00",
-    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-21T22:20:56.257794-03:00",
-    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-21T22:20:56.257794-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-22T14:10:30.724657-03:00",
     "mini aspirador de pó portátil automotivo e casa potente recarregável": "2026-12-22T14:10:30.724657-03:00",
     "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2026-12-22T14:54:31.756127-03:00",
@@ -82,7 +78,8 @@
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-24T15:06:50.570012-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-24T19:08:47.859524-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-24T22:09:33.329209-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-24T22:09:33.329209-03:00"
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-24T22:09:33.329209-03:00",
+    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-25T07:07:08.975134-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -271,7 +268,7 @@
     },
     "SHOPEE-58216013968": {
       "preco": 14.99,
-      "ts": "2026-12-16T08:17:54.748375-03:00"
+      "ts": "2026-12-25T07:07:08.975134-03:00"
     },
     "SHOPEE-58259749592": {
       "preco": 29.51,
