@@ -1,5 +1,16 @@
 [
   {
+    "id": "SHOPEE-58262387632",
+    "titulo": "Kit Renovadores Gota de Colágeno e Rosa Mosqueta Kokeshi",
+    "preco": 99.9,
+    "desconto": 20,
+    "vendas": 6297,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mume7ufalreo72",
+    "link": "https://s.shopee.com.br/20y2ugeks7",
+    "fonte": "shopee",
+    "ts": "2026-12-26T17:42:15.204330-03:00"
+  },
+  {
     "id": "SHOPEE-22099191110",
     "titulo": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
     "preco": 27.99,
@@ -315,17 +326,6 @@
     "vendas": 10466,
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh4dohuahhc099",
     "link": "https://s.shopee.com.br/9pgrxUkHa9",
-    "fonte": "shopee",
-    "ts": "2026-12-22T22:07:57.144956-03:00"
-  },
-  {
-    "id": "SHOPEE-22094238842",
-    "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-    "preco": 25.9,
-    "desconto": 35,
-    "vendas": 12724,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-    "link": "https://s.shopee.com.br/7fcKE28wwH",
     "fonte": "shopee",
     "ts": "2026-12-22T22:07:57.144956-03:00"
   }
