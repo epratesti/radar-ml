@@ -49,7 +49,11 @@
     "SHOPEE-20398185214": "2026-12-26T09:09:53.929974-03:00",
     "20398185214": "2026-12-26T09:09:53.929974-03:00",
     "SHOPEE-22892686035": "2026-12-26T09:09:53.929974-03:00",
-    "22892686035": "2026-12-26T09:09:53.929974-03:00"
+    "22892686035": "2026-12-26T09:09:53.929974-03:00",
+    "SHOPEE-22094238842": "2026-12-26T13:48:15.500343-03:00",
+    "22094238842": "2026-12-26T13:48:15.500343-03:00",
+    "SHOPEE-20399896346": "2026-12-26T13:48:15.500343-03:00",
+    "20399896346": "2026-12-26T13:48:15.500343-03:00"
   },
   "titulos": {
     "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-23T22:10:00.102832-03:00",
@@ -76,7 +80,9 @@
     "espremedor elétrico de frutas automático laranja limão e outras frutas suco natu": "2026-12-25T22:11:46.092143-03:00",
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-26T07:16:03.806375-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-26T09:09:53.929974-03:00",
-    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-26T09:09:53.929974-03:00"
+    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-26T09:09:53.929974-03:00",
+    "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-26T13:48:15.500343-03:00",
+    "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-26T13:48:15.500343-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -89,7 +95,7 @@
     },
     "SHOPEE-22094238842": {
       "preco": 25.9,
-      "ts": "2026-12-22T22:07:57.144956-03:00"
+      "ts": "2026-12-26T13:48:15.500343-03:00"
     },
     "SHOPEE-23898692172": {
       "preco": 57.77,
@@ -138,10 +144,6 @@
     "SHOPEE-55359781665": {
       "preco": 35.9,
       "ts": "2026-12-17T11:17:58.592881-03:00"
-    },
-    "SHOPEE-23198212585": {
-      "preco": 48.9,
-      "ts": "2026-12-12T11:09:30.730009-03:00"
     },
     "SHOPEE-23098440348": {
       "preco": 33.99,
@@ -197,7 +199,7 @@
     },
     "SHOPEE-20399896346": {
       "preco": 19.99,
-      "ts": "2026-12-19T16:55:10.508321-03:00"
+      "ts": "2026-12-26T13:48:15.500343-03:00"
     },
     "SHOPEE-19499549872": {
       "preco": 42.69,
