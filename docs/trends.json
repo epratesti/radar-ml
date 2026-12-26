@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-52905774499",
+    "titulo": "Espremedor Elétrico de Frutas Automático | Laranja, Limão e Outras Frutas | Suco Natural Rápido | Design Premium",
+    "preco": 48.99,
+    "desconto": 84,
+    "vendas": 4987,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8260c-mlw5gdmlji8493",
+    "link": "https://s.shopee.com.br/2LauJJv0Ss",
+    "fonte": "shopee",
+    "ts": "2026-12-25T22:11:46.092143-03:00"
+  },
+  {
+    "id": "SHOPEE-22397182247",
+    "titulo": "Carregador iPhone Turbo Tipo-C 20W + Cabo Lightining para IPhone Carga rápida",
+    "preco": 18.49,
+    "desconto": 63,
+    "vendas": 6896,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbkw-lpcg9rytbas79a",
+    "link": "https://s.shopee.com.br/80FIekoAiX",
+    "fonte": "shopee",
+    "ts": "2026-12-25T22:11:46.092143-03:00"
+  },
+  {
     "id": "SHOPEE-58264628974",
     "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
     "preco": 29.9,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/A00ES7u9yf",
     "fonte": "shopee",
     "ts": "2026-12-22T14:54:31.756127-03:00"
-  },
-  {
-    "id": "SHOPEE-22791523448",
-    "titulo": "Mini Aspirador De pó Portátil Automotivo e Casa Potente Recarregável",
-    "preco": 28.81,
-    "desconto": 71,
-    "vendas": 2494,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlcl5xgwbp530f",
-    "link": "https://s.shopee.com.br/40j2vZqEie",
-    "fonte": "shopee",
-    "ts": "2026-12-22T14:10:30.724657-03:00"
-  },
-  {
-    "id": "SHOPEE-23497594302",
-    "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
-    "preco": 99.99,
-    "desconto": 86,
-    "vendas": 4848,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
-    "link": "https://s.shopee.com.br/3LTMNmKegf",
-    "fonte": "shopee",
-    "ts": "2026-12-22T14:10:30.724657-03:00"
   }
 ]
