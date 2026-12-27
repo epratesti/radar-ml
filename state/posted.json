@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22494941454": "2026-12-24T07:06:45.885077-03:00",
-    "22494941454": "2026-12-24T07:06:45.885077-03:00",
-    "SHOPEE-58214853079": "2026-12-24T07:06:45.885077-03:00",
-    "58214853079": "2026-12-24T07:06:45.885077-03:00",
     "SHOPEE-23198988208": "2026-12-24T15:06:50.570012-03:00",
     "23198988208": "2026-12-24T15:06:50.570012-03:00",
     "SHOPEE-21297578652": "2026-12-24T15:06:50.570012-03:00",
@@ -53,11 +49,13 @@
     "SHOPEE-21399069053": "2026-12-27T07:06:44.358148-03:00",
     "21399069053": "2026-12-27T07:06:44.358148-03:00",
     "SHOPEE-22099046331": "2026-12-27T07:06:44.358148-03:00",
-    "22099046331": "2026-12-27T07:06:44.358148-03:00"
+    "22099046331": "2026-12-27T07:06:44.358148-03:00",
+    "SHOPEE-23096150316": "2026-12-27T08:08:33.538816-03:00",
+    "23096150316": "2026-12-27T08:08:33.538816-03:00",
+    "SHOPEE-58200879255": "2026-12-27T08:08:33.538816-03:00",
+    "58200879255": "2026-12-27T08:08:33.538816-03:00"
   },
   "titulos": {
-    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-24T07:06:45.885077-03:00",
-    "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-24T07:06:45.885077-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-24T15:06:50.570012-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-24T15:06:50.570012-03:00",
     "2026 t800 ultra 3 max mais recente smartwatch relógio inteligente nfc série 10 2": "2026-12-24T19:08:47.859524-03:00",
@@ -82,7 +80,9 @@
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-26T21:28:21.401391-03:00",
     "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-26T21:28:21.401391-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-27T07:06:44.358148-03:00",
-    "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-27T07:06:44.358148-03:00"
+    "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-27T07:06:44.358148-03:00",
+    "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-27T08:08:33.538816-03:00",
+    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-27T08:08:33.538816-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -187,7 +187,7 @@
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
-      "ts": "2026-12-22T20:45:01.784830-03:00"
+      "ts": "2026-12-27T08:08:33.538816-03:00"
     },
     "SHOPEE-23399193375": {
       "preco": 39.9,
@@ -352,6 +352,10 @@
     "SHOPEE-58257901118": {
       "preco": 59.9,
       "ts": "2026-12-25T16:07:24.546403-03:00"
+    },
+    "SHOPEE-58200879255": {
+      "preco": 24.99,
+      "ts": "2026-12-27T08:08:33.538816-03:00"
     }
   },
   "alertas": {}
