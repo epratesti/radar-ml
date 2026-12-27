@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-21797631048",
+    "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
+    "preco": 19.98,
+    "desconto": 60,
+    "vendas": 14906,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m275pnv5hbnq94",
+    "link": "https://s.shopee.com.br/2LauJImCNx",
+    "fonte": "shopee",
+    "ts": "2026-12-27T09:23:59.633916-03:00"
+  },
+  {
+    "id": "SHOPEE-23899017576",
+    "titulo": "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh",
+    "preco": 28.96,
+    "desconto": 56,
+    "vendas": 4297,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6",
+    "link": "https://s.shopee.com.br/9pgzBB8iKo",
+    "fonte": "shopee",
+    "ts": "2026-12-27T09:23:59.633916-03:00"
+  },
+  {
     "id": "SHOPEE-58200879255",
     "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
     "preco": 24.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/115VirHLYC",
     "fonte": "shopee",
     "ts": "2026-12-24T07:06:45.885077-03:00"
-  },
-  {
-    "id": "SHOPEE-22494941454",
-    "titulo": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
-    "preco": 66.32,
-    "desconto": 20,
-    "vendas": 12708,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
-    "link": "https://s.shopee.com.br/2LatJIdUC9",
-    "fonte": "shopee",
-    "ts": "2026-12-24T07:06:45.885077-03:00"
-  },
-  {
-    "id": "SHOPEE-23797686527",
-    "titulo": "Relógio Masculino digital wr | 100 % qualidade | entrega rápida",
-    "preco": 12.5,
-    "desconto": 88,
-    "vendas": 6355,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1zzq6l901gfa2",
-    "link": "https://s.shopee.com.br/30qVrP52KX",
-    "fonte": "shopee",
-    "ts": "2026-12-23T22:10:00.102832-03:00"
   }
 ]
