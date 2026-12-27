@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-55666184367": "2026-12-23T22:10:00.102832-03:00",
-    "55666184367": "2026-12-23T22:10:00.102832-03:00",
-    "SHOPEE-23797686527": "2026-12-23T22:10:00.102832-03:00",
-    "23797686527": "2026-12-23T22:10:00.102832-03:00",
     "SHOPEE-22494941454": "2026-12-24T07:06:45.885077-03:00",
     "22494941454": "2026-12-24T07:06:45.885077-03:00",
     "SHOPEE-58214853079": "2026-12-24T07:06:45.885077-03:00",
@@ -53,11 +49,13 @@
     "SHOPEE-22392993399": "2026-12-26T21:28:21.401391-03:00",
     "22392993399": "2026-12-26T21:28:21.401391-03:00",
     "SHOPEE-58251249633": "2026-12-26T21:28:21.401391-03:00",
-    "58251249633": "2026-12-26T21:28:21.401391-03:00"
+    "58251249633": "2026-12-26T21:28:21.401391-03:00",
+    "SHOPEE-21399069053": "2026-12-27T07:06:44.358148-03:00",
+    "21399069053": "2026-12-27T07:06:44.358148-03:00",
+    "SHOPEE-22099046331": "2026-12-27T07:06:44.358148-03:00",
+    "22099046331": "2026-12-27T07:06:44.358148-03:00"
   },
   "titulos": {
-    "romantic crown garrafa térmica 800ml aço inox 304 grande capacidade com 2 formas": "2026-12-23T22:10:00.102832-03:00",
-    "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-23T22:10:00.102832-03:00",
     "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-24T07:06:45.885077-03:00",
     "fone de ouvido sem fio m10 tws bluetooth 5 3 display led touch": "2026-12-24T07:06:45.885077-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-24T15:06:50.570012-03:00",
@@ -82,7 +80,9 @@
     "kit 50 a 300 formas descartável para airfryer antiaderente não suja cozinha frit": "2026-12-26T20:08:50.235380-03:00",
     "chinelo feminino leve e prático para uso em praia e lazer": "2026-12-26T20:08:50.235380-03:00",
     "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-26T21:28:21.401391-03:00",
-    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-26T21:28:21.401391-03:00"
+    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-26T21:28:21.401391-03:00",
+    "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-27T07:06:44.358148-03:00",
+    "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-27T07:06:44.358148-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -122,8 +122,8 @@
       "ts": "2026-12-26T21:28:21.401391-03:00"
     },
     "SHOPEE-21399069053": {
-      "preco": 18.05,
-      "ts": "2026-12-20T20:10:38.606833-03:00"
+      "preco": 18.72,
+      "ts": "2026-12-27T07:06:44.358148-03:00"
     },
     "SHOPEE-20607193834": {
       "preco": 37.89,
@@ -255,7 +255,7 @@
     },
     "SHOPEE-22099046331": {
       "preco": 11.45,
-      "ts": "2026-12-18T12:09:49.268664-03:00"
+      "ts": "2026-12-27T07:06:44.358148-03:00"
     },
     "SHOPEE-58216013968": {
       "preco": 14.99,
