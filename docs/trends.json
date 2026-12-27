@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-22494941454",
+    "titulo": "Kit Facial Kokeshi Completo 3 Passos Hidratação e Colágeno",
+    "preco": 66.32,
+    "desconto": 20,
+    "vendas": 11991,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqbygibr40sg7a",
+    "link": "https://s.shopee.com.br/3g6LtDrMIV",
+    "fonte": "shopee",
+    "ts": "2026-12-27T10:13:05.279739-03:00"
+  },
+  {
+    "id": "SHOPEE-23898692172",
+    "titulo": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
+    "preco": 60.77,
+    "desconto": 47,
+    "vendas": 31749,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mbw84yf3pvcl00",
+    "link": "https://s.shopee.com.br/8poPFHHd57",
+    "fonte": "shopee",
+    "ts": "2026-12-27T10:13:05.279739-03:00"
+  },
+  {
     "id": "SHOPEE-21797631048",
     "titulo": "Sapateira 4 ou 5 Andares Multiuso Desmontável Organizadora Multiuso Sapatos Livros Brinquedos",
     "preco": 19.98,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/LppSar2wj",
     "fonte": "shopee",
     "ts": "2026-12-24T15:06:50.570012-03:00"
-  },
-  {
-    "id": "SHOPEE-23198988208",
-    "titulo": "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Gamer Setup Trabalho Estudo Protetor Mesa",
-    "preco": 15.89,
-    "desconto": 56,
-    "vendas": 3137,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlfcjdzl6ryf41",
-    "link": "https://s.shopee.com.br/8poNaDgcKI",
-    "fonte": "shopee",
-    "ts": "2026-12-24T15:06:50.570012-03:00"
-  },
-  {
-    "id": "SHOPEE-58214853079",
-    "titulo": "Fone De Ouvido Sem Fio M10 TWS Bluetooth 5.3 display Led Touch",
-    "preco": 19.99,
-    "desconto": 71,
-    "vendas": 5726,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mr0fi8bhfthid6",
-    "link": "https://s.shopee.com.br/115VirHLYC",
-    "fonte": "shopee",
-    "ts": "2026-12-24T07:06:45.885077-03:00"
   }
 ]
