@@ -61,7 +61,11 @@
     "SHOPEE-23898692172": "2026-12-27T10:13:05.279739-03:00",
     "23898692172": "2026-12-27T10:13:05.279739-03:00",
     "SHOPEE-22494941454": "2026-12-27T10:13:05.279739-03:00",
-    "22494941454": "2026-12-27T10:13:05.279739-03:00"
+    "22494941454": "2026-12-27T10:13:05.279739-03:00",
+    "SHOPEE-20607193834": "2026-12-27T14:18:44.302482-03:00",
+    "20607193834": "2026-12-27T14:18:44.302482-03:00",
+    "SHOPEE-22594546423": "2026-12-27T14:18:44.302482-03:00",
+    "22594546423": "2026-12-27T14:18:44.302482-03:00"
   },
   "titulos": {
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-24T15:06:50.570012-03:00",
@@ -94,7 +98,9 @@
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-27T09:23:59.633916-03:00",
     "sapateira 4 ou 5 andares multiuso desmontável organizadora multiuso sapatos livr": "2026-12-27T09:23:59.633916-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-27T10:13:05.279739-03:00",
-    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-27T10:13:05.279739-03:00"
+    "kit facial kokeshi completo 3 passos hidratação e colágeno": "2026-12-27T10:13:05.279739-03:00",
+    "carregador portátil power bank universal 10 000mah e 5 000mah": "2026-12-27T14:18:44.302482-03:00",
+    "cola para sapato e tênis 60ml adesivo forte flexível impermeável para reparo de ": "2026-12-27T14:18:44.302482-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -139,7 +145,7 @@
     },
     "SHOPEE-20607193834": {
       "preco": 37.89,
-      "ts": "2026-12-23T21:10:51.644148-03:00"
+      "ts": "2026-12-27T14:18:44.302482-03:00"
     },
     "SHOPEE-52858085838": {
       "preco": 44.99,
@@ -372,6 +378,10 @@
     "SHOPEE-21797631048": {
       "preco": 19.98,
       "ts": "2026-12-27T09:23:59.633916-03:00"
+    },
+    "SHOPEE-22594546423": {
+      "preco": 15.4,
+      "ts": "2026-12-27T14:18:44.302482-03:00"
     }
   },
   "alertas": {}
