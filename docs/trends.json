@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58220655673",
+    "titulo": "Carregador Turbo 168w 125w 68w 50w Super Rápido USB Tipo C",
+    "preco": 25.98,
+    "desconto": 48,
+    "vendas": 6012,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mw4r7v0kdo8z46",
+    "link": "https://s.shopee.com.br/8fUzRyldMj",
+    "fonte": "shopee",
+    "ts": "2026-12-28T07:15:30.353694-03:00"
+  },
+  {
+    "id": "SHOPEE-58256926114",
+    "titulo": "Carregador Portátil 5000Mah/10000Mah Indução Sem fio Bateria Carga",
+    "preco": 31.93,
+    "desconto": 73,
+    "vendas": 6925,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mlske0kwri132f",
+    "link": "https://s.shopee.com.br/907sBeBt1b",
+    "fonte": "shopee",
+    "ts": "2026-12-28T07:15:30.353694-03:00"
+  },
+  {
     "id": "SHOPEE-22993575936",
     "titulo": "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escolar",
     "preco": 11.89,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/2gDkEtPgCm",
     "fonte": "shopee",
     "ts": "2026-12-25T20:22:29.910628-03:00"
-  },
-  {
-    "id": "SHOPEE-23994387054",
-    "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
-    "preco": 34.9,
-    "desconto": 39,
-    "vendas": 7892,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mv7qrwedl8n5f6",
-    "link": "https://s.shopee.com.br/2BHT6ze7X8",
-    "fonte": "shopee",
-    "ts": "2026-12-25T20:22:29.910628-03:00"
-  },
-  {
-    "id": "SHOPEE-20999203046",
-    "titulo": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-    "preco": 139.99,
-    "desconto": 30,
-    "vendas": 12530,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
-    "link": "https://s.shopee.com.br/1W1oVnjXxc",
-    "fonte": "shopee",
-    "ts": "2026-12-25T16:07:24.546403-03:00"
   }
 ]

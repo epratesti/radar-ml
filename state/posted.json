@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-20197726295": "2026-12-24T22:09:33.329209-03:00",
-    "20197726295": "2026-12-24T22:09:33.329209-03:00",
-    "SHOPEE-21997150349": "2026-12-24T22:09:33.329209-03:00",
-    "21997150349": "2026-12-24T22:09:33.329209-03:00",
-    "SHOPEE-58216013968": "2026-12-25T07:07:08.975134-03:00",
-    "58216013968": "2026-12-25T07:07:08.975134-03:00",
     "SHOPEE-58257901118": "2026-12-25T16:07:24.546403-03:00",
     "58257901118": "2026-12-25T16:07:24.546403-03:00",
     "SHOPEE-20999203046": "2026-12-25T16:07:24.546403-03:00",
@@ -67,12 +61,13 @@
     "SHOPEE-21297578652": "2026-12-27T20:09:44.265804-03:00",
     "21297578652": "2026-12-27T20:09:44.265804-03:00",
     "SHOPEE-22993575936": "2026-12-27T20:09:44.265804-03:00",
-    "22993575936": "2026-12-27T20:09:44.265804-03:00"
+    "22993575936": "2026-12-27T20:09:44.265804-03:00",
+    "SHOPEE-58256926114": "2026-12-28T07:15:30.353694-03:00",
+    "58256926114": "2026-12-28T07:15:30.353694-03:00",
+    "SHOPEE-58220655673": "2026-12-28T07:15:30.353694-03:00",
+    "58220655673": "2026-12-28T07:15:30.353694-03:00"
   },
   "titulos": {
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-24T22:09:33.329209-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-24T22:09:33.329209-03:00",
-    "chinelo feminino florêcy pérola conforto estilo e delicadeza 33 ao 40": "2026-12-25T07:07:08.975134-03:00",
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-25T16:07:24.546403-03:00",
     "ventilador mondial 30cm vsp 30 b 60hz loi": "2026-12-25T16:07:24.546403-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-25T20:22:29.910628-03:00",
@@ -103,7 +98,9 @@
     "blend protein isolate fuse 900g dark lab": "2026-12-27T19:49:05.039651-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-27T19:49:05.039651-03:00",
     "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2026-12-27T20:09:44.265804-03:00",
-    "pasta sanfonada com 12 divisórias ou pasta prancheta tamanho a4 escritório escol": "2026-12-27T20:09:44.265804-03:00"
+    "pasta sanfonada com 12 divisórias ou pasta prancheta tamanho a4 escritório escol": "2026-12-27T20:09:44.265804-03:00",
+    "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-28T07:15:30.353694-03:00",
+    "carregador turbo 168w 125w 68w 50w super rápido usb tipo c": "2026-12-28T07:15:30.353694-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -232,7 +229,7 @@
     },
     "SHOPEE-58256926114": {
       "preco": 31.93,
-      "ts": "2026-12-23T20:40:57.661470-03:00"
+      "ts": "2026-12-28T07:15:30.353694-03:00"
     },
     "SHOPEE-52905774499": {
       "preco": 48.99,
@@ -389,6 +386,10 @@
     "SHOPEE-22993575936": {
       "preco": 11.89,
       "ts": "2026-12-27T20:09:44.265804-03:00"
+    },
+    "SHOPEE-58220655673": {
+      "preco": 25.98,
+      "ts": "2026-12-28T07:15:30.353694-03:00"
     }
   },
   "alertas": {}
