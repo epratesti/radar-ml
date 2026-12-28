@@ -69,7 +69,11 @@
     "SHOPEE-23797686527": "2026-12-28T08:09:49.716411-03:00",
     "23797686527": "2026-12-28T08:09:49.716411-03:00",
     "SHOPEE-20197726295": "2026-12-28T08:09:49.716411-03:00",
-    "20197726295": "2026-12-28T08:09:49.716411-03:00"
+    "20197726295": "2026-12-28T08:09:49.716411-03:00",
+    "SHOPEE-23293253949": "2026-12-28T09:11:49.815258-03:00",
+    "23293253949": "2026-12-28T09:11:49.815258-03:00",
+    "SHOPEE-40331456554": "2026-12-28T09:11:49.815258-03:00",
+    "40331456554": "2026-12-28T09:11:49.815258-03:00"
   },
   "titulos": {
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-25T16:07:24.546403-03:00",
@@ -106,7 +110,9 @@
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2026-12-28T07:15:30.353694-03:00",
     "carregador turbo 168w 125w 68w 50w super rápido usb tipo c": "2026-12-28T07:15:30.353694-03:00",
     "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-28T08:09:49.716411-03:00",
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-28T08:09:49.716411-03:00"
+    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-28T08:09:49.716411-03:00",
+    "whey protein concentrado 1kg dark lab": "2026-12-28T09:11:49.815258-03:00",
+    "senbenbao x55 fones de ouvido tws sono sem fio bluetooth display led alta fideli": "2026-12-28T09:11:49.815258-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -159,7 +165,7 @@
     },
     "SHOPEE-23293253949": {
       "preco": 136.9,
-      "ts": "2026-12-23T21:10:51.644148-03:00"
+      "ts": "2026-12-28T09:11:49.815258-03:00"
     },
     "SHOPEE-23899017576": {
       "preco": 28.96,
@@ -392,6 +398,10 @@
     "SHOPEE-58220655673": {
       "preco": 25.98,
       "ts": "2026-12-28T07:15:30.353694-03:00"
+    },
+    "SHOPEE-40331456554": {
+      "preco": 20.37,
+      "ts": "2026-12-28T09:11:49.815258-03:00"
     }
   },
   "alertas": {}
