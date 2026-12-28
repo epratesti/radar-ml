@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-23694435102",
+    "titulo": "Chinelo Rasteira Feminina Adulto e Infantil com Nó Bico Quadrado Confortável e Elegante para Dia a Dia",
+    "preco": 39.9,
+    "desconto": 56,
+    "vendas": 10424,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlnmkfz6dvr8e0",
+    "link": "https://s.shopee.com.br/9fNZhE7ZAP",
+    "fonte": "shopee",
+    "ts": "2026-12-28T18:25:13.864043-03:00"
+  },
+  {
+    "id": "SHOPEE-58257687130",
+    "titulo": "Zíper de Conserto Universal e Reparo Instantâneo Sem Costura Prático Para Bolsa Mochila Malas Kit Reparador Roupas",
+    "preco": 10.47,
+    "desconto": 46,
+    "vendas": 5221,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mnndy9qsm1aafa",
+    "link": "https://s.shopee.com.br/5LEaVqK55O",
+    "fonte": "shopee",
+    "ts": "2026-12-28T18:25:13.864043-03:00"
+  },
+  {
     "id": "SHOPEE-18598350302",
     "titulo": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
     "preco": 46.98,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/1qediOaV1K",
     "fonte": "shopee",
     "ts": "2026-12-26T17:06:14.789952-03:00"
-  },
-  {
-    "id": "SHOPEE-20399896346",
-    "titulo": "High Quality Non-Toxic Reusable Pour Over Coffee Filter Stainless Steel Coffee Tea Filter--Immediate",
-    "preco": 19.99,
-    "desconto": 75,
-    "vendas": 7256,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-824i9-mfra08dv9dl91a",
-    "link": "https://s.shopee.com.br/6L75i0gKPH",
-    "fonte": "shopee",
-    "ts": "2026-12-26T13:48:15.500343-03:00"
-  },
-  {
-    "id": "SHOPEE-22094238842",
-    "titulo": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-    "preco": 25.9,
-    "desconto": 35,
-    "vendas": 12886,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-    "link": "https://s.shopee.com.br/2qXARCP2rp",
-    "fonte": "shopee",
-    "ts": "2026-12-26T13:48:15.500343-03:00"
   }
 ]
