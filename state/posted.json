@@ -73,7 +73,11 @@
     "SHOPEE-23293253949": "2026-12-28T09:11:49.815258-03:00",
     "23293253949": "2026-12-28T09:11:49.815258-03:00",
     "SHOPEE-40331456554": "2026-12-28T09:11:49.815258-03:00",
-    "40331456554": "2026-12-28T09:11:49.815258-03:00"
+    "40331456554": "2026-12-28T09:11:49.815258-03:00",
+    "SHOPEE-23198212585": "2026-12-28T10:16:59.013676-03:00",
+    "23198212585": "2026-12-28T10:16:59.013676-03:00",
+    "SHOPEE-18598350302": "2026-12-28T10:16:59.013676-03:00",
+    "18598350302": "2026-12-28T10:16:59.013676-03:00"
   },
   "titulos": {
     "kit gota de colágeno pele de porcelana kokeshi hidratação e firmeza": "2026-12-25T16:07:24.546403-03:00",
@@ -112,7 +116,9 @@
     "relógio masculino digital wr 100 qualidade entrega rápida": "2026-12-28T08:09:49.716411-03:00",
     "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2026-12-28T08:09:49.716411-03:00",
     "whey protein concentrado 1kg dark lab": "2026-12-28T09:11:49.815258-03:00",
-    "senbenbao x55 fones de ouvido tws sono sem fio bluetooth display led alta fideli": "2026-12-28T09:11:49.815258-03:00"
+    "senbenbao x55 fones de ouvido tws sono sem fio bluetooth display led alta fideli": "2026-12-28T09:11:49.815258-03:00",
+    "whey ultra protein concentrado pote 900g ftw": "2026-12-28T10:16:59.013676-03:00",
+    "alaxe5 generation original speaker immediate shipping best price": "2026-12-28T10:16:59.013676-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -180,8 +186,8 @@
       "ts": "2026-12-22T20:45:01.784830-03:00"
     },
     "SHOPEE-18598350302": {
-      "preco": 46.99,
-      "ts": "2026-12-22T22:07:57.144956-03:00"
+      "preco": 46.98,
+      "ts": "2026-12-28T10:16:59.013676-03:00"
     },
     "SHOPEE-22093160276": {
       "preco": 43.99,
@@ -402,6 +408,10 @@
     "SHOPEE-40331456554": {
       "preco": 20.37,
       "ts": "2026-12-28T09:11:49.815258-03:00"
+    },
+    "SHOPEE-23198212585": {
+      "preco": 74.9,
+      "ts": "2026-12-28T10:16:59.013676-03:00"
     }
   },
   "alertas": {}
