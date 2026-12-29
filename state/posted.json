@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-20398185214": "2026-12-26T09:09:53.929974-03:00",
-    "20398185214": "2026-12-26T09:09:53.929974-03:00",
-    "SHOPEE-22892686035": "2026-12-26T09:09:53.929974-03:00",
-    "22892686035": "2026-12-26T09:09:53.929974-03:00",
     "SHOPEE-22094238842": "2026-12-26T13:48:15.500343-03:00",
     "22094238842": "2026-12-26T13:48:15.500343-03:00",
     "SHOPEE-20399896346": "2026-12-26T13:48:15.500343-03:00",
@@ -71,11 +67,11 @@
     "SHOPEE-23994387054": "2026-12-29T08:17:55.500964-03:00",
     "23994387054": "2026-12-29T08:17:55.500964-03:00",
     "SHOPEE-21997150349": "2026-12-29T08:17:55.500964-03:00",
-    "21997150349": "2026-12-29T08:17:55.500964-03:00"
+    "21997150349": "2026-12-29T08:17:55.500964-03:00",
+    "SHOPEE-58259749592": "2026-12-29T09:09:54.730587-03:00",
+    "58259749592": "2026-12-29T09:09:54.730587-03:00"
   },
   "titulos": {
-    "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-26T09:09:53.929974-03:00",
-    "fone de ouvido entrada lightning para iphone microfone bluetooth": "2026-12-26T09:09:53.929974-03:00",
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-26T13:48:15.500343-03:00",
     "high quality non toxic reusable pour over coffee filter stainless steel coffee t": "2026-12-26T13:48:15.500343-03:00",
     "garrafa térmica watersy 500ml 48h frio perfeita para academia futebol e dia a di": "2026-12-26T17:06:14.789952-03:00",
@@ -109,7 +105,8 @@
     "zíper de conserto universal e reparo instantâneo sem costura prático para bolsa ": "2026-12-28T18:25:13.864043-03:00",
     "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-28T18:25:13.864043-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-29T08:17:55.500964-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-29T08:17:55.500964-03:00"
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-29T08:17:55.500964-03:00",
+    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-29T09:09:54.730587-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -187,10 +184,6 @@
     "SHOPEE-22099191110": {
       "preco": 27.99,
       "ts": "2026-12-26T17:06:14.789952-03:00"
-    },
-    "SHOPEE-18499853587": {
-      "preco": 31.86,
-      "ts": "2026-12-15T09:09:43.071042-03:00"
     },
     "SHOPEE-23797686527": {
       "preco": 12.5,
@@ -286,7 +279,7 @@
     },
     "SHOPEE-58259749592": {
       "preco": 29.51,
-      "ts": "2026-12-26T07:16:03.806375-03:00"
+      "ts": "2026-12-29T09:09:54.730587-03:00"
     },
     "SHOPEE-58216363171": {
       "preco": 10.99,
