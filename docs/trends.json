@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-52352168399",
+    "titulo": "Pasta de Amendoim com Whey Protein 600g Dr Peanut",
+    "preco": 45.0,
+    "desconto": 55,
+    "vendas": 2257,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjogvg8bh62p24",
+    "link": "https://s.shopee.com.br/2LazpSNS72",
+    "fonte": "shopee",
+    "ts": "2026-12-29T10:14:05.572197-03:00"
+  },
+  {
+    "id": "SHOPEE-52858085838",
+    "titulo": "Garrafa Térmica Cabo Madeira Para Café 1l",
+    "preco": 37.99,
+    "desconto": 53,
+    "vendas": 4558,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+    "link": "https://s.shopee.com.br/8poTdsISjw",
+    "fonte": "shopee",
+    "ts": "2026-12-29T10:14:05.572197-03:00"
+  },
+  {
     "id": "SHOPEE-58259749592",
     "titulo": "Kit Carregador 67W Turbo + Cabo Tipo-C Carga Rápida Universal Xiaomi Redmi Note E Poco X7 Android",
     "preco": 29.51,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/3g6L2hmhDC",
     "fonte": "shopee",
     "ts": "2026-12-26T21:28:21.401391-03:00"
-  },
-  {
-    "id": "SHOPEE-22392993399",
-    "titulo": "Hipercalórico Dark Mass 3kg Dark Lab - Whey Protein, Creatina, BCAA, Waxy Maize, Premium Mass Gainer",
-    "preco": 78.9,
-    "desconto": 51,
-    "vendas": 3462,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mw0bpqvwlaf5e9",
-    "link": "https://s.shopee.com.br/8VBana8i58",
-    "fonte": "shopee",
-    "ts": "2026-12-26T21:28:21.401391-03:00"
-  },
-  {
-    "id": "SHOPEE-58260024382",
-    "titulo": "Chinelo Feminino Leve e Prático Para Uso em Praia e Lazer",
-    "preco": 14.99,
-    "desconto": 70,
-    "vendas": 4659,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mum5w17d61vrd7",
-    "link": "https://s.shopee.com.br/2LatqGjQt3",
-    "fonte": "shopee",
-    "ts": "2026-12-26T20:08:50.235380-03:00"
   }
 ]

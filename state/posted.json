@@ -69,7 +69,11 @@
     "SHOPEE-21997150349": "2026-12-29T08:17:55.500964-03:00",
     "21997150349": "2026-12-29T08:17:55.500964-03:00",
     "SHOPEE-58259749592": "2026-12-29T09:09:54.730587-03:00",
-    "58259749592": "2026-12-29T09:09:54.730587-03:00"
+    "58259749592": "2026-12-29T09:09:54.730587-03:00",
+    "SHOPEE-52858085838": "2026-12-29T10:14:05.572197-03:00",
+    "52858085838": "2026-12-29T10:14:05.572197-03:00",
+    "SHOPEE-52352168399": "2026-12-29T10:14:05.572197-03:00",
+    "52352168399": "2026-12-29T10:14:05.572197-03:00"
   },
   "titulos": {
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-26T13:48:15.500343-03:00",
@@ -106,7 +110,9 @@
     "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-28T18:25:13.864043-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-29T08:17:55.500964-03:00",
     "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-29T08:17:55.500964-03:00",
-    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-29T09:09:54.730587-03:00"
+    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-29T09:09:54.730587-03:00",
+    "garrafa térmica cabo madeira para café 1l": "2026-12-29T10:14:05.572197-03:00",
+    "pasta de amendoim com whey protein 600g dr peanut": "2026-12-29T10:14:05.572197-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -154,8 +160,8 @@
       "ts": "2026-12-27T14:18:44.302482-03:00"
     },
     "SHOPEE-52858085838": {
-      "preco": 44.99,
-      "ts": "2026-12-21T15:15:08.968188-03:00"
+      "preco": 37.99,
+      "ts": "2026-12-29T10:14:05.572197-03:00"
     },
     "SHOPEE-23293253949": {
       "preco": 136.9,
@@ -396,6 +402,10 @@
     "SHOPEE-23198212585": {
       "preco": 74.9,
       "ts": "2026-12-28T10:16:59.013676-03:00"
+    },
+    "SHOPEE-52352168399": {
+      "preco": 45.0,
+      "ts": "2026-12-29T10:14:05.572197-03:00"
     }
   },
   "alertas": {}
