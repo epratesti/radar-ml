@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-22392993399": "2026-12-26T21:28:21.401391-03:00",
-    "22392993399": "2026-12-26T21:28:21.401391-03:00",
-    "SHOPEE-58251249633": "2026-12-26T21:28:21.401391-03:00",
-    "58251249633": "2026-12-26T21:28:21.401391-03:00",
     "SHOPEE-21399069053": "2026-12-27T07:06:44.358148-03:00",
     "21399069053": "2026-12-27T07:06:44.358148-03:00",
     "SHOPEE-22099046331": "2026-12-27T07:06:44.358148-03:00",
@@ -69,11 +65,11 @@
     "SHOPEE-58264684239": "2026-12-29T18:07:29.488974-03:00",
     "58264684239": "2026-12-29T18:07:29.488974-03:00",
     "SHOPEE-22098878065": "2026-12-29T18:07:29.488974-03:00",
-    "22098878065": "2026-12-29T18:07:29.488974-03:00"
+    "22098878065": "2026-12-29T18:07:29.488974-03:00",
+    "SHOPEE-23093960843": "2026-12-29T22:08:30.820695-03:00",
+    "23093960843": "2026-12-29T22:08:30.820695-03:00"
   },
   "titulos": {
-    "hipercalórico dark mass 3kg dark lab whey protein creatina bcaa waxy maize premi": "2026-12-26T21:28:21.401391-03:00",
-    "relógio retrô digital prata led unissex fashion masculino feminino pulseira inox": "2026-12-26T21:28:21.401391-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-27T07:06:44.358148-03:00",
     "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-27T07:06:44.358148-03:00",
     "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-27T08:08:33.538816-03:00",
@@ -106,7 +102,8 @@
     "kit 2 saco lavar tenis sapato maquina lavar roupas protege nao danifica lavagem ": "2026-12-29T15:40:39.782219-03:00",
     "cr2032 3v com 1 2 3 4 cartelas para relógio controle e eletrônicos": "2026-12-29T15:40:39.782219-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-29T18:07:29.488974-03:00",
-    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-29T18:07:29.488974-03:00"
+    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-29T18:07:29.488974-03:00",
+    "pasta sanfonada para documento com 12 divisórias e pasta prancheta tamanho a4 es": "2026-12-29T22:08:30.820695-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -331,7 +328,7 @@
     },
     "SHOPEE-23093960843": {
       "preco": 11.45,
-      "ts": "2026-12-19T20:47:44.958941-03:00"
+      "ts": "2026-12-29T22:08:30.820695-03:00"
     },
     "SHOPEE-26980788215": {
       "preco": 34.99,
