@@ -1,13 +1,5 @@
 {
   "ids": {
-    "SHOPEE-21399069053": "2026-12-27T07:06:44.358148-03:00",
-    "21399069053": "2026-12-27T07:06:44.358148-03:00",
-    "SHOPEE-22099046331": "2026-12-27T07:06:44.358148-03:00",
-    "22099046331": "2026-12-27T07:06:44.358148-03:00",
-    "SHOPEE-23096150316": "2026-12-27T08:08:33.538816-03:00",
-    "23096150316": "2026-12-27T08:08:33.538816-03:00",
-    "SHOPEE-58200879255": "2026-12-27T08:08:33.538816-03:00",
-    "58200879255": "2026-12-27T08:08:33.538816-03:00",
     "SHOPEE-23899017576": "2026-12-27T09:23:59.633916-03:00",
     "23899017576": "2026-12-27T09:23:59.633916-03:00",
     "SHOPEE-21797631048": "2026-12-27T09:23:59.633916-03:00",
@@ -67,13 +59,13 @@
     "SHOPEE-22098878065": "2026-12-29T18:07:29.488974-03:00",
     "22098878065": "2026-12-29T18:07:29.488974-03:00",
     "SHOPEE-23093960843": "2026-12-29T22:08:30.820695-03:00",
-    "23093960843": "2026-12-29T22:08:30.820695-03:00"
+    "23093960843": "2026-12-29T22:08:30.820695-03:00",
+    "SHOPEE-19697980846": "2026-12-30T08:18:03.080440-03:00",
+    "19697980846": "2026-12-30T08:18:03.080440-03:00",
+    "SHOPEE-20398185214": "2026-12-30T08:18:03.080440-03:00",
+    "20398185214": "2026-12-30T08:18:03.080440-03:00"
   },
   "titulos": {
-    "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-27T07:06:44.358148-03:00",
-    "1 2 peças suporte de canto e reta porta shampoo prateleira para banheiro organiz": "2026-12-27T07:06:44.358148-03:00",
-    "1 2 5 suporte de parede multifuncional caixa de armazenamento casa para carregar": "2026-12-27T08:08:33.538816-03:00",
-    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-27T08:08:33.538816-03:00",
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-27T09:23:59.633916-03:00",
     "sapateira 4 ou 5 andares multiuso desmontável organizadora multiuso sapatos livr": "2026-12-27T09:23:59.633916-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-27T10:13:05.279739-03:00",
@@ -103,12 +95,14 @@
     "cr2032 3v com 1 2 3 4 cartelas para relógio controle e eletrônicos": "2026-12-29T15:40:39.782219-03:00",
     "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-29T18:07:29.488974-03:00",
     "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-29T18:07:29.488974-03:00",
-    "pasta sanfonada para documento com 12 divisórias e pasta prancheta tamanho a4 es": "2026-12-29T22:08:30.820695-03:00"
+    "pasta sanfonada para documento com 12 divisórias e pasta prancheta tamanho a4 es": "2026-12-29T22:08:30.820695-03:00",
+    "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-30T08:18:03.080440-03:00",
+    "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-30T08:18:03.080440-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
       "preco": 43.99,
-      "ts": "2026-12-20T20:10:38.606833-03:00"
+      "ts": "2026-12-30T08:18:03.080440-03:00"
     },
     "SHOPEE-23198988208": {
       "preco": 15.89,
@@ -263,8 +257,8 @@
       "ts": "2026-12-18T14:09:59.520856-03:00"
     },
     "SHOPEE-20398185214": {
-      "preco": 57.99,
-      "ts": "2026-12-26T09:09:53.929974-03:00"
+      "preco": 56.48,
+      "ts": "2026-12-30T08:18:03.080440-03:00"
     },
     "SHOPEE-22099046331": {
       "preco": 11.45,
