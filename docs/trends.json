@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58200879255",
+    "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
+    "preco": 24.98,
+    "desconto": 64,
+    "vendas": 4658,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mpfk4paqdm9v32",
+    "link": "https://s.shopee.com.br/6fk3ySAtZ6",
+    "fonte": "shopee",
+    "ts": "2026-12-31T12:11:55.100183-03:00"
+  },
+  {
+    "id": "SHOPEE-58264628974",
+    "titulo": "Body splash Feminino Perfume Deo Colônia Flooratta Red 200ML",
+    "preco": 29.9,
+    "desconto": 70,
+    "vendas": 1697,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mqw9v9ijy0w65b",
+    "link": "https://s.shopee.com.br/6L7DJpuuH5",
+    "fonte": "shopee",
+    "ts": "2026-12-31T12:11:55.100183-03:00"
+  },
+  {
     "id": "SHOPEE-20607193834",
     "titulo": "CARREGADOR PORTÁTIL POWER BANK UNIVERSAL 10.000MAH E 5.000MAH 1 OU 2 UNIDADES",
     "preco": 37.89,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/9pgztX6vpQ",
     "fonte": "shopee",
     "ts": "2026-12-27T20:09:44.265804-03:00"
-  },
-  {
-    "id": "SHOPEE-23497594302",
-    "titulo": "ROMANTIC CROWN Mochila de Viagem Expansível, Bolsa Executiva Notebook Masculina e Feminina Trabalho,Grande,Reforçada",
-    "preco": 99.99,
-    "desconto": 86,
-    "vendas": 4822,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
-    "link": "https://s.shopee.com.br/7AgEhDD6Mr",
-    "fonte": "shopee",
-    "ts": "2026-12-27T19:49:05.039651-03:00"
-  },
-  {
-    "id": "SHOPEE-23197485445",
-    "titulo": "Blend Protein Isolate Fuse 900g Dark Lab",
-    "preco": 78.9,
-    "desconto": 51,
-    "vendas": 4023,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mwkigtsa8e8077",
-    "link": "https://s.shopee.com.br/80FKCfAc61",
-    "fonte": "shopee",
-    "ts": "2026-12-27T19:49:05.039651-03:00"
   }
 ]
