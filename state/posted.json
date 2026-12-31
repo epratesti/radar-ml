@@ -39,7 +39,11 @@
     "SHOPEE-58264628974": "2026-12-31T12:11:55.100183-03:00",
     "58264628974": "2026-12-31T12:11:55.100183-03:00",
     "SHOPEE-58200879255": "2026-12-31T12:11:55.100183-03:00",
-    "58200879255": "2026-12-31T12:11:55.100183-03:00"
+    "58200879255": "2026-12-31T12:11:55.100183-03:00",
+    "SHOPEE-23899017576": "2026-12-31T13:10:27.392973-03:00",
+    "23899017576": "2026-12-31T13:10:27.392973-03:00",
+    "SHOPEE-21897981294": "2026-12-31T13:10:27.392973-03:00",
+    "21897981294": "2026-12-31T13:10:27.392973-03:00"
   },
   "titulos": {
     "zíper de conserto universal e reparo instantâneo sem costura prático para bolsa ": "2026-12-28T18:25:13.864043-03:00",
@@ -61,7 +65,9 @@
     "body splash feminino arabe ayra 100ml primacial perfume floral": "2026-12-31T08:18:46.862706-03:00",
     "carregador portátil power bank universal 10 000mah e 5 000mah 1 ou 2 unidades": "2026-12-31T08:18:46.862706-03:00",
     "body splash feminino perfume deo colônia flooratta red 200ml": "2026-12-31T12:11:55.100183-03:00",
-    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-31T12:11:55.100183-03:00"
+    "carregador de carregamento turbo 30w fonte 3a torre carregar celular tipo c com ": "2026-12-31T12:11:55.100183-03:00",
+    "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-31T13:10:27.392973-03:00",
+    "attracione men perfume masculino com feromônios ativados": "2026-12-31T13:10:27.392973-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -118,7 +124,7 @@
     },
     "SHOPEE-23899017576": {
       "preco": 28.96,
-      "ts": "2026-12-27T09:23:59.633916-03:00"
+      "ts": "2026-12-31T13:10:27.392973-03:00"
     },
     "SHOPEE-55359781665": {
       "preco": 34.9,
@@ -359,6 +365,10 @@
     "SHOPEE-22098878065": {
       "preco": 19.9,
       "ts": "2026-12-29T18:07:29.488974-03:00"
+    },
+    "SHOPEE-21897981294": {
+      "preco": 59.0,
+      "ts": "2026-12-31T13:10:27.392973-03:00"
     }
   },
   "alertas": {}

@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-21897981294",
+    "titulo": "Attracione Men (Perfume Masculino com Feromônios Ativados)",
+    "preco": 59.0,
+    "desconto": 80,
+    "vendas": 3746,
+    "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repr-m2v3wdwedwcb1f",
+    "link": "https://s.shopee.com.br/7fcauHppZT",
+    "fonte": "shopee",
+    "ts": "2026-12-31T13:10:27.392973-03:00"
+  },
+  {
+    "id": "SHOPEE-23899017576",
+    "titulo": "Carregador Portátil Indução para Sem fio Bateria Carga 3000/5000/10000mAh",
+    "preco": 28.96,
+    "desconto": 56,
+    "vendas": 4125,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhpueqwbzs3me6",
+    "link": "https://s.shopee.com.br/1D9mCwcCd",
+    "fonte": "shopee",
+    "ts": "2026-12-31T13:10:27.392973-03:00"
+  },
+  {
     "id": "SHOPEE-58200879255",
     "titulo": "Carregador de Carregamento Turbo 30w Fonte 3A Torre Carregar Celular Tipo-C com Cabo Lightning(ios)",
     "preco": 24.98,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/907sBeBt1b",
     "fonte": "shopee",
     "ts": "2026-12-28T07:15:30.353694-03:00"
-  },
-  {
-    "id": "SHOPEE-22993575936",
-    "titulo": "Pasta Sanfonada Com 12 Divisórias ou Pasta Prancheta Tamanho A4 Escritório Escolar",
-    "preco": 11.89,
-    "desconto": 71,
-    "vendas": 5636,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3njv00ndrugd2",
-    "link": "https://s.shopee.com.br/80FH3iQct8",
-    "fonte": "shopee",
-    "ts": "2026-12-27T20:09:44.265804-03:00"
-  },
-  {
-    "id": "SHOPEE-21297578652",
-    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
-    "preco": 38.0,
-    "desconto": 41,
-    "vendas": 5512,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
-    "link": "https://s.shopee.com.br/9pgztX6vpQ",
-    "fonte": "shopee",
-    "ts": "2026-12-27T20:09:44.265804-03:00"
   }
 ]
