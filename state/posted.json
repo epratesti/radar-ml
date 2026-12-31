@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58257687130": "2026-12-28T18:25:13.864043-03:00",
-    "58257687130": "2026-12-28T18:25:13.864043-03:00",
-    "SHOPEE-23694435102": "2026-12-28T18:25:13.864043-03:00",
-    "23694435102": "2026-12-28T18:25:13.864043-03:00",
     "SHOPEE-23994387054": "2026-12-29T08:17:55.500964-03:00",
     "23994387054": "2026-12-29T08:17:55.500964-03:00",
     "SHOPEE-21997150349": "2026-12-29T08:17:55.500964-03:00",
@@ -47,11 +43,11 @@
     "SHOPEE-21399069053": "2026-12-31T15:33:00.835616-03:00",
     "21399069053": "2026-12-31T15:33:00.835616-03:00",
     "SHOPEE-23497594302": "2026-12-31T15:33:00.835616-03:00",
-    "23497594302": "2026-12-31T15:33:00.835616-03:00"
+    "23497594302": "2026-12-31T15:33:00.835616-03:00",
+    "SHOPEE-22199220609": "2026-12-31T19:08:17.299994-03:00",
+    "22199220609": "2026-12-31T19:08:17.299994-03:00"
   },
   "titulos": {
-    "zíper de conserto universal e reparo instantâneo sem costura prático para bolsa ": "2026-12-28T18:25:13.864043-03:00",
-    "chinelo rasteira feminina adulto e infantil com nó bico quadrado confortável e e": "2026-12-28T18:25:13.864043-03:00",
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-29T08:17:55.500964-03:00",
     "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-29T08:17:55.500964-03:00",
     "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-29T09:09:54.730587-03:00",
@@ -73,7 +69,8 @@
     "carregador portátil indução para sem fio bateria carga 3000 5000 10000mah": "2026-12-31T13:10:27.392973-03:00",
     "attracione men perfume masculino com feromônios ativados": "2026-12-31T13:10:27.392973-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-31T15:33:00.835616-03:00",
-    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-31T15:33:00.835616-03:00"
+    "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-31T15:33:00.835616-03:00",
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-31T19:08:17.299994-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -106,7 +103,7 @@
     },
     "SHOPEE-22199220609": {
       "preco": 41.99,
-      "ts": "2026-12-21T13:23:44.311247-03:00"
+      "ts": "2026-12-31T19:08:17.299994-03:00"
     },
     "SHOPEE-22392993399": {
       "preco": 78.9,
@@ -267,10 +264,6 @@
     "SHOPEE-23597035403": {
       "preco": 9.59,
       "ts": "2026-12-20T19:09:07.292688-03:00"
-    },
-    "SHOPEE-43050661409": {
-      "preco": 69.89,
-      "ts": "2026-12-17T16:06:41.179252-03:00"
     },
     "SHOPEE-54557028525": {
       "preco": 45.03,
