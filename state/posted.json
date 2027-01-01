@@ -1,9 +1,5 @@
 {
   "ids": {
-    "SHOPEE-58264684239": "2026-12-29T18:07:29.488974-03:00",
-    "58264684239": "2026-12-29T18:07:29.488974-03:00",
-    "SHOPEE-22098878065": "2026-12-29T18:07:29.488974-03:00",
-    "22098878065": "2026-12-29T18:07:29.488974-03:00",
     "SHOPEE-23093960843": "2026-12-29T22:08:30.820695-03:00",
     "23093960843": "2026-12-29T22:08:30.820695-03:00",
     "SHOPEE-19697980846": "2026-12-30T08:18:03.080440-03:00",
@@ -57,11 +53,13 @@
     "SHOPEE-18598350302": "2027-01-01T15:47:12.805341-03:00",
     "18598350302": "2027-01-01T15:47:12.805341-03:00",
     "SHOPEE-21997150349": "2027-01-01T15:47:12.805341-03:00",
-    "21997150349": "2027-01-01T15:47:12.805341-03:00"
+    "21997150349": "2027-01-01T15:47:12.805341-03:00",
+    "SHOPEE-58250184742": "2027-01-01T20:08:33.168714-03:00",
+    "58250184742": "2027-01-01T20:08:33.168714-03:00",
+    "SHOPEE-58257687130": "2027-01-01T20:08:33.168714-03:00",
+    "58257687130": "2027-01-01T20:08:33.168714-03:00"
   },
   "titulos": {
-    "kit hidrabene clareador skincare clareador facial sabonete protetor 70 fps e sér": "2026-12-29T18:07:29.488974-03:00",
-    "chinelo bandeirinha original sandalia de dedo unissex verão presente para o dia ": "2026-12-29T18:07:29.488974-03:00",
     "pasta sanfonada para documento com 12 divisórias e pasta prancheta tamanho a4 es": "2026-12-29T22:08:30.820695-03:00",
     "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-30T08:18:03.080440-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-30T08:18:03.080440-03:00",
@@ -88,7 +86,9 @@
     "forma de silicone 1 ou 3 peças para air fryer forno fritadeira assadeira reutili": "2027-01-01T13:09:53.139669-03:00",
     "carregador portátil 5000mah 10000mah indução sem fio bateria carga": "2027-01-01T13:09:53.139669-03:00",
     "alaxe5 generation original speaker immediate shipping best price": "2027-01-01T15:47:12.805341-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2027-01-01T15:47:12.805341-03:00"
+    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2027-01-01T15:47:12.805341-03:00",
+    "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2027-01-01T20:08:33.168714-03:00",
+    "zíper de conserto universal e reparo instantâneo sem costura prático para bolsa ": "2027-01-01T20:08:33.168714-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -158,10 +158,6 @@
     "SHOPEE-18598350302": {
       "preco": 46.98,
       "ts": "2027-01-01T15:47:12.805341-03:00"
-    },
-    "SHOPEE-22093160276": {
-      "preco": 43.99,
-      "ts": "2026-12-18T18:06:53.314182-03:00"
     },
     "SHOPEE-22099191110": {
       "preco": 27.98,
@@ -297,7 +293,7 @@
     },
     "SHOPEE-58257687130": {
       "preco": 10.47,
-      "ts": "2026-12-28T18:25:13.864043-03:00"
+      "ts": "2027-01-01T20:08:33.168714-03:00"
     },
     "SHOPEE-58260024382": {
       "preco": 14.99,
@@ -374,6 +370,10 @@
     "SHOPEE-58265242344": {
       "preco": 86.39,
       "ts": "2026-12-31T22:09:28.387801-03:00"
+    },
+    "SHOPEE-58250184742": {
+      "preco": 14.99,
+      "ts": "2027-01-01T20:08:33.168714-03:00"
     }
   },
   "alertas": {}
