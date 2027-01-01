@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-21297578652",
+    "titulo": "Sandália ortopédica feminina Terapêutica para Esporão Chinelo ortopédico",
+    "preco": 38.0,
+    "desconto": 41,
+    "vendas": 5313,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9t94f0t2lo94f",
+    "link": "https://s.shopee.com.br/30qn0xHpaY",
+    "fonte": "shopee",
+    "ts": "2027-01-01T09:22:15.594174-03:00"
+  },
+  {
+    "id": "SHOPEE-23797686527",
+    "titulo": "Relógio Masculino digital wr | 100 % qualidade | entrega rápida",
+    "preco": 12.5,
+    "desconto": 88,
+    "vendas": 7374,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1zzq6l901gfa2",
+    "link": "https://s.shopee.com.br/qmIQyqPOe",
+    "fonte": "shopee",
+    "ts": "2027-01-01T09:22:15.594174-03:00"
+  },
+  {
     "id": "SHOPEE-58265242344",
     "titulo": "Principia kit com 2 Protetores solares com cor PS-05-escolha seu tom",
     "preco": 86.39,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/5LEaVqK55O",
     "fonte": "shopee",
     "ts": "2026-12-28T18:25:13.864043-03:00"
-  },
-  {
-    "id": "SHOPEE-18598350302",
-    "titulo": "Alaxe5 Generation Original Speaker Immediate Shipping Best Price",
-    "preco": 46.98,
-    "desconto": 57,
-    "vendas": 11834,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh4dohuahhc099",
-    "link": "https://s.shopee.com.br/W9HJy8wIR",
-    "fonte": "shopee",
-    "ts": "2026-12-28T10:16:59.013676-03:00"
-  },
-  {
-    "id": "SHOPEE-23198212585",
-    "titulo": "Whey Ultra Protein Concentrado Pote 900g - FTW",
-    "preco": 74.9,
-    "desconto": 32,
-    "vendas": 1443,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj9vukr0feo684",
-    "link": "https://s.shopee.com.br/1LiSdcRG8o",
-    "fonte": "shopee",
-    "ts": "2026-12-28T10:16:59.013676-03:00"
   }
 ]

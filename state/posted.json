@@ -1,11 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23994387054": "2026-12-29T08:17:55.500964-03:00",
-    "23994387054": "2026-12-29T08:17:55.500964-03:00",
-    "SHOPEE-21997150349": "2026-12-29T08:17:55.500964-03:00",
-    "21997150349": "2026-12-29T08:17:55.500964-03:00",
-    "SHOPEE-58259749592": "2026-12-29T09:09:54.730587-03:00",
-    "58259749592": "2026-12-29T09:09:54.730587-03:00",
     "SHOPEE-52858085838": "2026-12-29T10:14:05.572197-03:00",
     "52858085838": "2026-12-29T10:14:05.572197-03:00",
     "SHOPEE-52352168399": "2026-12-29T10:14:05.572197-03:00",
@@ -51,12 +45,13 @@
     "SHOPEE-23198988208": "2026-12-31T22:09:28.387801-03:00",
     "23198988208": "2026-12-31T22:09:28.387801-03:00",
     "SHOPEE-58265242344": "2026-12-31T22:09:28.387801-03:00",
-    "58265242344": "2026-12-31T22:09:28.387801-03:00"
+    "58265242344": "2026-12-31T22:09:28.387801-03:00",
+    "SHOPEE-23797686527": "2027-01-01T09:22:15.594174-03:00",
+    "23797686527": "2027-01-01T09:22:15.594174-03:00",
+    "SHOPEE-21297578652": "2027-01-01T09:22:15.594174-03:00",
+    "21297578652": "2027-01-01T09:22:15.594174-03:00"
   },
   "titulos": {
-    "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-29T08:17:55.500964-03:00",
-    "kit 6 forma de silicone para fritadeira air fryer com alça antiaderente cozinha": "2026-12-29T08:17:55.500964-03:00",
-    "kit carregador 67w turbo cabo tipo c carga rápida universal xiaomi redmi note e ": "2026-12-29T09:09:54.730587-03:00",
     "garrafa térmica cabo madeira para café 1l": "2026-12-29T10:14:05.572197-03:00",
     "pasta de amendoim com whey protein 600g dr peanut": "2026-12-29T10:14:05.572197-03:00",
     "kit 2 saco lavar tenis sapato maquina lavar roupas protege nao danifica lavagem ": "2026-12-29T15:40:39.782219-03:00",
@@ -79,7 +74,9 @@
     "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-31T19:08:17.299994-03:00",
     "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-31T21:11:04.927303-03:00",
     "mouse pad desk pad couro borda costurada gigante antiderrapante tapete mesa game": "2026-12-31T22:09:28.387801-03:00",
-    "principia kit com 2 protetores solares com cor ps 05 escolha seu tom": "2026-12-31T22:09:28.387801-03:00"
+    "principia kit com 2 protetores solares com cor ps 05 escolha seu tom": "2026-12-31T22:09:28.387801-03:00",
+    "relógio masculino digital wr 100 qualidade entrega rápida": "2027-01-01T09:22:15.594174-03:00",
+    "sandália ortopédica feminina terapêutica para esporão chinelo ortopédico": "2027-01-01T09:22:15.594174-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -160,7 +157,7 @@
     },
     "SHOPEE-23797686527": {
       "preco": 12.5,
-      "ts": "2026-12-28T08:09:49.716411-03:00"
+      "ts": "2027-01-01T09:22:15.594174-03:00"
     },
     "SHOPEE-22397182247": {
       "preco": 18.49,
@@ -176,7 +173,7 @@
     },
     "SHOPEE-21297578652": {
       "preco": 38.0,
-      "ts": "2026-12-27T20:09:44.265804-03:00"
+      "ts": "2027-01-01T09:22:15.594174-03:00"
     },
     "SHOPEE-23096150316": {
       "preco": 9.89,
