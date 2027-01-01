@@ -45,7 +45,9 @@
     "SHOPEE-23497594302": "2026-12-31T15:33:00.835616-03:00",
     "23497594302": "2026-12-31T15:33:00.835616-03:00",
     "SHOPEE-22199220609": "2026-12-31T19:08:17.299994-03:00",
-    "22199220609": "2026-12-31T19:08:17.299994-03:00"
+    "22199220609": "2026-12-31T19:08:17.299994-03:00",
+    "SHOPEE-22497773735": "2026-12-31T21:11:04.927303-03:00",
+    "22497773735": "2026-12-31T21:11:04.927303-03:00"
   },
   "titulos": {
     "kit dupla renovadores faciais kokeshi pele porcelana olhos gueixa": "2026-12-29T08:17:55.500964-03:00",
@@ -70,7 +72,8 @@
     "attracione men perfume masculino com feromônios ativados": "2026-12-31T13:10:27.392973-03:00",
     "caneta paint original reparadora pintura automotiva permanente não sai na água t": "2026-12-31T15:33:00.835616-03:00",
     "romantic crown mochila de viagem expansível bolsa executiva notebook masculina e": "2026-12-31T15:33:00.835616-03:00",
-    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-31T19:08:17.299994-03:00"
+    "b brobô varredora aspirador de pó automática 3 em 1 limpeza doméstica robótico i": "2026-12-31T19:08:17.299994-03:00",
+    "romantic crown mochila viagem feminina masculina multifuncional reforçada imperm": "2026-12-31T21:11:04.927303-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -223,7 +226,7 @@
     },
     "SHOPEE-22497773735": {
       "preco": 109.99,
-      "ts": "2026-12-18T14:09:59.520856-03:00"
+      "ts": "2026-12-31T21:11:04.927303-03:00"
     },
     "SHOPEE-20398185214": {
       "preco": 56.48,
@@ -264,10 +267,6 @@
     "SHOPEE-23597035403": {
       "preco": 9.59,
       "ts": "2026-12-20T19:09:07.292688-03:00"
-    },
-    "SHOPEE-54557028525": {
-      "preco": 45.03,
-      "ts": "2026-12-17T19:42:09.919693-03:00"
     },
     "SHOPEE-44213872297": {
       "preco": 325.0,
