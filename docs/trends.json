@@ -1,5 +1,27 @@
 [
   {
+    "id": "SHOPEE-58265242344",
+    "titulo": "Principia kit com 2 Protetores solares com cor PS-05-escolha seu tom",
+    "preco": 86.39,
+    "desconto": 20,
+    "vendas": 4472,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820ll-mr916ovqrsp164",
+    "link": "https://s.shopee.com.br/6q3TukbTLc",
+    "fonte": "shopee",
+    "ts": "2026-12-31T22:09:28.387801-03:00"
+  },
+  {
+    "id": "SHOPEE-23198988208",
+    "titulo": "Mouse Pad Desk Pad Couro Borda Costurada Gigante Antiderrapante Tapete Mesa Gamer Setup Trabalho Estudo Protetor Mesa",
+    "preco": 15.89,
+    "desconto": 56,
+    "vendas": 2822,
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mlfcjdzl6ryf41",
+    "link": "https://s.shopee.com.br/4Vfa3Vtosa",
+    "fonte": "shopee",
+    "ts": "2026-12-31T22:09:28.387801-03:00"
+  },
+  {
     "id": "SHOPEE-22497773735",
     "titulo": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
     "preco": 109.99,
@@ -306,27 +328,5 @@
     "link": "https://s.shopee.com.br/1LiSdcRG8o",
     "fonte": "shopee",
     "ts": "2026-12-28T10:16:59.013676-03:00"
-  },
-  {
-    "id": "SHOPEE-40331456554",
-    "titulo": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
-    "preco": 20.37,
-    "desconto": 33,
-    "vendas": 8604,
-    "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
-    "link": "https://s.shopee.com.br/5qAqKevISP",
-    "fonte": "shopee",
-    "ts": "2026-12-28T09:11:49.815258-03:00"
-  },
-  {
-    "id": "SHOPEE-23293253949",
-    "titulo": "Whey Protein Concentrado 1Kg Dark Lab",
-    "preco": 136.9,
-    "desconto": 40,
-    "vendas": 2997,
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mwkiqby5mbcy37",
-    "link": "https://s.shopee.com.br/20y9QqOin0",
-    "fonte": "shopee",
-    "ts": "2026-12-28T09:11:49.815258-03:00"
   }
 ]
