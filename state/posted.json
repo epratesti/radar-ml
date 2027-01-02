@@ -1,7 +1,5 @@
 {
   "ids": {
-    "SHOPEE-23093960843": "2026-12-29T22:08:30.820695-03:00",
-    "23093960843": "2026-12-29T22:08:30.820695-03:00",
     "SHOPEE-19697980846": "2026-12-30T08:18:03.080440-03:00",
     "19697980846": "2026-12-30T08:18:03.080440-03:00",
     "SHOPEE-20398185214": "2026-12-30T08:18:03.080440-03:00",
@@ -61,10 +59,13 @@
     "SHOPEE-23197485445": "2027-01-01T21:32:25.426760-03:00",
     "23197485445": "2027-01-01T21:32:25.426760-03:00",
     "SHOPEE-20197726295": "2027-01-01T21:32:25.426760-03:00",
-    "20197726295": "2027-01-01T21:32:25.426760-03:00"
+    "20197726295": "2027-01-01T21:32:25.426760-03:00",
+    "SHOPEE-23894229861": "2027-01-02T07:06:39.550470-03:00",
+    "23894229861": "2027-01-02T07:06:39.550470-03:00",
+    "SHOPEE-58269277355": "2027-01-02T07:06:39.550470-03:00",
+    "58269277355": "2027-01-02T07:06:39.550470-03:00"
   },
   "titulos": {
-    "pasta sanfonada para documento com 12 divisórias e pasta prancheta tamanho a4 es": "2026-12-29T22:08:30.820695-03:00",
     "ventilador luminária led 6 ou 5 pás lâmpada soquete bocal e27 teto 3 cores luz b": "2026-12-30T08:18:03.080440-03:00",
     "sapateira organizadora com 9 prateleiras para organizar sapatos calçados chinelo": "2026-12-30T08:18:03.080440-03:00",
     "ventilador de teto com luz silencioso controle remoto economica instalação fácil": "2026-12-30T21:23:17.824576-03:00",
@@ -94,7 +95,9 @@
     "kit 100 200 300 forro de papel descartável para airfryer antiaderente quadrado a": "2027-01-01T20:08:33.168714-03:00",
     "zíper de conserto universal e reparo instantâneo sem costura prático para bolsa ": "2027-01-01T20:08:33.168714-03:00",
     "blend protein isolate fuse 900g dark lab": "2027-01-01T21:32:25.426760-03:00",
-    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2027-01-01T21:32:25.426760-03:00"
+    "caixa saco organizador cobertor casaco guarda roupa ecológico anti poeira umidad": "2027-01-01T21:32:25.426760-03:00",
+    "mini power bank 10000mah para viagens recarga sem fio e cabo iphone e tipo c 2em": "2027-01-02T07:06:39.550470-03:00",
+    "aspirador 3 em 1 de pó usb portátil completo premium carro e casa 2000mah": "2027-01-02T07:06:39.550470-03:00"
   },
   "precos": {
     "SHOPEE-19697980846": {
@@ -380,6 +383,14 @@
     "SHOPEE-58250184742": {
       "preco": 14.99,
       "ts": "2027-01-01T20:08:33.168714-03:00"
+    },
+    "SHOPEE-23894229861": {
+      "preco": 28.99,
+      "ts": "2027-01-02T07:06:39.550470-03:00"
+    },
+    "SHOPEE-58269277355": {
+      "preco": 21.99,
+      "ts": "2027-01-02T07:06:39.550470-03:00"
     }
   },
   "alertas": {}
